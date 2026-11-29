@@ -3252,3 +3252,22 @@
 {"timestamp": "2026-11-28T20:11:13.425544+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-11-28T20:11:13.425763+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-11-28T20:11:13.426050+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-11-29T07:34:32.258797+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-11-29T07:34:32.262343+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:32.262943+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-11-29T07:34:32.263670+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-11-29T07:34:32.382945+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-11-29T07:34:33.791749+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-11-29T07:34:33.792896+00:00", "event": "draft_created", "draft_id": "show-hn-rk3588-qemu-emulator-running-unmodified-armbian-images", "path": "data/content/drafts/show-hn-rk3588-qemu-emulator-running-unmodified-armbian-images.json"}
+{"timestamp": "2026-11-29T07:34:33.793226+00:00", "event": "draft_created", "draft_id": "show-hn-peat-a-fork-of-neon-s-serverless-postgres-on-postgres-18-and-19", "path": "data/content/drafts/show-hn-peat-a-fork-of-neon-s-serverless-postgres-on-postgres-18-and-19.json"}
+{"timestamp": "2026-11-29T07:34:33.793494+00:00", "event": "draft_created", "draft_id": "pocketbase-has-moved-off-github", "path": "data/content/drafts/pocketbase-has-moved-off-github.json"}
+{"timestamp": "2026-11-29T07:34:33.793756+00:00", "event": "draft_created", "draft_id": "lua-as-a-query-language", "path": "data/content/drafts/lua-as-a-query-language.json"}
+{"timestamp": "2026-11-29T07:34:33.794032+00:00", "event": "draft_created", "draft_id": "hacker-laws", "path": "data/content/drafts/hacker-laws.json"}
+{"timestamp": "2026-11-29T07:34:33.794179+00:00", "event": "draft_validation", "path": "data/content/drafts/show-hn-rk3588-qemu-emulator-running-unmodified-armbian-images.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:33.794326+00:00", "event": "draft_validation", "path": "data/content/drafts/show-hn-peat-a-fork-of-neon-s-serverless-postgres-on-postgres-18-and-19.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:33.794457+00:00", "event": "draft_validation", "path": "data/content/drafts/pocketbase-has-moved-off-github.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:33.794583+00:00", "event": "draft_validation", "path": "data/content/drafts/lua-as-a-query-language.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:33.794707+00:00", "event": "draft_validation", "path": "data/content/drafts/hacker-laws.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-29T07:34:33.794957+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-11-29T07:34:33.795158+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-11-29T07:34:33.795439+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
