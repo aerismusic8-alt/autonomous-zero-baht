@@ -1,92 +1,98 @@
 [
   {
-    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-    "url": "https://github.com/petabyt/clanker-rkqemu",
-    "summary": " Article URL:  https://github.com/petabyt/clanker-rkqemu  \n Comments URL:  https://news.ycombinator.com/item?id=50685105  \n Points: 21 \n # Comments: 5 ",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "summary": " Article URL:  https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/  \n Comments URL:  https://news.ycombinator.com/item?id=50690685  \n Points: 267 \n # Comments: 110 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791898+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-11-29T20:36:48.906419+00:00"
   },
   {
-    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-    "url": "https://github.com/Zabaca/peat",
-    "summary": " Article URL:  https://github.com/Zabaca/peat  \n Comments URL:  https://news.ycombinator.com/item?id=50682897  \n Points: 70 \n # Comments: 13 ",
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "summary": " Article URL:  https://bencane.com/posts/2026-11-25-failover-often/  \n Comments URL:  https://news.ycombinator.com/item?id=50689816  \n Points: 153 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791944+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-11-29T20:36:48.906439+00:00"
   },
   {
-    "title": "PocketBase has moved off GitHub",
-    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-    "summary": " Article URL:  https://github.com/pocketbase/pocketbase/issues/7872  \n Comments URL:  https://news.ycombinator.com/item?id=50682659  \n Points: 289 \n # Comments: 122 ",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "summary": " Article URL:  https://ailately.com/articles/chip-smuggling-route-to-china  \n Comments URL:  https://news.ycombinator.com/item?id=50690625  \n Points: 51 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791946+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-11-29T20:36:48.906423+00:00"
   },
   {
-    "title": "Lua as a Query Language",
-    "url": "https://remy.wang/blog/lua-ql.html",
-    "summary": " Article URL:  https://remy.wang/blog/lua-ql.html  \n Comments URL:  https://news.ycombinator.com/item?id=50683565  \n Points: 60 \n # Comments: 17 ",
+    "title": "Underrated reasons to be thankful VI",
+    "url": "https://dynomight.net/thanks-6/",
+    "summary": " Article URL:  https://dynomight.net/thanks-6/  \n Comments URL:  https://news.ycombinator.com/item?id=50690404  \n Points: 37 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791941+00:00"
+    "researched_at": "2026-11-29T20:36:48.906428+00:00"
   },
   {
-    "title": "Hacker Laws",
-    "url": "https://github.com/dwmkerr/hacker-laws",
-    "summary": " Article URL:  https://github.com/dwmkerr/hacker-laws  \n Comments URL:  https://news.ycombinator.com/item?id=50684792  \n Points: 19 \n # Comments: 2 ",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "summary": " Article URL:  https://arxiv.org/abs/2611.27425  \n Comments URL:  https://news.ycombinator.com/item?id=50689903  \n Points: 146 \n # Comments: 56 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791901+00:00"
+    "researched_at": "2026-11-29T20:36:48.906436+00:00"
   },
   {
-    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-    "summary": " Article URL:  https://adamgreenough.net/blog/wordpress-php-versions/  \n Comments URL:  https://news.ycombinator.com/item?id=50683972  \n Points: 64 \n # Comments: 24 ",
+    "title": "Spectral imaging through time – Elad Orbach",
+    "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+    "summary": " Article URL:  https://eladorbach.com/writing/rolling-shutter-multispectral/  \n Comments URL:  https://news.ycombinator.com/item?id=50689523  \n Points: 16 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791935+00:00"
+    "researched_at": "2026-11-29T20:36:48.906442+00:00"
   },
   {
-    "title": "Cryptography Incident Review Group",
-    "url": "https://cirg.org/",
-    "summary": " Article URL:  https://cirg.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50683945  \n Points: 56 \n # Comments: 20 ",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "summary": " Article URL:  https://www.expressvpn.com/research/2billion-credentials-exposed  \n Comments URL:  https://news.ycombinator.com/item?id=50690043  \n Points: 100 \n # Comments: 49 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791938+00:00"
+    "researched_at": "2026-11-29T20:36:48.906433+00:00"
   },
   {
-    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-    "summary": " Article URL:  http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50685334  \n Points: 25 \n # Comments: 5 ",
+    "title": "Microplastics in household dust",
+    "url": "https://idw-online.de/en/news881452",
+    "summary": " Article URL:  https://idw-online.de/en/news881452  \n Comments URL:  https://news.ycombinator.com/item?id=50690267  \n Points: 49 \n # Comments: 74 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791886+00:00"
+    "researched_at": "2026-11-29T20:36:48.906431+00:00"
   },
   {
-    "title": "Attention Kmart shoppers – music played over the store PA",
-    "url": "https://www.attentionshoppers.net/",
-    "summary": " Article URL:  https://www.attentionshoppers.net/  \n Comments URL:  https://news.ycombinator.com/item?id=50684400  \n Points: 214 \n # Comments: 59 ",
+    "title": "Have You Tried Using Your Agent?",
+    "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+    "summary": " Article URL:  https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/  \n Comments URL:  https://news.ycombinator.com/item?id=50690417  \n Points: 19 \n # Comments: 9 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791930+00:00"
+    "researched_at": "2026-11-29T20:36:48.906426+00:00"
   },
   {
-    "title": "An Update from Lapham's Quarterly",
-    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-    "summary": " Article URL:  https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next  \n Comments URL:  https://news.ycombinator.com/item?id=50685172  \n Points: 26 \n # Comments: 0 ",
+    "title": "A curated selection of Arc-inspired browsers",
+    "url": "https://arclikes.com",
+    "summary": " Article URL:  https://arclikes.com  \n Comments URL:  https://news.ycombinator.com/item?id=50690694  \n Points: 21 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T07:34:33.791894+00:00"
+    "researched_at": "2026-11-29T20:36:48.906410+00:00"
   }
 ]
