@@ -1,98 +1,92 @@
 [
   {
-    "title": "Why I can't sell you a €1 email inbox",
-    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "summary": " Article URL:  https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/  \n Comments URL:  https://news.ycombinator.com/item?id=50690685  \n Points: 267 \n # Comments: 110 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-29T20:36:48.906419+00:00"
-  },
-  {
-    "title": "If you want failover to work well, use it often",
-    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-    "summary": " Article URL:  https://bencane.com/posts/2026-11-25-failover-often/  \n Comments URL:  https://news.ycombinator.com/item?id=50689816  \n Points: 153 \n # Comments: 37 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-29T20:36:48.906439+00:00"
-  },
-  {
-    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-    "summary": " Article URL:  https://ailately.com/articles/chip-smuggling-route-to-china  \n Comments URL:  https://news.ycombinator.com/item?id=50690625  \n Points: 51 \n # Comments: 3 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-29T20:36:48.906423+00:00"
-  },
-  {
-    "title": "Underrated reasons to be thankful VI",
-    "url": "https://dynomight.net/thanks-6/",
-    "summary": " Article URL:  https://dynomight.net/thanks-6/  \n Comments URL:  https://news.ycombinator.com/item?id=50690404  \n Points: 37 \n # Comments: 3 ",
+    "title": "Sudoku's Hidden Rule",
+    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+    "summary": " Article URL:  https://cyrusjavan.com/posts/solving-with-uniqueness/  \n Comments URL:  https://news.ycombinator.com/item?id=50695539  \n Points: 162 \n # Comments: 70 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906428+00:00"
+    "researched_at": "2026-11-30T08:32:11.264477+00:00"
   },
   {
-    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "url": "https://arxiv.org/abs/2611.27425",
-    "summary": " Article URL:  https://arxiv.org/abs/2611.27425  \n Comments URL:  https://news.ycombinator.com/item?id=50689903  \n Points: 146 \n # Comments: 56 ",
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "summary": " Article URL:  https://kudmitry.com/articles/self-hosted-software-development-factory/  \n Comments URL:  https://news.ycombinator.com/item?id=50693617  \n Points: 159 \n # Comments: 65 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906436+00:00"
+    "researched_at": "2026-11-30T08:32:11.264508+00:00"
   },
   {
-    "title": "Spectral imaging through time – Elad Orbach",
-    "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-    "summary": " Article URL:  https://eladorbach.com/writing/rolling-shutter-multispectral/  \n Comments URL:  https://news.ycombinator.com/item?id=50689523  \n Points: 16 \n # Comments: 2 ",
+    "title": "Post-quantum encryption adoption",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "summary": " Article URL:  https://radar.cloudflare.com/post-quantum  \n Comments URL:  https://news.ycombinator.com/item?id=50693569  \n Points: 237 \n # Comments: 109 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906442+00:00"
+    "researched_at": "2026-11-30T08:32:11.264512+00:00"
   },
   {
-    "title": "Nearly 2B credentials exposed in a publicly accessible database",
-    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-    "summary": " Article URL:  https://www.expressvpn.com/research/2billion-credentials-exposed  \n Comments URL:  https://news.ycombinator.com/item?id=50690043  \n Points: 100 \n # Comments: 49 ",
+    "title": "Porting Old Llamasoft Games to iOS",
+    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+    "summary": " Article URL:  https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/  \n Comments URL:  https://news.ycombinator.com/item?id=50693631  \n Points: 34 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906433+00:00"
+    "researched_at": "2026-11-30T08:32:11.264500+00:00"
   },
   {
-    "title": "Microplastics in household dust",
-    "url": "https://idw-online.de/en/news881452",
-    "summary": " Article URL:  https://idw-online.de/en/news881452  \n Comments URL:  https://news.ycombinator.com/item?id=50690267  \n Points: 49 \n # Comments: 74 ",
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "url": "https://health.clevelandclinic.org/ozempic-babies",
+    "summary": " Article URL:  https://health.clevelandclinic.org/ozempic-babies  \n Comments URL:  https://news.ycombinator.com/item?id=50693701  \n Points: 182 \n # Comments: 135 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906431+00:00"
+    "researched_at": "2026-11-30T08:32:11.264492+00:00"
   },
   {
-    "title": "Have You Tried Using Your Agent?",
-    "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-    "summary": " Article URL:  https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/  \n Comments URL:  https://news.ycombinator.com/item?id=50690417  \n Points: 19 \n # Comments: 9 ",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "summary": " Article URL:  https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4  \n Comments URL:  https://news.ycombinator.com/item?id=50694304  \n Points: 165 \n # Comments: 89 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906426+00:00"
+    "researched_at": "2026-11-30T08:32:11.264487+00:00"
   },
   {
-    "title": "A curated selection of Arc-inspired browsers",
-    "url": "https://arclikes.com",
-    "summary": " Article URL:  https://arclikes.com  \n Comments URL:  https://news.ycombinator.com/item?id=50690694  \n Points: 21 \n # Comments: 14 ",
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "summary": " Article URL:  https://www.umr.io/blog/charlie-munger-harvard-speech  \n Comments URL:  https://news.ycombinator.com/item?id=50694650  \n Points: 71 \n # Comments: 15 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-29T20:36:48.906410+00:00"
+    "researched_at": "2026-11-30T08:32:11.264483+00:00"
+  },
+  {
+    "title": "Emulator for Symbolics XL-1200 Lisp machine",
+    "url": "https://unya.github.io/xl1200-emu/",
+    "summary": " Article URL:  https://unya.github.io/xl1200-emu/  \n Comments URL:  https://news.ycombinator.com/item?id=50695689  \n Points: 23 \n # Comments: 3 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-30T08:32:11.264469+00:00"
+  },
+  {
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "summary": " Article URL:  https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/  \n Comments URL:  https://news.ycombinator.com/item?id=50693623  \n Points: 88 \n # Comments: 25 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-30T08:32:11.264504+00:00"
+  },
+  {
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "summary": "  https://www.scientificamerican.com/article/amateur-astronome...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50693649  \n Points: 326 \n # Comments: 136 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-30T08:32:11.264496+00:00"
   }
 ]

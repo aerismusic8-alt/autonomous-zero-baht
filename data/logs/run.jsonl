@@ -3290,3 +3290,22 @@
 {"timestamp": "2026-11-29T20:36:48.908651+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-11-29T20:36:48.908762+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-11-29T20:36:48.908959+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-11-30T08:32:08.995478+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-11-30T08:32:08.998710+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:08.999349+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-11-30T08:32:09.000053+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-11-30T08:32:09.152805+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-11-30T08:32:11.264298+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-11-30T08:32:11.265602+00:00", "event": "draft_created", "draft_id": "sudoku-s-hidden-rule", "path": "data/content/drafts/sudoku-s-hidden-rule.json"}
+{"timestamp": "2026-11-30T08:32:11.265903+00:00", "event": "draft_created", "draft_id": "self-hosted-software-development-factory", "path": "data/content/drafts/self-hosted-software-development-factory.json"}
+{"timestamp": "2026-11-30T08:32:11.266205+00:00", "event": "draft_created", "draft_id": "post-quantum-encryption-adoption", "path": "data/content/drafts/post-quantum-encryption-adoption.json"}
+{"timestamp": "2026-11-30T08:32:11.266482+00:00", "event": "draft_created", "draft_id": "porting-old-llamasoft-games-to-ios", "path": "data/content/drafts/porting-old-llamasoft-games-to-ios.json"}
+{"timestamp": "2026-11-30T08:32:11.266768+00:00", "event": "draft_created", "draft_id": "ozempic-indirectly-boosts-fertility-causing-surprise-pregnancies", "path": "data/content/drafts/ozempic-indirectly-boosts-fertility-causing-surprise-pregnancies.json"}
+{"timestamp": "2026-11-30T08:32:11.266918+00:00", "event": "draft_validation", "path": "data/content/drafts/sudoku-s-hidden-rule.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:11.267063+00:00", "event": "draft_validation", "path": "data/content/drafts/self-hosted-software-development-factory.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:11.267218+00:00", "event": "draft_validation", "path": "data/content/drafts/post-quantum-encryption-adoption.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:11.267349+00:00", "event": "draft_validation", "path": "data/content/drafts/porting-old-llamasoft-games-to-ios.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:11.267488+00:00", "event": "draft_validation", "path": "data/content/drafts/ozempic-indirectly-boosts-fertility-causing-surprise-pregnancies.json", "passed": true, "errors": []}
+{"timestamp": "2026-11-30T08:32:11.267719+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-11-30T08:32:11.267919+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-11-30T08:32:11.268246+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
