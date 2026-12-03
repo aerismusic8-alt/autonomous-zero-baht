@@ -1,98 +1,104 @@
 [
   {
-    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-    "summary": " Article URL:  https://spectrum.ieee.org/sram-memory-z2ram  \n Comments URL:  https://news.ycombinator.com/item?id=50720630  \n Points: 75 \n # Comments: 17 ",
+    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+    "url": "https://github.com/dellarb/registreasy",
+    "summary": " I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup. \n \n Comments URL:  https://news.ycombinator.com/item?id=50740889  \n Points: 16 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-02T02:45:41.015911+00:00"
+    "researched_at": "2026-12-03T07:33:53.178502+00:00"
   },
   {
-    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-    "url": "https://caveman.so/news/introducing-caveling-2-mini",
-    "summary": " Article URL:  https://caveman.so/news/introducing-caveling-2-mini  \n Comments URL:  https://news.ycombinator.com/item?id=50721160  \n Points: 78 \n # Comments: 11 ",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "summary": " Article URL:  https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html  \n Comments URL:  https://news.ycombinator.com/item?id=50736464  \n Points: 690 \n # Comments: 153 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-02T02:45:41.015893+00:00"
+    "researched_at": "2026-12-03T07:33:53.178516+00:00"
   },
   {
-    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-    "summary": " Article URL:  https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/  \n Comments URL:  https://news.ycombinator.com/item?id=50723511  \n Points: 17 \n # Comments: 1 ",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "summary": " Article URL:  https://openai.com/index/joint-statement-post-quantum-cryptography/  \n Comments URL:  https://news.ycombinator.com/item?id=50740554  \n Points: 246 \n # Comments: 170 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-02T02:45:41.015881+00:00"
+    "researched_at": "2026-12-03T07:33:53.178507+00:00"
   },
   {
-    "title": "Warren Buffett has died",
-    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "summary": "  https://berkshirehathaway.com/dec0126.pdf   https://www.nbcnews.com/business/business-news/warren-buffet...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50722317  \n Points: 1132 \n # Comments: 433 ",
+    "title": "Jeff Dean's startup raises $1.2B",
+    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+    "summary": " Article URL:  https://www.discoveryloop.com/blog/our-seed-round/  \n Comments URL:  https://news.ycombinator.com/item?id=50740755  \n Points: 67 \n # Comments: 31 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-03T07:33:53.178505+00:00"
+  },
+  {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "summary": " Article URL:  https://www.dwarkesh.com/p/no-internal-external-gap  \n Comments URL:  https://news.ycombinator.com/item?id=50735572  \n Points: 687 \n # Comments: 437 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-03T07:33:53.178520+00:00"
+  },
+  {
+    "title": "Agent harnesses need their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "summary": " Article URL:  https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/  \n Comments URL:  https://news.ycombinator.com/item?id=50740535  \n Points: 102 \n # Comments: 20 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-03T07:33:53.178509+00:00"
+  },
+  {
+    "title": "Why the NSA Wants You to Hurry",
+    "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+    "summary": " Article URL:  https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/  \n Comments URL:  https://news.ycombinator.com/item?id=50739205  \n Points: 30 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015890+00:00"
+    "researched_at": "2026-12-03T07:33:53.178511+00:00"
   },
   {
-    "title": "Unnatural Maths",
-    "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-    "summary": " Article URL:  https://www.lrb.co.uk/blog/2026/december/unnatural-maths  \n Comments URL:  https://news.ycombinator.com/item?id=50720969  \n Points: 67 \n # Comments: 31 ",
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "url": "https://guitarist.tools",
+    "summary": " Article URL:  https://guitarist.tools  \n Comments URL:  https://news.ycombinator.com/item?id=50735795  \n Points: 121 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015907+00:00"
+    "researched_at": "2026-12-03T07:33:53.178518+00:00"
   },
   {
-    "title": "The cost of a story, and how it’s gone since we removed the paywall",
-    "url": "https://www.sltrib.com/annual-report-2026/",
-    "summary": " Article URL:  https://www.sltrib.com/annual-report-2026/  \n Comments URL:  https://news.ycombinator.com/item?id=50721097  \n Points: 67 \n # Comments: 29 ",
+    "title": "Only 22% of new sites run WordPress",
+    "url": "https://joost.blog/share-of-new/",
+    "summary": " Article URL:  https://joost.blog/share-of-new/  \n Comments URL:  https://news.ycombinator.com/item?id=50741302  \n Points: 18 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015902+00:00"
+    "researched_at": "2026-12-03T07:33:53.178497+00:00"
   },
   {
-    "title": "Jovial J73 Compiler",
-    "url": "https://github.com/Zaneham/jovial-compiler",
-    "summary": " Article URL:  https://github.com/Zaneham/jovial-compiler  \n Comments URL:  https://news.ycombinator.com/item?id=50721114  \n Points: 32 \n # Comments: 10 ",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "summary": " Article URL:  https://twitter.com/Steve_Yegge/status/2127977854944288923  \n Comments URL:  https://news.ycombinator.com/item?id=50736864  \n Points: 178 \n # Comments: 242 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015895+00:00"
-  },
-  {
-    "title": "GTA 6 and the weaponization of copyright",
-    "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-    "summary": " Article URL:  https://blog.dera.page/posts/gta-6-weaponization-of-copyright/  \n Comments URL:  https://news.ycombinator.com/item?id=50720975  \n Points: 218 \n # Comments: 177 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015904+00:00"
-  },
-  {
-    "title": "Finding your ISP router's credentials",
-    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-    "summary": " Article URL:  https://xetera.dev/article/finding-your-isp-routers-credentials  \n Comments URL:  https://news.ycombinator.com/item?id=50723105  \n Points: 12 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015887+00:00"
-  },
-  {
-    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-    "summary": "  https://2k.com/games/borderlands/news/borderlands-science/  \n \n Comments URL:  https://news.ycombinator.com/item?id=50720734  \n Points: 148 \n # Comments: 41 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-02T02:45:41.015909+00:00"
+    "researched_at": "2026-12-03T07:33:53.178514+00:00"
   }
 ]
