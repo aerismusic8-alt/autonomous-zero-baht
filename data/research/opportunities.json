@@ -1,98 +1,98 @@
 [
   {
-    "title": "Qwen4-35B-A3B",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "summary": "  https://artificialanalysis.ai/models/qwen4-35b-a3b  \n \n Comments URL:  https://news.ycombinator.com/item?id=50755448  \n Points: 577 \n # Comments: 131 ",
+    "title": "Who Is Accountable for the Acts of AI Systems?",
+    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+    "summary": " Article URL:  https://www.harvardmagazine.com/ai/ai-legal-responsibility  \n Comments URL:  https://news.ycombinator.com/item?id=50765531  \n Points: 8 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T07:58:36.066903+00:00"
+    "researched_at": "2026-12-04T20:54:58.649622+00:00"
   },
   {
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "summary": " Article URL:  https://futurism.com/artificial-intelligence/openai-financial-trouble  \n Comments URL:  https://news.ycombinator.com/item?id=50756365  \n Points: 147 \n # Comments: 120 ",
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/",
+    "summary": " I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile. \n \n Comments URL:  https://news.ycombinator.com/item?id=50765469  \n Points: 7 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T07:58:36.066900+00:00"
+    "researched_at": "2026-12-04T20:54:58.649626+00:00"
   },
   {
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "summary": " Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. \n \n Comments URL:  https://news.ycombinator.com/item?id=50754860  \n Points: 486 \n # Comments: 249 ",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "summary": " Article URL:  https://spectrum.ieee.org/anthropic-ipo-security  \n Comments URL:  https://news.ycombinator.com/item?id=50764475  \n Points: 166 \n # Comments: 79 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T07:58:36.066918+00:00"
+    "researched_at": "2026-12-04T20:54:58.649638+00:00"
   },
   {
-    "title": "The post-quantum right answers for December 2026",
-    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-    "summary": " Article URL:  https://www.latacora.com/blog/post-quantum-right-answers-december-2026/  \n Comments URL:  https://news.ycombinator.com/item?id=50754649  \n Points: 32 \n # Comments: 12 ",
+    "title": "Rust is being rewritten in C#",
+    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "summary": " Article URL:  https://rust.facepunch.com/news/skin-deep#RustEngine  \n Comments URL:  https://news.ycombinator.com/item?id=50765213  \n Points: 31 \n # Comments: 21 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066920+00:00"
+    "researched_at": "2026-12-04T20:54:58.649629+00:00"
   },
   {
-    "title": "Personal Finance in Claude",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "summary": " Article URL:  https://claude.com/resources/articles/introducing-personal-finance-in-claude  \n Comments URL:  https://news.ycombinator.com/item?id=50754549  \n Points: 151 \n # Comments: 144 ",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "summary": " Article URL:  https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/  \n Comments URL:  https://news.ycombinator.com/item?id=50764602  \n Points: 91 \n # Comments: 35 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066923+00:00"
+    "researched_at": "2026-12-04T20:54:58.649635+00:00"
   },
   {
-    "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-    "summary": " Article URL:  https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10  \n Comments URL:  https://news.ycombinator.com/item?id=50756380  \n Points: 73 \n # Comments: 3 ",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "summary": " Article URL:  https://ritmps.github.io/chumps/  \n Comments URL:  https://news.ycombinator.com/item?id=50764457  \n Points: 39 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066896+00:00"
+    "researched_at": "2026-12-04T20:54:58.649641+00:00"
   },
   {
-    "title": "Keeping HTTPS Connections Safe in Chrome",
-    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-    "summary": " Article URL:  https://blog.google/security/keeping-https-connections-safe-in-chrome/  \n Comments URL:  https://news.ycombinator.com/item?id=50756729  \n Points: 131 \n # Comments: 72 ",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "summary": " Article URL:  https://www.anthropic.com/research/measuring-capabilities-pacing-frontier  \n Comments URL:  https://news.ycombinator.com/item?id=50765700  \n Points: 44 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066893+00:00"
+    "researched_at": "2026-12-04T20:54:58.649610+00:00"
   },
   {
-    "title": "Future of Software Is Open Source",
-    "url": "https://bexx.io/post/future-of-software-is-open-source/",
-    "summary": " Article URL:  https://bexx.io/post/future-of-software-is-open-source/  \n Comments URL:  https://news.ycombinator.com/item?id=50757204  \n Points: 10 \n # Comments: 5 ",
+    "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+    "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+    "summary": " Article URL:  https://amiga-news.de/en/news/AN-2026-12-00023-EN.html  \n Comments URL:  https://news.ycombinator.com/item?id=50765576  \n Points: 11 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066887+00:00"
+    "researched_at": "2026-12-04T20:54:58.649618+00:00"
   },
   {
-    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-    "url": "https://ctlogs.dev/",
-    "summary": " Article URL:  https://ctlogs.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50754944  \n Points: 32 \n # Comments: 2 ",
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "summary": " Article URL:  https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/  \n Comments URL:  https://news.ycombinator.com/item?id=50764816  \n Points: 74 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066908+00:00"
+    "researched_at": "2026-12-04T20:54:58.649632+00:00"
   },
   {
-    "title": "Am I a developer or just a good Googler? (2013)",
-    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-    "summary": " Article URL:  https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler  \n Comments URL:  https://news.ycombinator.com/item?id=50755297  \n Points: 53 \n # Comments: 23 ",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "summary": " Article URL:  https://github.com/needlestack/lest-c64  \n Comments URL:  https://news.ycombinator.com/item?id=50765708  \n Points: 35 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T07:58:36.066905+00:00"
+    "researched_at": "2026-12-04T20:54:58.649601+00:00"
   }
 ]
