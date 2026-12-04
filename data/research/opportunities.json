@@ -1,104 +1,98 @@
 [
   {
-    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-    "url": "https://github.com/dellarb/registreasy",
-    "summary": " I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup. \n \n Comments URL:  https://news.ycombinator.com/item?id=50740889  \n Points: 16 \n # Comments: 6 ",
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "summary": "  https://artificialanalysis.ai/models/qwen4-35b-a3b  \n \n Comments URL:  https://news.ycombinator.com/item?id=50755448  \n Points: 577 \n # Comments: 131 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-03T07:33:53.178502+00:00"
+    "researched_at": "2026-12-04T07:58:36.066903+00:00"
   },
   {
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "summary": " Article URL:  https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html  \n Comments URL:  https://news.ycombinator.com/item?id=50736464  \n Points: 690 \n # Comments: 153 ",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "summary": " Article URL:  https://futurism.com/artificial-intelligence/openai-financial-trouble  \n Comments URL:  https://news.ycombinator.com/item?id=50756365  \n Points: 147 \n # Comments: 120 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-03T07:33:53.178516+00:00"
+    "researched_at": "2026-12-04T07:58:36.066900+00:00"
   },
   {
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-    "summary": " Article URL:  https://openai.com/index/joint-statement-post-quantum-cryptography/  \n Comments URL:  https://news.ycombinator.com/item?id=50740554  \n Points: 246 \n # Comments: 170 ",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "summary": " Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. \n \n Comments URL:  https://news.ycombinator.com/item?id=50754860  \n Points: 486 \n # Comments: 249 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-03T07:33:53.178507+00:00"
+    "researched_at": "2026-12-04T07:58:36.066918+00:00"
   },
   {
-    "title": "Jeff Dean's startup raises $1.2B",
-    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-    "summary": " Article URL:  https://www.discoveryloop.com/blog/our-seed-round/  \n Comments URL:  https://news.ycombinator.com/item?id=50740755  \n Points: 67 \n # Comments: 31 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-03T07:33:53.178505+00:00"
-  },
-  {
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "summary": " Article URL:  https://www.dwarkesh.com/p/no-internal-external-gap  \n Comments URL:  https://news.ycombinator.com/item?id=50735572  \n Points: 687 \n # Comments: 437 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-03T07:33:53.178520+00:00"
-  },
-  {
-    "title": "Agent harnesses need their eBPF",
-    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-    "summary": " Article URL:  https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/  \n Comments URL:  https://news.ycombinator.com/item?id=50740535  \n Points: 102 \n # Comments: 20 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-03T07:33:53.178509+00:00"
-  },
-  {
-    "title": "Why the NSA Wants You to Hurry",
-    "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-    "summary": " Article URL:  https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/  \n Comments URL:  https://news.ycombinator.com/item?id=50739205  \n Points: 30 \n # Comments: 4 ",
+    "title": "The post-quantum right answers for December 2026",
+    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+    "summary": " Article URL:  https://www.latacora.com/blog/post-quantum-right-answers-december-2026/  \n Comments URL:  https://news.ycombinator.com/item?id=50754649  \n Points: 32 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-03T07:33:53.178511+00:00"
+    "researched_at": "2026-12-04T07:58:36.066920+00:00"
   },
   {
-    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-    "url": "https://guitarist.tools",
-    "summary": " Article URL:  https://guitarist.tools  \n Comments URL:  https://news.ycombinator.com/item?id=50735795  \n Points: 121 \n # Comments: 36 ",
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "summary": " Article URL:  https://claude.com/resources/articles/introducing-personal-finance-in-claude  \n Comments URL:  https://news.ycombinator.com/item?id=50754549  \n Points: 151 \n # Comments: 144 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-03T07:33:53.178518+00:00"
+    "researched_at": "2026-12-04T07:58:36.066923+00:00"
   },
   {
-    "title": "Only 22% of new sites run WordPress",
-    "url": "https://joost.blog/share-of-new/",
-    "summary": " Article URL:  https://joost.blog/share-of-new/  \n Comments URL:  https://news.ycombinator.com/item?id=50741302  \n Points: 18 \n # Comments: 11 ",
+    "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "summary": " Article URL:  https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10  \n Comments URL:  https://news.ycombinator.com/item?id=50756380  \n Points: 73 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-03T07:33:53.178497+00:00"
+    "researched_at": "2026-12-04T07:58:36.066896+00:00"
   },
   {
-    "title": "After a year of tinkering, my factory is finally running smoothly",
-    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-    "summary": " Article URL:  https://twitter.com/Steve_Yegge/status/2127977854944288923  \n Comments URL:  https://news.ycombinator.com/item?id=50736864  \n Points: 178 \n # Comments: 242 ",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "summary": " Article URL:  https://blog.google/security/keeping-https-connections-safe-in-chrome/  \n Comments URL:  https://news.ycombinator.com/item?id=50756729  \n Points: 131 \n # Comments: 72 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-03T07:33:53.178514+00:00"
+    "researched_at": "2026-12-04T07:58:36.066893+00:00"
+  },
+  {
+    "title": "Future of Software Is Open Source",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "summary": " Article URL:  https://bexx.io/post/future-of-software-is-open-source/  \n Comments URL:  https://news.ycombinator.com/item?id=50757204  \n Points: 10 \n # Comments: 5 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-04T07:58:36.066887+00:00"
+  },
+  {
+    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+    "url": "https://ctlogs.dev/",
+    "summary": " Article URL:  https://ctlogs.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50754944  \n Points: 32 \n # Comments: 2 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-04T07:58:36.066908+00:00"
+  },
+  {
+    "title": "Am I a developer or just a good Googler? (2013)",
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+    "summary": " Article URL:  https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler  \n Comments URL:  https://news.ycombinator.com/item?id=50755297  \n Points: 53 \n # Comments: 23 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-04T07:58:36.066905+00:00"
   }
 ]

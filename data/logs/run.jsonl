@@ -3366,3 +3366,22 @@
 {"timestamp": "2026-12-03T07:33:53.180191+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-03T07:33:53.180266+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-03T07:33:53.180404+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-04T07:58:33.777958+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-04T07:58:33.797992+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:33.798447+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-04T07:58:33.799018+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-04T07:58:33.896021+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-04T07:58:36.066744+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-04T07:58:36.067660+00:00", "event": "draft_created", "draft_id": "qwen4-35b-a3b", "path": "data/content/drafts/qwen4-35b-a3b.json"}
+{"timestamp": "2026-12-04T07:58:36.067894+00:00", "event": "draft_created", "draft_id": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble", "path": "data/content/drafts/openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble.json"}
+{"timestamp": "2026-12-04T07:58:36.068096+00:00", "event": "draft_created", "draft_id": "i-quit-big-tech-to-build-with-ai", "path": "data/content/drafts/i-quit-big-tech-to-build-with-ai.json"}
+{"timestamp": "2026-12-04T07:58:36.068277+00:00", "event": "draft_created", "draft_id": "the-post-quantum-right-answers-for-december-2026", "path": "data/content/drafts/the-post-quantum-right-answers-for-december-2026.json"}
+{"timestamp": "2026-12-04T07:58:36.068463+00:00", "event": "draft_created", "draft_id": "personal-finance-in-claude", "path": "data/content/drafts/personal-finance-in-claude.json"}
+{"timestamp": "2026-12-04T07:58:36.068569+00:00", "event": "draft_validation", "path": "data/content/drafts/qwen4-35b-a3b.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:36.068663+00:00", "event": "draft_validation", "path": "data/content/drafts/openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:36.068773+00:00", "event": "draft_validation", "path": "data/content/drafts/i-quit-big-tech-to-build-with-ai.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:36.068857+00:00", "event": "draft_validation", "path": "data/content/drafts/the-post-quantum-right-answers-for-december-2026.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:36.068935+00:00", "event": "draft_validation", "path": "data/content/drafts/personal-finance-in-claude.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-04T07:58:36.069082+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-04T07:58:36.069205+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-04T07:58:36.069406+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
