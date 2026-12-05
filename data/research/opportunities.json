@@ -1,98 +1,98 @@
 [
   {
-    "title": "Who Is Accountable for the Acts of AI Systems?",
-    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-    "summary": " Article URL:  https://www.harvardmagazine.com/ai/ai-legal-responsibility  \n Comments URL:  https://news.ycombinator.com/item?id=50765531  \n Points: 8 \n # Comments: 3 ",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "summary": "  https://github.com/openai/math/tree/main/preprints/Exotic-fo...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50769342  \n Points: 173 \n # Comments: 96 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T20:54:58.649622+00:00"
+    "researched_at": "2026-12-05T07:55:23.112831+00:00"
   },
   {
-    "title": "Show HN: Plastic disk force chain simulator",
-    "url": "https://forcechains.jkool.dev/",
-    "summary": " I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile. \n \n Comments URL:  https://news.ycombinator.com/item?id=50765469  \n Points: 7 \n # Comments: 1 ",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "summary": " Article URL:  https://echo.ls/dots-cwc/  \n Comments URL:  https://news.ycombinator.com/item?id=50768834  \n Points: 493 \n # Comments: 204 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T20:54:58.649626+00:00"
+    "researched_at": "2026-12-05T07:55:23.112841+00:00"
   },
   {
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "summary": " Article URL:  https://spectrum.ieee.org/anthropic-ipo-security  \n Comments URL:  https://news.ycombinator.com/item?id=50764475  \n Points: 166 \n # Comments: 79 ",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "summary": " Article URL:  https://andonlabs.com/evals/mmm-bench  \n Comments URL:  https://news.ycombinator.com/item?id=50769052  \n Points: 66 \n # Comments: 49 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T20:54:58.649638+00:00"
+    "researched_at": "2026-12-05T07:55:23.112838+00:00"
   },
   {
-    "title": "Rust is being rewritten in C#",
-    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-    "summary": " Article URL:  https://rust.facepunch.com/news/skin-deep#RustEngine  \n Comments URL:  https://news.ycombinator.com/item?id=50765213  \n Points: 31 \n # Comments: 21 ",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "summary": " Article URL:  https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f  \n Comments URL:  https://news.ycombinator.com/item?id=50770294  \n Points: 70 \n # Comments: 21 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649629+00:00"
+    "researched_at": "2026-12-05T07:55:23.112821+00:00"
   },
   {
-    "title": "Our next chapter: Thunderbird Technologies Corporation",
-    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "summary": " Article URL:  https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/  \n Comments URL:  https://news.ycombinator.com/item?id=50764602  \n Points: 91 \n # Comments: 35 ",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "summary": " Article URL:  https://tinybrowser.ericc.ch/  \n Comments URL:  https://news.ycombinator.com/item?id=50769304  \n Points: 97 \n # Comments: 42 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649635+00:00"
+    "researched_at": "2026-12-05T07:55:23.112835+00:00"
   },
   {
-    "title": "Open Source Volumetric Capture",
-    "url": "https://ritmps.github.io/chumps/",
-    "summary": " Article URL:  https://ritmps.github.io/chumps/  \n Comments URL:  https://news.ycombinator.com/item?id=50764457  \n Points: 39 \n # Comments: 0 ",
+    "title": "Pipedream Cybersecurity Incident",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "summary": " Article URL:  https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE  \n Comments URL:  https://news.ycombinator.com/item?id=50770684  \n Points: 13 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649641+00:00"
+    "researched_at": "2026-12-05T07:55:23.112813+00:00"
   },
   {
-    "title": "Measuring model capabilities for pacing the frontier",
-    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "summary": " Article URL:  https://www.anthropic.com/research/measuring-capabilities-pacing-frontier  \n Comments URL:  https://news.ycombinator.com/item?id=50765700  \n Points: 44 \n # Comments: 12 ",
+    "title": "NSA, NIST, and post-quantum cryptography",
+    "url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "summary": " Article URL:  https://blog.cr.yp.to/20220805-nsa.html  \n Comments URL:  https://news.ycombinator.com/item?id=50770896  \n Points: 4 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649610+00:00"
+    "researched_at": "2026-12-05T07:55:23.112804+00:00"
   },
   {
-    "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-    "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-    "summary": " Article URL:  https://amiga-news.de/en/news/AN-2026-12-00023-EN.html  \n Comments URL:  https://news.ycombinator.com/item?id=50765576  \n Points: 11 \n # Comments: 0 ",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "summary": " Article URL:  https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys  \n Comments URL:  https://news.ycombinator.com/item?id=50767789  \n Points: 229 \n # Comments: 92 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649618+00:00"
+    "researched_at": "2026-12-05T07:55:23.112847+00:00"
   },
   {
-    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "summary": " Article URL:  https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/  \n Comments URL:  https://news.ycombinator.com/item?id=50764816  \n Points: 74 \n # Comments: 12 ",
+    "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+    "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+    "summary": " Article URL:  https://www.triplebit.org/blog/pqc-2026-caddy/  \n Comments URL:  https://news.ycombinator.com/item?id=50769564  \n Points: 18 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649632+00:00"
+    "researched_at": "2026-12-05T07:55:23.112824+00:00"
   },
   {
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "summary": " Article URL:  https://github.com/needlestack/lest-c64  \n Comments URL:  https://news.ycombinator.com/item?id=50765708  \n Points: 35 \n # Comments: 4 ",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "summary": " Article URL:  https://bspicesim.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50770393  \n Points: 60 \n # Comments: 21 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T20:54:58.649601+00:00"
+    "researched_at": "2026-12-05T07:55:23.112817+00:00"
   }
 ]
