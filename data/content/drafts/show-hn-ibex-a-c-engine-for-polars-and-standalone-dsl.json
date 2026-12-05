@@ -1,0 +1,27 @@
+{
+  "id": "show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl",
+  "created_at": "2026-12-05T20:35:00.475627+00:00",
+  "source_title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+  "source_url": "https://ibexlang.org/polars.html",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:       from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n  \nThe results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:       try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplemen",
+      "source_url": "https://ibexlang.org/polars.html"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Show HN: Ibex a C++ engine for Polars and standalone DSL\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://ibexlang.org/polars.html",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Show HN: Ibex a C++ engine for Polars and standalone DSL อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://ibexlang.org/polars.html",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
