@@ -1,98 +1,96 @@
 [
   {
-    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-    "url": "https://opsh.dev/",
-    "summary": " Article URL:  https://opsh.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50785564  \n Points: 20 \n # Comments: 11 ",
+    "title": "The Nvidia Trainwreck",
+    "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+    "summary": " Article URL:  https://www.youtube.com/watch?v=e0gg-QU7tTo  \n Comments URL:  https://news.ycombinator.com/item?id=50792257  \n Points: 8 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-06T20:36:34.712378+00:00"
+    "researched_at": "2026-12-07T08:22:40.871812+00:00"
   },
   {
-    "title": "Mid-conversation system instructions in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "summary": " Article URL:  https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/  \n Comments URL:  https://news.ycombinator.com/item?id=50785466  \n Points: 62 \n # Comments: 18 ",
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "summary": " Article URL:  https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the  \n Comments URL:  https://news.ycombinator.com/item?id=50790598  \n Points: 124 \n # Comments: 88 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-06T20:36:34.712382+00:00"
+    "researched_at": "2026-12-07T08:22:40.871831+00:00"
   },
   {
-    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "summary": " Article URL:  https://hy.tencent.ai/research/hymath?langVersion=en  \n Comments URL:  https://news.ycombinator.com/item?id=50784883  \n Points: 598 \n # Comments: 225 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-06T20:36:34.712400+00:00"
-  },
-  {
-    "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-    "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-    "summary": " Article URL:  https://issei.space/blog/kindle-paperwhite-5th-gen-2026/  \n Comments URL:  https://news.ycombinator.com/item?id=50785178  \n Points: 51 \n # Comments: 36 ",
+    "title": "The Proof in the Code",
+    "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+    "summary": " Article URL:  https://www.quantabooks.org/books/the-proof-in-the-code/  \n Comments URL:  https://news.ycombinator.com/item?id=50790124  \n Points: 22 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712387+00:00"
+    "researched_at": "2026-12-07T08:22:40.871835+00:00"
   },
   {
-    "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-    "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-    "summary": " Article URL:  https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/  \n Comments URL:  https://news.ycombinator.com/item?id=50786310  \n Points: 16 \n # Comments: 20 ",
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+    "summary": " Article URL:  https://www.cnas.org/publications/reports/sovereign-agents  \n Comments URL:  https://news.ycombinator.com/item?id=50790538  \n Points: 77 \n # Comments: 66 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712364+00:00"
+    "researched_at": "2026-12-07T08:22:40.871833+00:00"
   },
   {
-    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-    "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-    "summary": " Article URL:  https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326  \n Comments URL:  https://news.ycombinator.com/item?id=50785118  \n Points: 82 \n # Comments: 31 ",
+    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+    "url": "https://chetaslua.github.io/pelican-ride/",
+    "summary": " Article URL:  https://chetaslua.github.io/pelican-ride/  \n Comments URL:  https://news.ycombinator.com/item?id=50790743  \n Points: 392 \n # Comments: 83 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712393+00:00"
+    "researched_at": "2026-12-07T08:22:40.871826+00:00"
   },
   {
-    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-    "url": "https://cactuscompute.com/blog/mirage",
-    "summary": " Article URL:  https://cactuscompute.com/blog/mirage  \n Comments URL:  https://news.ycombinator.com/item?id=50785139  \n Points: 40 \n # Comments: 10 ",
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "summary": " Article URL:  https://github.com/FreeCAD/FreeCAD/releases/tag/26.3  \n Comments URL:  https://news.ycombinator.com/item?id=50790663  \n Points: 85 \n # Comments: 38 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712390+00:00"
+    "researched_at": "2026-12-07T08:22:40.871828+00:00"
   },
   {
-    "title": "How fast can you break an elliptic curve?",
-    "url": "https://ecdlp.live/",
-    "summary": " Article URL:  https://ecdlp.live/  \n Comments URL:  https://news.ycombinator.com/item?id=50785772  \n Points: 126 \n # Comments: 30 ",
+    "title": "Anonymous Lean proof of resolution of singularities",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+    "summary": " Article URL:  https://www.math.ias.edu/~bhatt/resolutions/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50790089  \n Points: 353 \n # Comments: 201 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712370+00:00"
+    "researched_at": "2026-12-07T08:22:40.871837+00:00"
   },
   {
-    "title": "Cracking the cryptogram in a Zürich law firm's window",
-    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-    "summary": " Article URL:  https://www.dogatekin.com/blog/zurich-cryptogram/  \n Comments URL:  https://news.ycombinator.com/item?id=50785014  \n Points: 256 \n # Comments: 41 ",
+    "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "summary": " Article URL:  https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246  \n Comments URL:  https://news.ycombinator.com/item?id=50790856  \n Points: 107 \n # Comments: 25 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712397+00:00"
+    "researched_at": "2026-12-07T08:22:40.871822+00:00"
   },
   {
-    "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-    "url": "https://artie.com/careers",
-    "summary": " Article URL:  https://artie.com/careers  \n Comments URL:  https://news.ycombinator.com/item?id=50785408  \n Points: 0 \n # Comments: 0 ",
+    "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+    "summary": " Article URL:  https://unseen-japan.com/karte-data-leak-japan-banks/  \n Comments URL:  https://news.ycombinator.com/item?id=50788834  \n Points: 64 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-06T20:36:34.712385+00:00"
+    "researched_at": "2026-12-07T08:22:40.871841+00:00"
+  },
+  {
+    "title": "\"ARR\" Stands for \"Fraud\"",
+    "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+    "summary": " Article URL:  https://maddo.xxx/thoughts/arr-stands-for-fraud.html  \n Comments URL:  https://news.ycombinator.com/item?id=50789142  \n Points: 157 \n # Comments: 81 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-07T08:22:40.871839+00:00"
   }
 ]
