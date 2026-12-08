@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/the-nvidia-trainwreck.json",
+    "path": "data/content/drafts/beyond-the-theorem-economy.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/i-spent-715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus.json",
+    "path": "data/content/drafts/ask-hn-is-learning-a-waste-of-time.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/the-proof-in-the-code.json",
+    "path": "data/content/drafts/unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/sovereign-agents-the-pathway-to-irreversible-loss-of-control.json",
+    "path": "data/content/drafts/thank-you-hn-six-years-of-mathematics.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/pelican-ride-a-3d-ascii-pelican-on-a-bicycle-rendered-in-a-single-pre.json",
+    "path": "data/content/drafts/sidewalk-archive-how-has-ordinary-life-changed-since-the-earliest-films.json",
     "passed": true,
     "errors": []
   }

@@ -1,96 +1,96 @@
 [
   {
-    "title": "The Nvidia Trainwreck",
-    "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-    "summary": " Article URL:  https://www.youtube.com/watch?v=e0gg-QU7tTo  \n Comments URL:  https://news.ycombinator.com/item?id=50792257  \n Points: 8 \n # Comments: 0 ",
+    "title": "Beyond the Theorem Economy",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "summary": " Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too. \n \n Comments URL:  https://news.ycombinator.com/item?id=50802424  \n Points: 42 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-07T08:22:40.871812+00:00"
+    "researched_at": "2026-12-08T02:08:52.446679+00:00"
   },
   {
-    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "summary": " Article URL:  https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the  \n Comments URL:  https://news.ycombinator.com/item?id=50790598  \n Points: 124 \n # Comments: 88 ",
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "summary": " I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin. It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things? If someone like me is looking to build skills that they hope will be marketable ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-07T08:22:40.871831+00:00"
+    "researched_at": "2026-12-08T02:08:52.446708+00:00"
   },
   {
-    "title": "The Proof in the Code",
-    "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-    "summary": " Article URL:  https://www.quantabooks.org/books/the-proof-in-the-code/  \n Comments URL:  https://news.ycombinator.com/item?id=50790124  \n Points: 22 \n # Comments: 1 ",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "summary": "  https://agus.red/writeups/tcp-port-hijack/  \n \n Comments URL:  https://news.ycombinator.com/item?id=50800677  \n Points: 386 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871835+00:00"
+    "researched_at": "2026-12-08T02:08:52.446687+00:00"
   },
   {
-    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-    "summary": " Article URL:  https://www.cnas.org/publications/reports/sovereign-agents  \n Comments URL:  https://news.ycombinator.com/item?id=50790538  \n Points: 77 \n # Comments: 66 ",
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "summary": " Six years ago, the HN comment  https://news.ycombinator.com/item?id=22407624  inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:  https://susam.net/msc-maths.html  Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project! \n \n Comments URL:  https://news.ycombinator.com/item?id=50798828  \n Points: 660 \n # Comments: 78 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871833+00:00"
+    "researched_at": "2026-12-08T02:08:52.446702+00:00"
   },
   {
-    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-    "url": "https://chetaslua.github.io/pelican-ride/",
-    "summary": " Article URL:  https://chetaslua.github.io/pelican-ride/  \n Comments URL:  https://news.ycombinator.com/item?id=50790743  \n Points: 392 \n # Comments: 83 ",
+    "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+    "url": "https://www.sidewalkarchive.com",
+    "summary": " Article URL:  https://www.sidewalkarchive.com  \n Comments URL:  https://news.ycombinator.com/item?id=50802780  \n Points: 9 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871826+00:00"
+    "researched_at": "2026-12-08T02:08:52.446657+00:00"
   },
   {
-    "title": "FreeCAD 26.3 released, moving to three releases a year",
-    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-    "summary": " Article URL:  https://github.com/FreeCAD/FreeCAD/releases/tag/26.3  \n Comments URL:  https://news.ycombinator.com/item?id=50790663  \n Points: 85 \n # Comments: 38 ",
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "url": "https://defyallchallenges.com/",
+    "summary": " Article URL:  https://defyallchallenges.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50799160  \n Points: 124 \n # Comments: 31 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871828+00:00"
+    "researched_at": "2026-12-08T02:08:52.446696+00:00"
   },
   {
-    "title": "Anonymous Lean proof of resolution of singularities",
-    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-    "summary": " Article URL:  https://www.math.ias.edu/~bhatt/resolutions/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50790089  \n Points: 353 \n # Comments: 201 ",
+    "title": "Disruption with GitHub Actions",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "summary": " Article URL:  https://www.githubstatus.com/incidents/53t083fsgv4t  \n Comments URL:  https://news.ycombinator.com/item?id=50799396  \n Points: 101 \n # Comments: 69 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871837+00:00"
+    "researched_at": "2026-12-08T02:08:52.446693+00:00"
   },
   {
-    "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-    "summary": " Article URL:  https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246  \n Comments URL:  https://news.ycombinator.com/item?id=50790856  \n Points: 107 \n # Comments: 25 ",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "summary": " Article URL:  https://cohere.com/blog/transcribe-2  \n Comments URL:  https://news.ycombinator.com/item?id=50799662  \n Points: 253 \n # Comments: 88 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871822+00:00"
+    "researched_at": "2026-12-08T02:08:52.446690+00:00"
   },
   {
-    "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-    "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-    "summary": " Article URL:  https://unseen-japan.com/karte-data-leak-japan-banks/  \n Comments URL:  https://news.ycombinator.com/item?id=50788834  \n Points: 64 \n # Comments: 14 ",
+    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "summary": " All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true. The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated. \n \n Comments URL:  https://news.ycombinator.com/item?id=50802686  \n Points: 21 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871841+00:00"
+    "researched_at": "2026-12-08T02:08:52.446666+00:00"
   },
   {
-    "title": "\"ARR\" Stands for \"Fraud\"",
-    "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-    "summary": " Article URL:  https://maddo.xxx/thoughts/arr-stands-for-fraud.html  \n Comments URL:  https://news.ycombinator.com/item?id=50789142  \n Points: 157 \n # Comments: 81 ",
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "summary": " Article URL:  https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/  \n Comments URL:  https://news.ycombinator.com/item?id=50800830  \n Points: 155 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-07T08:22:40.871839+00:00"
+    "researched_at": "2026-12-08T02:08:52.446684+00:00"
   }
 ]
