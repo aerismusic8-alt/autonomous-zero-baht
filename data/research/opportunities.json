@@ -1,96 +1,98 @@
 [
   {
-    "title": "Beyond the Theorem Economy",
-    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-    "summary": " Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too. \n \n Comments URL:  https://news.ycombinator.com/item?id=50802424  \n Points: 42 \n # Comments: 11 ",
+    "title": "State of AI 2026 by OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "summary": " Article URL:  https://openrouter.ai/state-of-ai/2026  \n Comments URL:  https://news.ycombinator.com/item?id=50810899  \n Points: 63 \n # Comments: 18 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-08T02:08:52.446679+00:00"
+    "researched_at": "2026-12-08T18:37:12.011928+00:00"
   },
   {
-    "title": "Ask HN: Is Learning a Waste of Time?",
-    "url": "https://news.ycombinator.com/item?id=50797973",
-    "summary": " I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin. It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things? If someone like me is looking to build skills that they hope will be marketable ",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "summary": " Article URL:  https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/  \n Comments URL:  https://news.ycombinator.com/item?id=50810966  \n Points: 320 \n # Comments: 155 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-08T02:08:52.446708+00:00"
+    "researched_at": "2026-12-08T18:37:12.011925+00:00"
   },
   {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "summary": "  https://agus.red/writeups/tcp-port-hijack/  \n \n Comments URL:  https://news.ycombinator.com/item?id=50800677  \n Points: 386 \n # Comments: 85 ",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": " Article URL:  https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/  \n Comments URL:  https://news.ycombinator.com/item?id=50811663  \n Points: 31 \n # Comments: 3 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-08T18:37:12.011918+00:00"
+  },
+  {
+    "title": "The Singularity",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+    "summary": " Article URL:  https://www.math.columbia.edu/~woit/wordpress/?p=16037  \n Comments URL:  https://news.ycombinator.com/item?id=50810265  \n Points: 54 \n # Comments: 80 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446687+00:00"
+    "researched_at": "2026-12-08T18:37:12.011938+00:00"
   },
   {
-    "title": "Thank You HN: Six Years of Mathematics",
-    "url": "https://news.ycombinator.com/item?id=50798828",
-    "summary": " Six years ago, the HN comment  https://news.ycombinator.com/item?id=22407624  inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:  https://susam.net/msc-maths.html  Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project! \n \n Comments URL:  https://news.ycombinator.com/item?id=50798828  \n Points: 660 \n # Comments: 78 ",
+    "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "summary": " Article URL:  https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance  \n Comments URL:  https://news.ycombinator.com/item?id=50810882  \n Points: 155 \n # Comments: 67 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446702+00:00"
+    "researched_at": "2026-12-08T18:37:12.011930+00:00"
   },
   {
-    "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
-    "url": "https://www.sidewalkarchive.com",
-    "summary": " Article URL:  https://www.sidewalkarchive.com  \n Comments URL:  https://news.ycombinator.com/item?id=50802780  \n Points: 9 \n # Comments: 1 ",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+    "summary": " Article URL:  https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations  \n Comments URL:  https://news.ycombinator.com/item?id=50812001  \n Points: 154 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446657+00:00"
+    "researched_at": "2026-12-08T18:37:12.011912+00:00"
   },
   {
-    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "url": "https://defyallchallenges.com/",
-    "summary": " Article URL:  https://defyallchallenges.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50799160  \n Points: 124 \n # Comments: 31 ",
+    "title": "Record number of downloads and donations for LibreOffice",
+    "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+    "summary": " Article URL:  https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/  \n Comments URL:  https://news.ycombinator.com/item?id=50810194  \n Points: 262 \n # Comments: 69 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446696+00:00"
+    "researched_at": "2026-12-08T18:37:12.011940+00:00"
   },
   {
-    "title": "Disruption with GitHub Actions",
-    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-    "summary": " Article URL:  https://www.githubstatus.com/incidents/53t083fsgv4t  \n Comments URL:  https://news.ycombinator.com/item?id=50799396  \n Points: 101 \n # Comments: 69 ",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "summary": " Article URL:  https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can  \n Comments URL:  https://news.ycombinator.com/item?id=50810573  \n Points: 30 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446693+00:00"
+    "researched_at": "2026-12-08T18:37:12.011933+00:00"
   },
   {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "summary": " Article URL:  https://cohere.com/blog/transcribe-2  \n Comments URL:  https://news.ycombinator.com/item?id=50799662  \n Points: 253 \n # Comments: 88 ",
+    "title": "Kite Gas/Fuel Ship",
+    "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+    "summary": " Article URL:  https://www.oceanergy.com/kite-gas-fuel-ship/  \n Comments URL:  https://news.ycombinator.com/item?id=50810537  \n Points: 16 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446690+00:00"
+    "researched_at": "2026-12-08T18:37:12.011936+00:00"
   },
   {
-    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-    "summary": " All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true. The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated. \n \n Comments URL:  https://news.ycombinator.com/item?id=50802686  \n Points: 21 \n # Comments: 5 ",
+    "title": "Frank Miller, Comic Book Titan, Dies at 69",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+    "summary": " Article URL:  https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/  \n Comments URL:  https://news.ycombinator.com/item?id=50811152  \n Points: 56 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446666+00:00"
-  },
-  {
-    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-    "summary": " Article URL:  https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/  \n Comments URL:  https://news.ycombinator.com/item?id=50800830  \n Points: 155 \n # Comments: 36 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-08T02:08:52.446684+00:00"
+    "researched_at": "2026-12-08T18:37:12.011922+00:00"
   }
 ]

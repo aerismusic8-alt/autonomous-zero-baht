@@ -3518,3 +3518,22 @@
 {"timestamp": "2026-12-08T02:08:52.449545+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-08T02:08:52.449741+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-08T02:08:52.449984+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-08T18:37:11.419173+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-08T18:37:11.437733+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:11.438251+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-08T18:37:11.438804+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-08T18:37:11.893497+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-08T18:37:12.011736+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-08T18:37:12.012719+00:00", "event": "draft_created", "draft_id": "state-of-ai-2026-by-openrouter", "path": "data/content/drafts/state-of-ai-2026-by-openrouter.json"}
+{"timestamp": "2026-12-08T18:37:12.012958+00:00", "event": "draft_created", "draft_id": "nano-banana-3", "path": "data/content/drafts/nano-banana-3.json"}
+{"timestamp": "2026-12-08T18:37:12.013160+00:00", "event": "draft_created", "draft_id": "copilot-fusion-1-among-coding-agents-at-one-third-the-cost", "path": "data/content/drafts/copilot-fusion-1-among-coding-agents-at-one-third-the-cost.json"}
+{"timestamp": "2026-12-08T18:37:12.013340+00:00", "event": "draft_created", "draft_id": "the-singularity", "path": "data/content/drafts/the-singularity.json"}
+{"timestamp": "2026-12-08T18:37:12.013521+00:00", "event": "draft_created", "draft_id": "the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor", "path": "data/content/drafts/the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor.json"}
+{"timestamp": "2026-12-08T18:37:12.013630+00:00", "event": "draft_validation", "path": "data/content/drafts/state-of-ai-2026-by-openrouter.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:12.013724+00:00", "event": "draft_validation", "path": "data/content/drafts/nano-banana-3.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:12.013810+00:00", "event": "draft_validation", "path": "data/content/drafts/copilot-fusion-1-among-coding-agents-at-one-third-the-cost.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:12.013925+00:00", "event": "draft_validation", "path": "data/content/drafts/the-singularity.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:12.014009+00:00", "event": "draft_validation", "path": "data/content/drafts/the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-08T18:37:12.014159+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-08T18:37:12.014289+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-08T18:37:12.014494+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
