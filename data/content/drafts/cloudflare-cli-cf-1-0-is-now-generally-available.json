@@ -1,0 +1,27 @@
+{
+  "id": "cloudflare-cli-cf-1-0-is-now-generally-available",
+  "created_at": "2026-12-09T11:32:53.319199+00:00",
+  "source_title": "Cloudflare CLI (cf) 1.0 is now generally available",
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "Article URL:  https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/  \n Comments URL:  https://news.ycombinator.com/item?id=50814250  \n Points: 199 \n # Comments: 57",
+      "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Cloudflare CLI (cf) 1.0 is now generally available\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Cloudflare CLI (cf) 1.0 is now generally available อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
