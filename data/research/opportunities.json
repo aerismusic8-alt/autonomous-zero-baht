@@ -1,98 +1,98 @@
 [
   {
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "url": "https://daemonless.io/",
-    "summary": " Article URL:  https://daemonless.io/  \n Comments URL:  https://news.ycombinator.com/item?id=50818260  \n Points: 64 \n # Comments: 5 ",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "summary": " Article URL:  https://lamag.com/technology/hidden-oil-wells/  \n Comments URL:  https://news.ycombinator.com/item?id=50831582  \n Points: 12 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-09T11:32:53.318090+00:00"
+    "researched_at": "2026-12-10T03:11:28.520196+00:00"
   },
   {
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "summary": " Article URL:  https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/  \n Comments URL:  https://news.ycombinator.com/item?id=50814250  \n Points: 199 \n # Comments: 57 ",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "summary": " Article URL:  https://github.com/facebookresearch/universal-brain  \n Comments URL:  https://news.ycombinator.com/item?id=50832741  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-09T11:32:53.318100+00:00"
+    "researched_at": "2026-12-10T03:11:28.520174+00:00"
   },
   {
-    "title": "Ask HN: What are the best resources/examples for writing well",
-    "url": "https://news.ycombinator.com/item?id=50820868",
-    "summary": " In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems. For anyone that doesn't want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books / courses / sites / etc. that you would recommend ? Short of going into education, and with the knowledge that 'reading a lot' and 'writing often' all help improve, where should we look to learn the 'old ways' ? \n \n Comments URL:  https://news.ycombinator.com/item?id=50820868  \n Points: 5 \n # Comments: 6 ",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "summary": " Article URL:  https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW  \n Comments URL:  https://news.ycombinator.com/item?id=50831338  \n Points: 80 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-09T11:32:53.318074+00:00"
+    "researched_at": "2026-12-10T03:11:28.520198+00:00"
   },
   {
-    "title": "We Are All Playable Characters",
-    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-    "summary": " Article URL:  https://asteriskmag.com/issues/16/we-are-all-playable-characters  \n Comments URL:  https://news.ycombinator.com/item?id=50820041  \n Points: 15 \n # Comments: 9 ",
+    "title": "Zerostack Client SDK – the Unix-like library for building agents",
+    "url": "https://crates.io/crates/zerostack-client-sdk",
+    "summary": " Article URL:  https://crates.io/crates/zerostack-client-sdk  \n Comments URL:  https://news.ycombinator.com/item?id=50829799  \n Points: 24 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318080+00:00"
+    "researched_at": "2026-12-10T03:11:28.520204+00:00"
   },
   {
-    "title": "Vega",
-    "url": "https://www.nianticspatial.com/blog/vega",
-    "summary": " Article URL:  https://www.nianticspatial.com/blog/vega  \n Comments URL:  https://news.ycombinator.com/item?id=50813095  \n Points: 428 \n # Comments: 97 ",
+    "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+    "url": "https://canaryfile.com",
+    "summary": " For the curious and the paranoid.\nEncrypted on your device with AES-256-GCM.\nHybrid ML-KEM + X25519 protects the file key. \n \n Comments URL:  https://news.ycombinator.com/item?id=50831784  \n Points: 13 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318107+00:00"
+    "researched_at": "2026-12-10T03:11:28.520190+00:00"
   },
   {
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "summary": " Article URL:  https://web.eecs.umich.edu/~paulgrub/essay.html  \n Comments URL:  https://news.ycombinator.com/item?id=50813672  \n Points: 365 \n # Comments: 145 ",
+    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "summary": " Article URL:  https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/  \n Comments URL:  https://news.ycombinator.com/item?id=50831621  \n Points: 42 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318105+00:00"
+    "researched_at": "2026-12-10T03:11:28.520193+00:00"
   },
   {
-    "title": "The Intel 8087 chip: logarithm algorithms",
-    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "summary": " Article URL:  http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html  \n Comments URL:  https://news.ycombinator.com/item?id=50819142  \n Points: 71 \n # Comments: 13 ",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "summary": " Article URL:  https://www.fortiguard.com/psirt/FG-IR-26-290  \n Comments URL:  https://news.ycombinator.com/item?id=50831882  \n Points: 51 \n # Comments: 8 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318084+00:00"
+    "researched_at": "2026-12-10T03:11:28.520184+00:00"
   },
   {
-    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-    "summary": " Article URL:  https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/  \n Comments URL:  https://news.ycombinator.com/item?id=50818663  \n Points: 156 \n # Comments: 74 ",
+    "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+    "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+    "summary": " Article URL:  https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds  \n Comments URL:  https://news.ycombinator.com/item?id=50831834  \n Points: 49 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318087+00:00"
+    "researched_at": "2026-12-10T03:11:28.520187+00:00"
   },
   {
-    "title": "Building a networking switch ASIC chip",
-    "url": "https://essenceia.github.io/projects/expresso/",
-    "summary": " Article URL:  https://essenceia.github.io/projects/expresso/  \n Comments URL:  https://news.ycombinator.com/item?id=50818230  \n Points: 76 \n # Comments: 7 ",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "summary": " Article URL:  https://claude.com/resources/articles/explore-artifacts  \n Comments URL:  https://news.ycombinator.com/item?id=50829443  \n Points: 65 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318092+00:00"
+    "researched_at": "2026-12-10T03:11:28.520207+00:00"
   },
   {
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "url": "https://github.com/google/anneal",
-    "summary": " Article URL:  https://github.com/google/anneal  \n Comments URL:  https://news.ycombinator.com/item?id=50818064  \n Points: 385 \n # Comments: 116 ",
+    "title": "Always the one reaching out? Good. Stay that way.",
+    "url": "https://soonly.com/always-the-one-reaching-out/",
+    "summary": " Article URL:  https://soonly.com/always-the-one-reaching-out/  \n Comments URL:  https://news.ycombinator.com/item?id=50832504  \n Points: 9 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-09T11:32:53.318098+00:00"
+    "researched_at": "2026-12-10T03:11:28.520180+00:00"
   }
 ]
