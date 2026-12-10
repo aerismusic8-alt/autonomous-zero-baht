@@ -3575,3 +3575,22 @@
 {"timestamp": "2026-12-10T03:11:28.522466+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-10T03:11:28.522580+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-10T03:11:28.522756+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-10T22:54:19.092103+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-10T22:54:19.115497+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.115941+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-10T22:54:19.116412+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-10T22:54:19.198582+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-10T22:54:19.495530+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-10T22:54:19.496407+00:00", "event": "draft_created", "draft_id": "worst-car-rental-ever", "path": "data/content/drafts/worst-car-rental-ever.json"}
+{"timestamp": "2026-12-10T22:54:19.496594+00:00", "event": "draft_created", "draft_id": "visualizing-code-helps-a-lot", "path": "data/content/drafts/visualizing-code-helps-a-lot.json"}
+{"timestamp": "2026-12-10T22:54:19.496745+00:00", "event": "draft_created", "draft_id": "netanyahu-is-ousted-as-prime-minister-of-israel", "path": "data/content/drafts/netanyahu-is-ousted-as-prime-minister-of-israel.json"}
+{"timestamp": "2026-12-10T22:54:19.496868+00:00", "event": "draft_created", "draft_id": "mytcl-is-a-tcl-tk-ide", "path": "data/content/drafts/mytcl-is-a-tcl-tk-ide.json"}
+{"timestamp": "2026-12-10T22:54:19.496991+00:00", "event": "draft_created", "draft_id": "multifactor-yc-f25-is-hiring-an-agent-infrastructure-engineer-in-san-francisco", "path": "data/content/drafts/multifactor-yc-f25-is-hiring-an-agent-infrastructure-engineer-in-san-francisco.json"}
+{"timestamp": "2026-12-10T22:54:19.497079+00:00", "event": "draft_validation", "path": "data/content/drafts/worst-car-rental-ever.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.497143+00:00", "event": "draft_validation", "path": "data/content/drafts/visualizing-code-helps-a-lot.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.497200+00:00", "event": "draft_validation", "path": "data/content/drafts/netanyahu-is-ousted-as-prime-minister-of-israel.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.497253+00:00", "event": "draft_validation", "path": "data/content/drafts/mytcl-is-a-tcl-tk-ide.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.497306+00:00", "event": "draft_validation", "path": "data/content/drafts/multifactor-yc-f25-is-hiring-an-agent-infrastructure-engineer-in-san-francisco.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-10T22:54:19.497426+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-10T22:54:19.497502+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-10T22:54:19.497681+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
