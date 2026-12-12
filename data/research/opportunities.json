@@ -1,104 +1,98 @@
 [
   {
-    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-    "summary": " Article URL:  https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/  \n Comments URL:  https://news.ycombinator.com/item?id=50851912  \n Points: 238 \n # Comments: 89 ",
+    "title": "TensorFlow Enters Maintenance Mode",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "summary": " Article URL:  https://developers.googleblog.com/whats-new-in-tensorflow-222/  \n Comments URL:  https://news.ycombinator.com/item?id=50860741  \n Points: 115 \n # Comments: 28 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-11T15:14:31.254260+00:00"
+    "researched_at": "2026-12-12T09:40:32.121324+00:00"
   },
   {
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "summary": " Article URL:  https://www.anthropic.com/news/risk-report-updates  \n Comments URL:  https://news.ycombinator.com/item?id=50850547  \n Points: 104 \n # Comments: 81 ",
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "url": "https://eraofai.org/",
+    "summary": " Article URL:  https://eraofai.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50861666  \n Points: 62 \n # Comments: 21 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-11T15:14:31.254266+00:00"
+    "researched_at": "2026-12-12T09:40:32.121318+00:00"
   },
   {
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "summary": " Article URL:  https://twitter.com/franzbruckhoff/status/2130839147124519241  \n Comments URL:  https://news.ycombinator.com/item?id=50847856  \n Points: 801 \n # Comments: 411 ",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "summary": " Article URL:  https://www.danshapiro.com/blog/2026/12/search-smuggling/  \n Comments URL:  https://news.ycombinator.com/item?id=50863065  \n Points: 75 \n # Comments: 24 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-11T15:14:31.254284+00:00"
+    "researched_at": "2026-12-12T09:40:32.121311+00:00"
   },
   {
-    "title": "OpenFace – a permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "summary": " Article URL:  https://openface.co/  \n Comments URL:  https://news.ycombinator.com/item?id=50850418  \n Points: 193 \n # Comments: 48 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-11T15:14:31.254274+00:00"
-  },
-  {
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "summary": "  https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50848787  \n Points: 757 \n # Comments: 138 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-11T15:14:31.254282+00:00"
-  },
-  {
-    "title": "How to Make Real Pixel Art Games with AI",
-    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-    "summary": " Article URL:  https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai  \n Comments URL:  https://news.ycombinator.com/item?id=50849320  \n Points: 216 \n # Comments: 119 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-11T15:14:31.254279+00:00"
-  },
-  {
-    "title": "HashiCorp hasn't updated about the breach since 44 hours",
-    "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-    "summary": " Article URL:  https://twitter.com/GergelyOrosz/status/2131369752366821563  \n Comments URL:  https://news.ycombinator.com/item?id=50852885  \n Points: 39 \n # Comments: 7 ",
+    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "summary": " Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by \"Adding to home screen\" from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24/7. A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post). \n \n Comments URL:  https://news.ycombinator.com/item?id=50863119  \n Points: 10 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-11T15:14:31.254247+00:00"
+    "researched_at": "2026-12-12T09:40:32.121307+00:00"
   },
   {
-    "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-    "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-    "summary": " Article URL:  https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/  \n Comments URL:  https://news.ycombinator.com/item?id=50850750  \n Points: 175 \n # Comments: 86 ",
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "summary": " Article URL:  https://portablemarkdown.com  \n Comments URL:  https://news.ycombinator.com/item?id=50859578  \n Points: 394 \n # Comments: 165 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-11T15:14:31.254264+00:00"
+    "researched_at": "2026-12-12T09:40:32.121334+00:00"
   },
   {
-    "title": "Compromising Global Passport, Visa and Immigration Systems",
-    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-    "summary": " Article URL:  https://eaton-works.com/2026/12/10/god-mode-at-the-border/  \n Comments URL:  https://news.ycombinator.com/item?id=50850084  \n Points: 232 \n # Comments: 74 ",
+    "title": "Notes on the TRACE Act",
+    "url": "https://neilmacintyre.com/posts/trace-act/",
+    "summary": " Article URL:  https://neilmacintyre.com/posts/trace-act/  \n Comments URL:  https://news.ycombinator.com/item?id=50862859  \n Points: 98 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-11T15:14:31.254277+00:00"
+    "researched_at": "2026-12-12T09:40:32.121315+00:00"
   },
   {
-    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "summary": " Article URL:  https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants  \n Comments URL:  https://news.ycombinator.com/item?id=50852005  \n Points: 873 \n # Comments: 360 ",
+    "title": "Humans Have Rights. Machines Do Not",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "summary": " Article URL:  https://spectrum.ieee.org/human-vs-machine-rights  \n Comments URL:  https://news.ycombinator.com/item?id=50863491  \n Points: 116 \n # Comments: 71 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-11T15:14:31.254256+00:00"
+    "researched_at": "2026-12-12T09:40:32.121289+00:00"
+  },
+  {
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "summary": " Article URL:  https://asteriskmag.com/issues/15/how-diplomats-see-the-world  \n Comments URL:  https://news.ycombinator.com/item?id=50861500  \n Points: 224 \n # Comments: 58 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-12T09:40:32.121321+00:00"
+  },
+  {
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "summary": " Article URL:  https://moreisdifferent.blog/p/detecting-random-number-generator  \n Comments URL:  https://news.ycombinator.com/item?id=50859662  \n Points: 313 \n # Comments: 63 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-12T09:40:32.121329+00:00"
+  },
+  {
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "summary": " Article URL:  https://github.com/jart/cosmopolitan/releases/tag/5.0.0  \n Comments URL:  https://news.ycombinator.com/item?id=50860580  \n Points: 273 \n # Comments: 66 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-12T09:40:32.121327+00:00"
   }
 ]
