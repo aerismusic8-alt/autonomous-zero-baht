@@ -1,96 +1,98 @@
 [
   {
-    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-    "summary": " Article URL:  https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/  \n Comments URL:  https://news.ycombinator.com/item?id=50888828  \n Points: 19 \n # Comments: 18 ",
+    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+    "summary": " Article URL:  https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/  \n Comments URL:  https://news.ycombinator.com/item?id=50903429  \n Points: 30 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T14:17:26.847567+00:00"
+    "researched_at": "2026-12-15T13:59:44.776708+00:00"
   },
   {
-    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-    "summary": " Article URL:  https://tadhglewis.dev/github-sponsors-not-paid/  \n Comments URL:  https://news.ycombinator.com/item?id=50888574  \n Points: 629 \n # Comments: 88 ",
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "summary": " Article URL:  https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026  \n Comments URL:  https://news.ycombinator.com/item?id=50899849  \n Points: 94 \n # Comments: 44 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T14:17:26.847576+00:00"
+    "researched_at": "2026-12-15T13:59:44.776718+00:00"
   },
   {
-    "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-    "url": "https://clackety.hunvreus.workers.dev/",
-    "summary": " I used this in  https://classy.md  initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing. \n \n Comments URL:  https://news.ycombinator.com/item?id=50888820  \n Points: 24 \n # Comments: 10 ",
+    "title": "Beal's Conjecture Solved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "summary": " Article URL:  https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50902382  \n Points: 94 \n # Comments: 72 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-15T13:59:44.776712+00:00"
+  },
+  {
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "summary": " Article URL:  https://math.mit.edu/~drew/alpoge-anon-claude/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50899093  \n Points: 125 \n # Comments: 108 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847574+00:00"
+    "researched_at": "2026-12-15T13:59:44.776727+00:00"
   },
   {
-    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-    "url": "https://colo.to/vtv.html",
-    "summary": " Article URL:  https://colo.to/vtv.html  \n Comments URL:  https://news.ycombinator.com/item?id=50883499  \n Points: 103 \n # Comments: 14 ",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "summary": " Article URL:  https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/  \n Comments URL:  https://news.ycombinator.com/item?id=50897197  \n Points: 269 \n # Comments: 63 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847584+00:00"
+    "researched_at": "2026-12-15T13:59:44.776730+00:00"
   },
   {
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
-    "summary": " Article URL:  https://status.hashicorp.com  \n Comments URL:  https://news.ycombinator.com/item?id=50889233  \n Points: 31 \n # Comments: 9 ",
+    "title": "Technical Review at Oxide",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "summary": " Article URL:  https://rfd.shared.oxide.computer/rfd/0801  \n Comments URL:  https://news.ycombinator.com/item?id=50895419  \n Points: 430 \n # Comments: 135 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847561+00:00"
+    "researched_at": "2026-12-15T13:59:44.776735+00:00"
   },
   {
-    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "summary": " Article URL:  https://github.com/google-antigravity/antigravity-cli/issues/1641  \n Comments URL:  https://news.ycombinator.com/item?id=50888073  \n Points: 162 \n # Comments: 83 ",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "summary": " Article URL:  https://jonathannen.com/principles-of-loop-engineering/  \n Comments URL:  https://news.ycombinator.com/item?id=50903585  \n Points: 147 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847582+00:00"
+    "researched_at": "2026-12-15T13:59:44.776702+00:00"
   },
   {
-    "title": "Falsehoods programmers believe about fonts (2018)",
-    "url": "https://github.com/RoelN/Font-Falsehoods",
-    "summary": " Article URL:  https://github.com/RoelN/Font-Falsehoods  \n Comments URL:  https://news.ycombinator.com/item?id=50889875  \n Points: 10 \n # Comments: 5 ",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "summary": " Article URL:  https://github.com/ds-kimi/keytremor  \n Comments URL:  https://news.ycombinator.com/item?id=50896804  \n Points: 388 \n # Comments: 126 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847555+00:00"
+    "researched_at": "2026-12-15T13:59:44.776732+00:00"
   },
   {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "summary": " Article URL:  https://api-docs.deepseek.com/zh-cn/updates/  \n Comments URL:  https://news.ycombinator.com/item?id=50889013  \n Points: 462 \n # Comments: 213 ",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/",
+    "summary": " Article URL:  https://taggart-tech.com/edge/  \n Comments URL:  https://news.ycombinator.com/item?id=50899866  \n Points: 159 \n # Comments: 70 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847564+00:00"
+    "researched_at": "2026-12-15T13:59:44.776715+00:00"
   },
   {
-    "title": "Be sure to clean up your SPF records when moving hosts",
-    "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-    "summary": " Article URL:  https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/  \n Comments URL:  https://news.ycombinator.com/item?id=50883376  \n Points: 130 \n # Comments: 36 ",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "summary": " Article URL:  https://simonwillison.net/2026/Dec/13/astra-is-a-beast/  \n Comments URL:  https://news.ycombinator.com/item?id=50899404  \n Points: 734 \n # Comments: 332 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847586+00:00"
-  },
-  {
-    "title": "Advent of NT4",
-    "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-    "summary": " Article URL:  https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html  \n Comments URL:  https://news.ycombinator.com/item?id=50888384  \n Points: 60 \n # Comments: 13 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-14T14:17:26.847579+00:00"
+    "researched_at": "2026-12-15T13:59:44.776721+00:00"
   }
 ]
