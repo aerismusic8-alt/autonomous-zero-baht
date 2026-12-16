@@ -1,98 +1,104 @@
 [
   {
-    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-    "summary": " Article URL:  https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/  \n Comments URL:  https://news.ycombinator.com/item?id=50903429  \n Points: 30 \n # Comments: 1 ",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "summary": " Article URL:  https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/  \n Comments URL:  https://news.ycombinator.com/item?id=50913660  \n Points: 126 \n # Comments: 48 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-15T13:59:44.776708+00:00"
+    "researched_at": "2026-12-16T08:38:30.863749+00:00"
   },
   {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "summary": " Article URL:  https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026  \n Comments URL:  https://news.ycombinator.com/item?id=50899849  \n Points: 94 \n # Comments: 44 ",
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "url": "https://github.com/yazinsai/localgpt",
+    "summary": " Article URL:  https://github.com/yazinsai/localgpt  \n Comments URL:  https://news.ycombinator.com/item?id=50914919  \n Points: 4 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-15T13:59:44.776718+00:00"
+    "researched_at": "2026-12-16T08:38:30.863741+00:00"
   },
   {
-    "title": "Beal's Conjecture Solved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-    "summary": " Article URL:  https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50902382  \n Points: 94 \n # Comments: 72 ",
+    "title": "Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors",
+    "url": "https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html",
+    "summary": " Article URL:  https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html  \n Comments URL:  https://news.ycombinator.com/item?id=50915552  \n Points: 8 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-15T13:59:44.776712+00:00"
+    "researched_at": "2026-12-16T08:38:30.863720+00:00"
   },
   {
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "summary": " Article URL:  https://math.mit.edu/~drew/alpoge-anon-claude/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50899093  \n Points: 125 \n # Comments: 108 ",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "summary": " Article URL:  https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026  \n Comments URL:  https://news.ycombinator.com/item?id=50914594  \n Points: 84 \n # Comments: 18 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-16T08:38:30.863744+00:00"
+  },
+  {
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "summary": " Article URL:  https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/  \n Comments URL:  https://news.ycombinator.com/item?id=50913292  \n Points: 59 \n # Comments: 55 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-16T08:38:30.863751+00:00"
+  },
+  {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/  \n Comments URL:  https://news.ycombinator.com/item?id=50914441  \n Points: 183 \n # Comments: 111 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-16T08:38:30.863747+00:00"
+  },
+  {
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "summary": "  https://web.archive.org/web/20261216004833/https://openintel...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50913048  \n Points: 742 \n # Comments: 256 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776727+00:00"
+    "researched_at": "2026-12-16T08:38:30.863754+00:00"
   },
   {
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "summary": " Article URL:  https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/  \n Comments URL:  https://news.ycombinator.com/item?id=50897197  \n Points: 269 \n # Comments: 63 ",
+    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "url": "https://sparkyniner.github.io/undertone/",
+    "summary": " hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source.  https://github.com/sparkyniner/undertone  \n \n Comments URL:  https://news.ycombinator.com/item?id=50914988  \n Points: 43 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776730+00:00"
+    "researched_at": "2026-12-16T08:38:30.863737+00:00"
   },
   {
-    "title": "Technical Review at Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "summary": " Article URL:  https://rfd.shared.oxide.computer/rfd/0801  \n Comments URL:  https://news.ycombinator.com/item?id=50895419  \n Points: 430 \n # Comments: 135 ",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "summary": " Article URL:  https://www.youtube.com/watch?v=1Lka-hNXP74  \n Comments URL:  https://news.ycombinator.com/item?id=50912948  \n Points: 588 \n # Comments: 128 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776735+00:00"
+    "researched_at": "2026-12-16T08:38:30.863756+00:00"
   },
   {
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "summary": " Article URL:  https://jonathannen.com/principles-of-loop-engineering/  \n Comments URL:  https://news.ycombinator.com/item?id=50903585  \n Points: 147 \n # Comments: 77 ",
+    "title": "I don't want to brag but I solved cell phones in the classroom",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "summary": " Article URL:  https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved  \n Comments URL:  https://news.ycombinator.com/item?id=50915069  \n Points: 287 \n # Comments: 169 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776702+00:00"
-  },
-  {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "summary": " Article URL:  https://github.com/ds-kimi/keytremor  \n Comments URL:  https://news.ycombinator.com/item?id=50896804  \n Points: 388 \n # Comments: 126 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776732+00:00"
-  },
-  {
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "url": "https://taggart-tech.com/edge/",
-    "summary": " Article URL:  https://taggart-tech.com/edge/  \n Comments URL:  https://news.ycombinator.com/item?id=50899866  \n Points: 159 \n # Comments: 70 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776715+00:00"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "summary": " Article URL:  https://simonwillison.net/2026/Dec/13/astra-is-a-beast/  \n Comments URL:  https://news.ycombinator.com/item?id=50899404  \n Points: 734 \n # Comments: 332 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-15T13:59:44.776721+00:00"
+    "researched_at": "2026-12-16T08:38:30.863727+00:00"
   }
 ]
