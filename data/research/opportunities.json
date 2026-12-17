@@ -1,100 +1,98 @@
 [
   {
-    "title": "Show HN: A relief map you can pour water on",
-    "url": "https://tactile.earth/cloudburst/",
-    "summary": " Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM \n \n Comments URL:  https://news.ycombinator.com/item?id=50924255  \n Points: 31 \n # Comments: 7 ",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "summary": " According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature.  https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...   https://windscribe.com/blog/windscribe-is-leaving-canada/  \n \n Co",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T21:08:24.977111+00:00"
+    "researched_at": "2026-12-17T05:58:33.101233+00:00"
   },
   {
-    "title": "OpenCode – Degraded Performance",
-    "url": "https://opencode.ai/status/",
-    "summary": " Article URL:  https://opencode.ai/status/  \n Comments URL:  https://news.ycombinator.com/item?id=50926021  \n Points: 3 \n # Comments: 0 ",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "summary": " Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T21:08:24.977078+00:00"
+    "researched_at": "2026-12-17T05:58:33.101247+00:00"
   },
   {
     "title": "Muse Ember 1.1",
     "url": "https://dev.meta.ai/models/muse-ember",
-    "summary": " Article URL:  https://dev.meta.ai/models/muse-ember  \n Comments URL:  https://news.ycombinator.com/item?id=50925648  \n Points: 10 \n # Comments: 3 ",
+    "summary": " Article URL:  https://dev.meta.ai/models/muse-ember  \n Comments URL:  https://news.ycombinator.com/item?id=50925648  \n Points: 163 \n # Comments: 70 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T21:08:24.977087+00:00"
+    "researched_at": "2026-12-17T05:58:33.101251+00:00"
   },
   {
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "summary": " Article URL:  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/  \n Comments URL:  https://news.ycombinator.com/item?id=50925298  \n Points: 69 \n # Comments: 13 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T21:08:24.977091+00:00"
-  },
-  {
-    "title": "Xorg-Server 26.1.0",
-    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-    "summary": " Article URL:  https://lists.x.org/archives/xorg-announce/2026-December/003775.html  \n Comments URL:  https://news.ycombinator.com/item?id=50925118  \n Points: 31 \n # Comments: 2 ",
+    "title": "Windscribe Is Leaving Canada",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "summary": " Article URL:  https://windscribe.com/blog/windscribe-is-leaving-canada/  \n Comments URL:  https://news.ycombinator.com/item?id=50926931  \n Points: 254 \n # Comments: 30 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977097+00:00"
+    "researched_at": "2026-12-17T05:58:33.101249+00:00"
   },
   {
-    "title": "The End of Anna's Archive",
-    "url": "https://annas-archive.gl/",
-    "summary": " Article URL:  https://annas-archive.gl/  \n Comments URL:  https://news.ycombinator.com/item?id=50924202  \n Points: 1072 \n # Comments: 252 ",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "summary": " Article URL:  https://www.pgbouncer.org/changelog.html#pgbouncer-126x  \n Comments URL:  https://news.ycombinator.com/item?id=50928992  \n Points: 112 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977113+00:00"
+    "researched_at": "2026-12-17T05:58:33.101219+00:00"
   },
   {
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "summary": " Article URL:  https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/  \n Comments URL:  https://news.ycombinator.com/item?id=50924548  \n Points: 125 \n # Comments: 29 ",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "summary": "  https://agus.red/DirtyWrap  \n \n Comments URL:  https://news.ycombinator.com/item?id=50928210  \n Points: 259 \n # Comments: 89 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977103+00:00"
+    "researched_at": "2026-12-17T05:58:33.101221+00:00"
   },
   {
-    "title": "Own Your Phone Initiative",
-    "url": "https://www.ownyourphone.org/",
-    "summary": " Article URL:  https://www.ownyourphone.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50925154  \n Points: 116 \n # Comments: 25 ",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "summary": " Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here. \n \n Comments URL:  https://news.ycombinator.com/item?id=50927814  \n Points: 1321 \n # Comments: 592 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977094+00:00"
+    "researched_at": "2026-12-17T05:58:33.101240+00:00"
   },
   {
-    "title": "Missouri governor declares state of emergency over escalating cyber threats",
-    "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-    "summary": " Article URL:  https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further  \n Comments URL:  https://news.ycombinator.com/item?id=50924605  \n Points: 83 \n # Comments: 44 ",
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "summary": " Article URL:  https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/  \n Comments URL:  https://news.ycombinator.com/item?id=50930674  \n Points: 56 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977100+00:00"
+    "researched_at": "2026-12-17T05:58:33.101207+00:00"
   },
   {
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "summary": " Article URL:  https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50924467  \n Points: 65 \n # Comments: 16 ",
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "summary": " Article URL:  https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades  \n Comments URL:  https://news.ycombinator.com/item?id=50927987  \n Points: 63 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T21:08:24.977108+00:00"
+    "researched_at": "2026-12-17T05:58:33.101224+00:00"
+  },
+  {
+    "title": "A woman buried in France 23k years ago carried Siberian DNA",
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "summary": " Article URL:  https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635  \n Comments URL:  https://news.ycombinator.com/item?id=50929378  \n Points: 48 \n # Comments: 7 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T05:58:33.101216+00:00"
   }
 ]

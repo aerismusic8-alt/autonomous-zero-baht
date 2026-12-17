@@ -1,11 +1,11 @@
 [
   {
-    "path": "data/content/drafts/show-hn-a-relief-map-you-can-pour-water-on.json",
+    "path": "data/content/drafts/tell-hn-canada-just-passed-privacy-destroying-bill-c-22-companies-are-leaving.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/opencode-degraded-performance.json",
+    "path": "data/content/drafts/show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.json",
     "passed": true,
     "errors": []
   },
@@ -15,12 +15,12 @@
     "errors": []
   },
   {
-    "path": "data/content/drafts/gemini-live-1-and-gemini-live-duplex-1.json",
+    "path": "data/content/drafts/windscribe-is-leaving-canada.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/xorg-server-26-1-0.json",
+    "path": "data/content/drafts/pgbouncer-1-26-2-fixes-10-cves-including-login-with-the-password-md5.json",
     "passed": true,
     "errors": []
   }
