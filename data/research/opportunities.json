@@ -8,7 +8,7 @@
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-17T05:58:33.101233+00:00"
+    "researched_at": "2026-12-17T13:15:18.376398+00:00"
   },
   {
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
@@ -19,80 +19,82 @@
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-17T05:58:33.101247+00:00"
+    "researched_at": "2026-12-17T13:15:18.376411+00:00"
   },
   {
-    "title": "Muse Ember 1.1",
-    "url": "https://dev.meta.ai/models/muse-ember",
-    "summary": " Article URL:  https://dev.meta.ai/models/muse-ember  \n Comments URL:  https://news.ycombinator.com/item?id=50925648  \n Points: 163 \n # Comments: 70 ",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "summary": " My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 \n \n Comments URL:  https://news.ycombinator.com/item?id=50933107  \n Points: 263 \n # Comments: 105 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-17T05:58:33.101251+00:00"
+    "researched_at": "2026-12-17T13:15:18.376372+00:00"
+  },
+  {
+    "title": "Do you notice any change in the quality of software around you?",
+    "url": "https://news.ycombinator.com/item?id=50934336",
+    "summary": " With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial improvement in 2026? Like your banking, insurance company, government portals, software inside your car, enterprise software, etc. becomes substantially better and “pain free” to use? \n \n Comments URL:  https://news.ycombinator.com/item?id=50934336  \n Points: 19 \n # Comments: 38 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-17T13:15:18.376351+00:00"
   },
   {
     "title": "Windscribe Is Leaving Canada",
     "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-    "summary": " Article URL:  https://windscribe.com/blog/windscribe-is-leaving-canada/  \n Comments URL:  https://news.ycombinator.com/item?id=50926931  \n Points: 254 \n # Comments: 30 ",
+    "summary": " Article URL:  https://windscribe.com/blog/windscribe-is-leaving-canada/  \n Comments URL:  https://news.ycombinator.com/item?id=50926931  \n Points: 549 \n # Comments: 117 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101249+00:00"
+    "researched_at": "2026-12-17T13:15:18.376415+00:00"
+  },
+  {
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "summary": " Article URL:  https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html  \n Comments URL:  https://news.ycombinator.com/item?id=50934184  \n Points: 23 \n # Comments: 13 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T13:15:18.376360+00:00"
   },
   {
     "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
     "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-    "summary": " Article URL:  https://www.pgbouncer.org/changelog.html#pgbouncer-126x  \n Comments URL:  https://news.ycombinator.com/item?id=50928992  \n Points: 112 \n # Comments: 13 ",
+    "summary": " Article URL:  https://www.pgbouncer.org/changelog.html#pgbouncer-126x  \n Comments URL:  https://news.ycombinator.com/item?id=50928992  \n Points: 226 \n # Comments: 60 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101219+00:00"
+    "researched_at": "2026-12-17T13:15:18.376380+00:00"
   },
   {
     "title": "Linux privilege escalation on every kernel from v4.20",
     "url": "https://seclists.org/oss-sec/2026/q4/1214",
-    "summary": "  https://agus.red/DirtyWrap  \n \n Comments URL:  https://news.ycombinator.com/item?id=50928210  \n Points: 259 \n # Comments: 89 ",
+    "summary": "  https://agus.red/DirtyWrap  \n \n Comments URL:  https://news.ycombinator.com/item?id=50928210  \n Points: 495 \n # Comments: 195 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101221+00:00"
+    "researched_at": "2026-12-17T13:15:18.376383+00:00"
   },
   {
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "summary": " Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here. \n \n Comments URL:  https://news.ycombinator.com/item?id=50927814  \n Points: 1321 \n # Comments: 592 ",
+    "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+    "url": "https://news.ycombinator.com/item?id=50933620",
+    "summary": " It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time \n \n Comments URL:  https://news.ycombinator.com/item?id=50933620  \n Points: 98 \n # Comments: 122 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101240+00:00"
-  },
-  {
-    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-    "summary": " Article URL:  https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/  \n Comments URL:  https://news.ycombinator.com/item?id=50930674  \n Points: 56 \n # Comments: 37 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101207+00:00"
-  },
-  {
-    "title": "CU scientists discover first new land mammal from the US in 8 decades",
-    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-    "summary": " Article URL:  https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades  \n Comments URL:  https://news.ycombinator.com/item?id=50927987  \n Points: 63 \n # Comments: 6 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101224+00:00"
+    "researched_at": "2026-12-17T13:15:18.376367+00:00"
   },
   {
     "title": "A woman buried in France 23k years ago carried Siberian DNA",
     "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-    "summary": " Article URL:  https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635  \n Comments URL:  https://news.ycombinator.com/item?id=50929378  \n Points: 48 \n # Comments: 7 ",
+    "summary": " Article URL:  https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635  \n Comments URL:  https://news.ycombinator.com/item?id=50929378  \n Points: 101 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T05:58:33.101216+00:00"
+    "researched_at": "2026-12-17T13:15:18.376376+00:00"
   }
 ]

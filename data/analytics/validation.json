@@ -10,17 +10,17 @@
     "errors": []
   },
   {
-    "path": "data/content/drafts/muse-ember-1-1.json",
+    "path": "data/content/drafts/opus5-5-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/do-you-notice-any-change-in-the-quality-of-software-around-you.json",
     "passed": true,
     "errors": []
   },
   {
     "path": "data/content/drafts/windscribe-is-leaving-canada.json",
-    "passed": true,
-    "errors": []
-  },
-  {
-    "path": "data/content/drafts/pgbouncer-1-26-2-fixes-10-cves-including-login-with-the-password-md5.json",
     "passed": true,
     "errors": []
   }
