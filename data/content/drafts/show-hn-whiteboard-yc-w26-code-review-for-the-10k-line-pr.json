@@ -1,0 +1,27 @@
+{
+  "id": "show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr",
+  "created_at": "2026-12-17T22:09:22.506411+00:00",
+  "source_title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+  "source_url": "https://whiteboard.build/",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse:  https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less te",
+      "source_url": "https://whiteboard.build/"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Show HN: Whiteboard (YC W26) – code review for the 10k-line PR\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://whiteboard.build/",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Show HN: Whiteboard (YC W26) – code review for the 10k-line PR อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://whiteboard.build/",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
