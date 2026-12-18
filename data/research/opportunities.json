@@ -1,98 +1,98 @@
 [
   {
-    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-    "url": "https://www.gr.inc/releases/relic",
-    "summary": " Article URL:  https://www.gr.inc/releases/relic  \n Comments URL:  https://news.ycombinator.com/item?id=50946994  \n Points: 73 \n # Comments: 30 ",
+    "title": "Muse Glimmer 30B",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "summary": " Article URL:  https://dev.meta.ai/models/muse-glimmer  \n Comments URL:  https://news.ycombinator.com/item?id=50957517  \n Points: 9 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T12:53:24.206896+00:00"
+    "researched_at": "2026-12-18T22:04:20.221981+00:00"
   },
   {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "url": "https://github.com/web-casa/divemakeup",
-    "summary": " Article URL:  https://github.com/web-casa/divemakeup  \n Comments URL:  https://news.ycombinator.com/item?id=50947359  \n Points: 155 \n # Comments: 74 ",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "summary": " Article URL:  https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc  \n Comments URL:  https://news.ycombinator.com/item?id=50955160  \n Points: 86 \n # Comments: 49 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T12:53:24.206886+00:00"
+    "researched_at": "2026-12-18T22:04:20.222004+00:00"
   },
   {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "summary": " Article URL:  https://hamel.dev/blog/posts/benchmarks/  \n Comments URL:  https://news.ycombinator.com/item?id=50948647  \n Points: 143 \n # Comments: 47 ",
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "summary": " Article URL:  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive  \n Comments URL:  https://news.ycombinator.com/item?id=50955630  \n Points: 129 \n # Comments: 22 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T12:53:24.206876+00:00"
+    "researched_at": "2026-12-18T22:04:20.221997+00:00"
   },
   {
-    "title": "The Hacker News community in your city",
-    "url": "https://meet.hn",
-    "summary": " Previously:  Show HN: Meet.hn – Meet the Hacker News community in your city  -  https://news.ycombinator.com/item?id=41539125  - Sept 2024 (372 comments) \n \n Comments URL:  https://news.ycombinator.com/item?id=50947153  \n Points: 511 \n # Comments: 178 ",
+    "title": "The Issue with Nvidia No One Is Talking About",
+    "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+    "summary": " Article URL:  https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking  \n Comments URL:  https://news.ycombinator.com/item?id=50957659  \n Points: 5 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206892+00:00"
+    "researched_at": "2026-12-18T22:04:20.221968+00:00"
   },
   {
-    "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-    "url": "https://www.fredrin.com",
-    "summary": " Article URL:  https://www.fredrin.com  \n Comments URL:  https://news.ycombinator.com/item?id=50948678  \n Points: 27 \n # Comments: 18 ",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "summary": " Article URL:  https://github.com/V3sr/chonk.cpp  \n Comments URL:  https://news.ycombinator.com/item?id=50956530  \n Points: 100 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206872+00:00"
+    "researched_at": "2026-12-18T22:04:20.221991+00:00"
   },
   {
-    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "summary": " Article URL:  https://github.com/jonathanmuller/NoModem  \n Comments URL:  https://news.ycombinator.com/item?id=50947421  \n Points: 334 \n # Comments: 88 ",
+    "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "summary": " Article URL:  https://knoxcall.com/blog/article/redis-github-breach-package-signing-key  \n Comments URL:  https://news.ycombinator.com/item?id=50957204  \n Points: 59 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206882+00:00"
+    "researched_at": "2026-12-18T22:04:20.221984+00:00"
   },
   {
-    "title": "My first hardware project in Shenzhen",
-    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-    "summary": " Article URL:  https://livingmechanisms.com/blog/piaf-in-shenzhen/  \n Comments URL:  https://news.ycombinator.com/item?id=50946561  \n Points: 122 \n # Comments: 56 ",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "summary": " Article URL:  https://www.cockroachlabs.com/blog/source-code-protection/  \n Comments URL:  https://news.ycombinator.com/item?id=50957123  \n Points: 68 \n # Comments: 52 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206900+00:00"
+    "researched_at": "2026-12-18T22:04:20.221987+00:00"
   },
   {
-    "title": "IP address retention by ISPs approved in Germany",
-    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-    "summary": " Article URL:  https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328  \n Comments URL:  https://news.ycombinator.com/item?id=50950000  \n Points: 119 \n # Comments: 71 ",
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+    "summary": " Article URL:  https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/  \n Comments URL:  https://news.ycombinator.com/item?id=50957554  \n Points: 24 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206863+00:00"
+    "researched_at": "2026-12-18T22:04:20.221976+00:00"
   },
   {
-    "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-    "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-    "summary": " Article URL:  https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm  \n Comments URL:  https://news.ycombinator.com/item?id=50950255  \n Points: 0 \n # Comments: 0 ",
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "summary": " Article URL:  https://therecord.media/british-tax-agency-hacked-and-never-told-victims  \n Comments URL:  https://news.ycombinator.com/item?id=50955223  \n Points: 244 \n # Comments: 54 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206852+00:00"
+    "researched_at": "2026-12-18T22:04:20.222001+00:00"
   },
   {
-    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "url": "https://arxiv.org/abs/2612.26424",
-    "summary": " Article URL:  https://arxiv.org/abs/2612.26424  \n Comments URL:  https://news.ycombinator.com/item?id=50946331  \n Points: 128 \n # Comments: 27 ",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "summary": " Article URL:  https://project-elyx.github.io/ATor/  \n Comments URL:  https://news.ycombinator.com/item?id=50955002  \n Points: 642 \n # Comments: 206 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T12:53:24.206904+00:00"
+    "researched_at": "2026-12-18T22:04:20.222007+00:00"
   }
 ]
