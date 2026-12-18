@@ -1,16 +1,5 @@
 [
   {
-    "content_id": "sprites-yc-w22-is-hiring-an-ai-harness-engineer-in-san-francisco",
-    "impressions": null,
-    "clicks": null,
-    "conversions": null,
-    "revenue": null,
-    "currency": null,
-    "verified": false,
-    "source": null,
-    "recorded_at": "2026-12-18T05:29:26.642086+00:00"
-  },
-  {
     "content_id": "relic-y2k-is-a-new-model-trained-with-a-knowledge-cutoff-of-31st-december-1999",
     "impressions": null,
     "clicks": null,
@@ -19,10 +8,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T05:29:26.642092+00:00"
+    "recorded_at": "2026-12-18T12:53:24.210353+00:00"
   },
   {
-    "content_id": "1-expanding-the-horizon-of-physical-autonomy",
+    "content_id": "open-source-30-mb-go-alternative-to-openai-skydive",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -30,7 +19,18 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T05:29:26.642094+00:00"
+    "recorded_at": "2026-12-18T12:53:24.210358+00:00"
+  },
+  {
+    "content_id": "lies-damned-lies-and-ai-benchmarks",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-18T12:53:24.210361+00:00"
   },
   {
     "content_id": "the-hacker-news-community-in-your-city",
@@ -41,10 +41,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T05:29:26.642097+00:00"
+    "recorded_at": "2026-12-18T12:53:24.210363+00:00"
   },
   {
-    "content_id": "show-hn-kitten-red-compression-ratios-close-to-zlib-9-lz4-like-decode-speed",
+    "content_id": "show-hn-fredrin-com-the-multiplayer-software-factory",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -52,6 +52,6 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T05:29:26.642098+00:00"
+    "recorded_at": "2026-12-18T12:53:24.210365+00:00"
   }
 ]

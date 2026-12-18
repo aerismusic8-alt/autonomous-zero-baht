@@ -1,16 +1,16 @@
 [
   {
-    "path": "data/content/drafts/sprites-yc-w22-is-hiring-an-ai-harness-engineer-in-san-francisco.json",
-    "passed": true,
-    "errors": []
-  },
-  {
     "path": "data/content/drafts/relic-y2k-is-a-new-model-trained-with-a-knowledge-cutoff-of-31st-december-1999.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/1-expanding-the-horizon-of-physical-autonomy.json",
+    "path": "data/content/drafts/open-source-30-mb-go-alternative-to-openai-skydive.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/lies-damned-lies-and-ai-benchmarks.json",
     "passed": true,
     "errors": []
   },
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "path": "data/content/drafts/show-hn-kitten-red-compression-ratios-close-to-zlib-9-lz4-like-decode-speed.json",
+    "path": "data/content/drafts/show-hn-fredrin-com-the-multiplayer-software-factory.json",
     "passed": true,
     "errors": []
   }
