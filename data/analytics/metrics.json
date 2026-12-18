@@ -8,10 +8,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-17T22:09:22.509128+00:00"
+    "recorded_at": "2026-12-18T05:29:26.642086+00:00"
   },
   {
-    "content_id": "show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr",
+    "content_id": "relic-y2k-is-a-new-model-trained-with-a-knowledge-cutoff-of-31st-december-1999",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -19,10 +19,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-17T22:09:22.509135+00:00"
+    "recorded_at": "2026-12-18T05:29:26.642092+00:00"
   },
   {
-    "content_id": "mistral-5-nano-and-flash",
+    "content_id": "1-expanding-the-horizon-of-physical-autonomy",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -30,10 +30,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-17T22:09:22.509139+00:00"
+    "recorded_at": "2026-12-18T05:29:26.642094+00:00"
   },
   {
-    "content_id": "ai-companies-said-the-quiet-part-out-loud",
+    "content_id": "the-hacker-news-community-in-your-city",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -41,10 +41,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-17T22:09:22.509142+00:00"
+    "recorded_at": "2026-12-18T05:29:26.642097+00:00"
   },
   {
-    "content_id": "9-6-cve-in-redhat-s-keycloak-actively-being-exploited",
+    "content_id": "show-hn-kitten-red-compression-ratios-close-to-zlib-9-lz4-like-decode-speed",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -52,6 +52,6 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-17T22:09:22.509145+00:00"
+    "recorded_at": "2026-12-18T05:29:26.642098+00:00"
   }
 ]

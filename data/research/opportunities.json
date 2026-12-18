@@ -8,97 +8,89 @@
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-17T22:09:22.505039+00:00"
+    "researched_at": "2026-12-18T05:29:26.637935+00:00"
   },
   {
-    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "url": "https://whiteboard.build/",
-    "summary": " Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse:  https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less te",
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "url": "https://www.gr.inc/releases/relic",
+    "summary": " Article URL:  https://www.gr.inc/releases/relic  \n Comments URL:  https://news.ycombinator.com/item?id=50946994  \n Points: 6 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-17T22:09:22.505067+00:00"
+    "researched_at": "2026-12-18T05:29:26.637897+00:00"
   },
   {
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "summary": " Article URL:  https://mistral.ai/news/mistral-5/  \n Comments URL:  https://news.ycombinator.com/item?id=50940325  \n Points: 634 \n # Comments: 188 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-17T22:09:22.505075+00:00"
-  },
-  {
-    "title": "AI companies said the quiet part out loud",
-    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-    "summary": " Article URL:  https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud  \n Comments URL:  https://news.ycombinator.com/item?id=50943084  \n Points: 36 \n # Comments: 24 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-17T22:09:22.505031+00:00"
-  },
-  {
-    "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "summary": " Article URL:  https://nvd.nist.gov/vuln/detail/cve-2026-127227  \n Comments URL:  https://news.ycombinator.com/item?id=50942394  \n Points: 113 \n # Comments: 22 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-17T22:09:22.505045+00:00"
-  },
-  {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "summary": " Article URL:  https://www.terra.security/blog/1leak-1password-autofill-leak  \n Comments URL:  https://news.ycombinator.com/item?id=50939439  \n Points: 195 \n # Comments: 100 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-17T22:09:22.505079+00:00"
-  },
-  {
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "summary": " Article URL:  https://mojolang.org/releases/v1.3.0/  \n Comments URL:  https://news.ycombinator.com/item?id=50940786  \n Points: 65 \n # Comments: 23 ",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "summary": " Article URL:  https://www.pi.website/blog/pi1  \n Comments URL:  https://news.ycombinator.com/item?id=50945268  \n Points: 78 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T22:09:22.505071+00:00"
+    "researched_at": "2026-12-18T05:29:26.637923+00:00"
+  },
+  {
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "summary": " Article URL:  https://meet.hn  \n Comments URL:  https://news.ycombinator.com/item?id=50947153  \n Points: 14 \n # Comments: 1 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-18T05:29:26.637886+00:00"
+  },
+  {
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "summary": " Article URL:  https://github.com/FedNazar/KittenRed  \n Comments URL:  https://news.ycombinator.com/item?id=50944081  \n Points: 64 \n # Comments: 17 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-18T05:29:26.637931+00:00"
+  },
+  {
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "summary": " Article URL:  https://defensesindepth.bio/mathocalypse-tracker/  \n Comments URL:  https://news.ycombinator.com/item?id=50945279  \n Points: 105 \n # Comments: 84 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-18T05:29:26.637913+00:00"
   },
   {
     "title": "Magnolia, a free post-quantum CA operated in Europe",
     "url": "https://blog.magnolia-ca.eu/hello/",
-    "summary": " Article URL:  https://blog.magnolia-ca.eu/hello/  \n Comments URL:  https://news.ycombinator.com/item?id=50942178  \n Points: 35 \n # Comments: 3 ",
+    "summary": " Article URL:  https://blog.magnolia-ca.eu/hello/  \n Comments URL:  https://news.ycombinator.com/item?id=50942178  \n Points: 224 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T22:09:22.505049+00:00"
+    "researched_at": "2026-12-18T05:29:26.637951+00:00"
   },
   {
-    "title": "Go 1.28 Release Candidate is released",
-    "url": "https://go.dev/doc/go1.28",
-    "summary": " Article URL:  https://go.dev/doc/go1.28  \n Comments URL:  https://news.ycombinator.com/item?id=50938897  \n Points: 133 \n # Comments: 57 ",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "summary": "  https://cert.europa.eu/publications/security-advisories/2026...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50942394  \n Points: 320 \n # Comments: 96 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T22:09:22.505082+00:00"
+    "researched_at": "2026-12-18T05:29:26.637947+00:00"
   },
   {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "summary": " Article URL:  https://www.anthropic.com/conjectures  \n Comments URL:  https://news.ycombinator.com/item?id=50938868  \n Points: 385 \n # Comments: 224 ",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "summary": " Article URL:  https://github.com/tczajka/slow-sort  \n Comments URL:  https://news.ycombinator.com/item?id=50946046  \n Points: 18 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-17T22:09:22.505086+00:00"
+    "researched_at": "2026-12-18T05:29:26.637908+00:00"
+  },
+  {
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.26424  \n Comments URL:  https://news.ycombinator.com/item?id=50946331  \n Points: 33 \n # Comments: 7 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-18T05:29:26.637903+00:00"
   }
 ]
