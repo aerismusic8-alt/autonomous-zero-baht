@@ -3860,3 +3860,22 @@
 {"timestamp": "2026-12-18T22:04:20.225026+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-18T22:04:20.225200+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-18T22:04:20.225489+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-19T05:20:02.952602+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-19T05:20:02.968272+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:02.969019+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-19T05:20:02.969961+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-19T05:20:03.150149+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-19T05:20:04.952832+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-19T05:20:04.954005+00:00", "event": "draft_created", "draft_id": "muse-video-2", "path": "data/content/drafts/muse-video-2.json"}
+{"timestamp": "2026-12-19T05:20:04.954326+00:00", "event": "draft_created", "draft_id": "expanding-our-safeguards-on-ai-research", "path": "data/content/drafts/expanding-our-safeguards-on-ai-research.json"}
+{"timestamp": "2026-12-19T05:20:04.954609+00:00", "event": "draft_created", "draft_id": "ask-hn-how-can-one-help-improve-open-models", "path": "data/content/drafts/ask-hn-how-can-one-help-improve-open-models.json"}
+{"timestamp": "2026-12-19T05:20:04.954868+00:00", "event": "draft_created", "draft_id": "three-bugs-in-anthropic-s-verified-rattle-parser", "path": "data/content/drafts/three-bugs-in-anthropic-s-verified-rattle-parser.json"}
+{"timestamp": "2026-12-19T05:20:04.955130+00:00", "event": "draft_created", "draft_id": "redis-confirms-github-breach-hijacked-accounts-hit-signing-key", "path": "data/content/drafts/redis-confirms-github-breach-hijacked-accounts-hit-signing-key.json"}
+{"timestamp": "2026-12-19T05:20:04.955279+00:00", "event": "draft_validation", "path": "data/content/drafts/muse-video-2.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:04.955438+00:00", "event": "draft_validation", "path": "data/content/drafts/expanding-our-safeguards-on-ai-research.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:04.955569+00:00", "event": "draft_validation", "path": "data/content/drafts/ask-hn-how-can-one-help-improve-open-models.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:04.955696+00:00", "event": "draft_validation", "path": "data/content/drafts/three-bugs-in-anthropic-s-verified-rattle-parser.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:04.955822+00:00", "event": "draft_validation", "path": "data/content/drafts/redis-confirms-github-breach-hijacked-accounts-hit-signing-key.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-19T05:20:04.956051+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-19T05:20:04.956247+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-19T05:20:04.956562+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}

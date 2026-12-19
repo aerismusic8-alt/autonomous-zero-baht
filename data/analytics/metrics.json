@@ -1,6 +1,6 @@
 [
   {
-    "content_id": "muse-glimmer-30b",
+    "content_id": "muse-video-2",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -8,10 +8,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T22:04:20.225303+00:00"
+    "recorded_at": "2026-12-19T05:20:04.956366+00:00"
   },
   {
-    "content_id": "major-us-retailers-pull-ai-chatbot-toys-after-troubling-consumer-tests",
+    "content_id": "expanding-our-safeguards-on-ai-research",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -19,10 +19,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T22:04:20.225309+00:00"
+    "recorded_at": "2026-12-19T05:20:04.956382+00:00"
   },
   {
-    "content_id": "m-7-1-east-of-hokkaido-japan",
+    "content_id": "ask-hn-how-can-one-help-improve-open-models",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -30,10 +30,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T22:04:20.225311+00:00"
+    "recorded_at": "2026-12-19T05:20:04.956385+00:00"
   },
   {
-    "content_id": "the-issue-with-nvidia-no-one-is-talking-about",
+    "content_id": "three-bugs-in-anthropic-s-verified-rattle-parser",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -41,10 +41,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T22:04:20.225313+00:00"
+    "recorded_at": "2026-12-19T05:20:04.956387+00:00"
   },
   {
-    "content_id": "show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-chonk-cpp",
+    "content_id": "redis-confirms-github-breach-hijacked-accounts-hit-signing-key",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -52,6 +52,6 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-18T22:04:20.225315+00:00"
+    "recorded_at": "2026-12-19T05:20:04.956389+00:00"
   }
 ]

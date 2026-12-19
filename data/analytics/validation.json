@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/muse-glimmer-30b.json",
+    "path": "data/content/drafts/muse-video-2.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/major-us-retailers-pull-ai-chatbot-toys-after-troubling-consumer-tests.json",
+    "path": "data/content/drafts/expanding-our-safeguards-on-ai-research.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/m-7-1-east-of-hokkaido-japan.json",
+    "path": "data/content/drafts/ask-hn-how-can-one-help-improve-open-models.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/the-issue-with-nvidia-no-one-is-talking-about.json",
+    "path": "data/content/drafts/three-bugs-in-anthropic-s-verified-rattle-parser.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-chonk-cpp.json",
+    "path": "data/content/drafts/redis-confirms-github-breach-hijacked-accounts-hit-signing-key.json",
     "passed": true,
     "errors": []
   }

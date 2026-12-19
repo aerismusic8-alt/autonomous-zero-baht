@@ -1,98 +1,98 @@
 [
   {
-    "title": "Muse Glimmer 30B",
-    "url": "https://dev.meta.ai/models/muse-glimmer",
-    "summary": " Article URL:  https://dev.meta.ai/models/muse-glimmer  \n Comments URL:  https://news.ycombinator.com/item?id=50957517  \n Points: 9 \n # Comments: 1 ",
+    "title": "Muse Video 2",
+    "url": "https://dev.meta.ai/models/muse-video",
+    "summary": " Article URL:  https://dev.meta.ai/models/muse-video  \n Comments URL:  https://news.ycombinator.com/item?id=50960160  \n Points: 76 \n # Comments: 58 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T22:04:20.221981+00:00"
+    "researched_at": "2026-12-19T05:20:04.953007+00:00"
   },
   {
-    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-    "summary": " Article URL:  https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc  \n Comments URL:  https://news.ycombinator.com/item?id=50955160  \n Points: 86 \n # Comments: 49 ",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": " Article URL:  https://www.anthropic.com/news/expanding-safeguards-ai-research  \n Comments URL:  https://news.ycombinator.com/item?id=50960304  \n Points: 224 \n # Comments: 164 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T22:04:20.222004+00:00"
+    "researched_at": "2026-12-19T05:20:04.952999+00:00"
   },
   {
-    "title": "M 7.1 – East of Hokkaido, Japan",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-    "summary": " Article URL:  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive  \n Comments URL:  https://news.ycombinator.com/item?id=50955630  \n Points: 129 \n # Comments: 22 ",
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "summary": " in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? \n \n Comments URL:  https://news.ycombinator.com/item?id=50960937  \n Points: 99 \n # Comments: 31 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T22:04:20.221997+00:00"
+    "researched_at": "2026-12-19T05:20:04.952991+00:00"
   },
   {
-    "title": "The Issue with Nvidia No One Is Talking About",
-    "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-    "summary": " Article URL:  https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking  \n Comments URL:  https://news.ycombinator.com/item?id=50957659  \n Points: 5 \n # Comments: 0 ",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "summary": " Article URL:  https://modulovalue.com/blog/bugs-in-a-verified-parser/  \n Comments URL:  https://news.ycombinator.com/item?id=50958822  \n Points: 382 \n # Comments: 91 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.221968+00:00"
+    "researched_at": "2026-12-19T05:20:04.953010+00:00"
   },
   {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-    "url": "https://github.com/V3sr/chonk.cpp",
-    "summary": " Article URL:  https://github.com/V3sr/chonk.cpp  \n Comments URL:  https://news.ycombinator.com/item?id=50956530  \n Points: 100 \n # Comments: 34 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.221991+00:00"
-  },
-  {
-    "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
     "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-    "summary": " Article URL:  https://knoxcall.com/blog/article/redis-github-breach-package-signing-key  \n Comments URL:  https://news.ycombinator.com/item?id=50957204  \n Points: 59 \n # Comments: 10 ",
+    "summary": " Article URL:  https://knoxcall.com/blog/article/redis-github-breach-package-signing-key  \n Comments URL:  https://news.ycombinator.com/item?id=50957204  \n Points: 218 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.221984+00:00"
+    "researched_at": "2026-12-19T05:20:04.953025+00:00"
   },
   {
-    "title": "New versions of CockroachDB are going to be closed source",
-    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-    "summary": " Article URL:  https://www.cockroachlabs.com/blog/source-code-protection/  \n Comments URL:  https://news.ycombinator.com/item?id=50957123  \n Points: 68 \n # Comments: 52 ",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.28930  \n Comments URL:  https://news.ycombinator.com/item?id=50958326  \n Points: 66 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.221987+00:00"
+    "researched_at": "2026-12-19T05:20:04.953013+00:00"
   },
   {
-    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-    "summary": " Article URL:  https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/  \n Comments URL:  https://news.ycombinator.com/item?id=50957554  \n Points: 24 \n # Comments: 1 ",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "summary": "  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B  \n \n Comments URL:  https://news.ycombinator.com/item?id=50957517  \n Points: 417 \n # Comments: 130 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.221976+00:00"
+    "researched_at": "2026-12-19T05:20:04.953022+00:00"
   },
   {
-    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "summary": " Article URL:  https://therecord.media/british-tax-agency-hacked-and-never-told-victims  \n Comments URL:  https://news.ycombinator.com/item?id=50955223  \n Points: 244 \n # Comments: 54 ",
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "summary": " Article URL:  https://immich.app/blog/v4.0.0-release  \n Comments URL:  https://news.ycombinator.com/item?id=50957839  \n Points: 223 \n # Comments: 89 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.222001+00:00"
+    "researched_at": "2026-12-19T05:20:04.953016+00:00"
   },
   {
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "url": "https://project-elyx.github.io/ATor/",
-    "summary": " Article URL:  https://project-elyx.github.io/ATor/  \n Comments URL:  https://news.ycombinator.com/item?id=50955002  \n Points: 642 \n # Comments: 206 ",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "summary": " Article URL:  https://portwatch-vi.xyz/  \n Comments URL:  https://news.ycombinator.com/item?id=50957790  \n Points: 305 \n # Comments: 283 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T22:04:20.222007+00:00"
+    "researched_at": "2026-12-19T05:20:04.953019+00:00"
+  },
+  {
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "summary": " Article URL:  https://weirdware.io/aurora/cyberpunk-performance.html  \n Comments URL:  https://news.ycombinator.com/item?id=50960211  \n Points: 116 \n # Comments: 72 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-19T05:20:04.953004+00:00"
   }
 ]
