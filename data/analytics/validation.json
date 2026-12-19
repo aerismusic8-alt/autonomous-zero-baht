@@ -1,6 +1,11 @@
 [
   {
-    "path": "data/content/drafts/muse-video-2.json",
+    "path": "data/content/drafts/wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/show-hn-ml-news-hacker-news-for-machine-learning-related-content.json",
     "passed": true,
     "errors": []
   },
@@ -15,12 +20,7 @@
     "errors": []
   },
   {
-    "path": "data/content/drafts/three-bugs-in-anthropic-s-verified-rattle-parser.json",
-    "passed": true,
-    "errors": []
-  },
-  {
-    "path": "data/content/drafts/redis-confirms-github-breach-hijacked-accounts-hit-signing-key.json",
+    "path": "data/content/drafts/reject-all-didn-t-stop-tracking-on-popular-websites-where-the-click-worked.json",
     "passed": true,
     "errors": []
   }

@@ -1,0 +1,27 @@
+{
+  "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+  "created_at": "2026-12-19T12:19:23.040372+00:00",
+  "source_title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+  "source_url": "https://news.ycombinator.com/item?id=50962809",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix. _Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._ Has anyone resolved a similar registrar lockout issue? \n \n Comments URL:  https://news.ycombinator.com/item?id=50962809  \n Points: 255 \n # Comments: 3",
+      "source_url": "https://news.ycombinator.com/item?id=50962809"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Wix refunded my com domain transfer, locked my account, and now claims ownership\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://news.ycombinator.com/item?id=50962809",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Wix refunded my com domain transfer, locked my account, and now claims ownership อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://news.ycombinator.com/item?id=50962809",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
