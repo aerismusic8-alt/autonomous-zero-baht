@@ -1,100 +1,98 @@
 [
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-    "url": "https://news.ycombinator.com/item?id=50968353",
-    "summary": " I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surpr",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "summary": "  https://github.com/openai/math/tree/82134501e62799757b9ca899...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50972208  \n Points: 147 \n # Comments: 125 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-19T21:24:30.341748+00:00"
+    "researched_at": "2026-12-20T05:09:53.658261+00:00"
   },
   {
-    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "url": "https://news.ycombinator.com/item?id=50968901",
-    "summary": " I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription. However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my re",
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "summary": " Article URL:  https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/  \n Comments URL:  https://news.ycombinator.com/item?id=50969998  \n Points: 59 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-19T21:24:30.341743+00:00"
+    "researched_at": "2026-12-20T05:09:53.658274+00:00"
   },
   {
-    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "summary": " Article URL:  https://www.manifold.security/blog/chicane-open-source-web-decoy  \n Comments URL:  https://news.ycombinator.com/item?id=50967788  \n Points: 42 \n # Comments: 3 ",
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "summary": " Article URL:  https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html  \n Comments URL:  https://news.ycombinator.com/item?id=50969462  \n Points: 85 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-19T21:24:30.341759+00:00"
+    "researched_at": "2026-12-20T05:09:53.658279+00:00"
   },
   {
-    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-    "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-    "summary": " Article URL:  https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/  \n Comments URL:  https://news.ycombinator.com/item?id=50969015  \n Points: 68 \n # Comments: 17 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-19T21:24:30.341736+00:00"
-  },
-  {
-    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-    "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-    "summary": " Article URL:  https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege  \n Comments URL:  https://news.ycombinator.com/item?id=50968279  \n Points: 102 \n # Comments: 36 ",
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "summary": " Article URL:  https://github.com/gianklug/esp-dect  \n Comments URL:  https://news.ycombinator.com/item?id=50972864  \n Points: 19 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341750+00:00"
+    "researched_at": "2026-12-20T05:09:53.658255+00:00"
   },
   {
-    "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-    "summary": " Article URL:  https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/  \n Comments URL:  https://news.ycombinator.com/item?id=50967791  \n Points: 116 \n # Comments: 16 ",
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/",
+    "summary": " Article URL:  https://sshu.sh/  \n Comments URL:  https://news.ycombinator.com/item?id=50970919  \n Points: 45 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341757+00:00"
+    "researched_at": "2026-12-20T05:09:53.658271+00:00"
   },
   {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "url": "https://github.com/the-shop/mitnc",
-    "summary": " Article URL:  https://github.com/the-shop/mitnc  \n Comments URL:  https://news.ycombinator.com/item?id=50966598  \n Points: 1344 \n # Comments: 359 ",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/#exploitation",
+    "summary": " Article URL:  https://mrbruh.com/zoom/#exploitation  \n Comments URL:  https://news.ycombinator.com/item?id=50971585  \n Points: 29 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341763+00:00"
+    "researched_at": "2026-12-20T05:09:53.658264+00:00"
   },
   {
-    "title": "Low Tech Webring Directory",
-    "url": "https://emreed.net/LowTech_Directory",
-    "summary": " Article URL:  https://emreed.net/LowTech_Directory  \n Comments URL:  https://news.ycombinator.com/item?id=50966622  \n Points: 74 \n # Comments: 23 ",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "summary": " Article URL:  https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html  \n Comments URL:  https://news.ycombinator.com/item?id=50971112  \n Points: 577 \n # Comments: 274 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341761+00:00"
+    "researched_at": "2026-12-20T05:09:53.658267+00:00"
   },
   {
-    "title": "Linux in the Land of LLMs [video]",
-    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-    "summary": " Article URL:  https://www.youtube.com/watch?v=YGoV73qx12c  \n Comments URL:  https://news.ycombinator.com/item?id=50966500  \n Points: 27 \n # Comments: 3 ",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "summary": " Article URL:  https://www.daniellitt.com/research-preview/  \n Comments URL:  https://news.ycombinator.com/item?id=50972693  \n Points: 180 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341765+00:00"
+    "researched_at": "2026-12-20T05:09:53.658258+00:00"
   },
   {
-    "title": "Brilliant computer chip Diné weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "summary": " Article URL:  http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html  \n Comments URL:  https://news.ycombinator.com/item?id=50967977  \n Points: 92 \n # Comments: 14 ",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "summary": " Article URL:  https://compute.cheap/models/deepseek-v4-1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=50972876  \n Points: 101 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-19T21:24:30.341755+00:00"
+    "researched_at": "2026-12-20T05:09:53.658251+00:00"
+  },
+  {
+    "title": "AMD's Venice SoC: Navigating the Data Canals",
+    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "summary": " Article URL:  https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data  \n Comments URL:  https://news.ycombinator.com/item?id=50973175  \n Points: 17 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-20T05:09:53.658239+00:00"
   }
 ]
