@@ -1,96 +1,98 @@
 [
   {
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "url": "https://news.ycombinator.com/item?id=50975131",
-    "summary": " Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment:  https://canvasbrowser.io  Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessari",
+    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+    "summary": " Article URL:  https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50977830  \n Points: 72 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T12:26:49.782375+00:00"
+    "researched_at": "2026-12-20T21:40:10.175550+00:00"
   },
   {
-    "title": "Can Archives Remain Open in the Age of AI?",
-    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-    "summary": " Article URL:  https://publicseminar.org/2026/12/archives-in-the-age-of-ai/  \n Comments URL:  https://news.ycombinator.com/item?id=50974465  \n Points: 12 \n # Comments: 2 ",
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "summary": " Article URL:  https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html  \n Comments URL:  https://news.ycombinator.com/item?id=50978800  \n Points: 143 \n # Comments: 54 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T12:26:49.782378+00:00"
+    "researched_at": "2026-12-20T21:40:10.175547+00:00"
   },
   {
-    "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-    "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-    "summary": " Article URL:  https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388  \n Comments URL:  https://news.ycombinator.com/item?id=50975457  \n Points: 30 \n # Comments: 7 ",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "summary": " Article URL:  https://github.com/deepseek-ai/3fs  \n Comments URL:  https://news.ycombinator.com/item?id=50979897  \n Points: 187 \n # Comments: 42 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-20T21:40:10.175536+00:00"
+  },
+  {
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/",
+    "summary": " Article URL:  https://luxir.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50979538  \n Points: 64 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782367+00:00"
+    "researched_at": "2026-12-20T21:40:10.175541+00:00"
   },
   {
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "summary": " Article URL:  https://colinhacks.com/essays/typescript-content-mappers  \n Comments URL:  https://news.ycombinator.com/item?id=50974454  \n Points: 227 \n # Comments: 57 ",
+    "title": "Lode Runner 2099 (now with online vs/coop play)",
+    "url": "https://loderunner2099.techpique.com",
+    "summary": " Article URL:  https://loderunner2099.techpique.com  \n Comments URL:  https://news.ycombinator.com/item?id=50979374  \n Points: 38 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782380+00:00"
+    "researched_at": "2026-12-20T21:40:10.175544+00:00"
   },
   {
-    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-    "url": "https://github.com/gianklug/esp-dect",
-    "summary": " Article URL:  https://github.com/gianklug/esp-dect  \n Comments URL:  https://news.ycombinator.com/item?id=50972864  \n Points: 110 \n # Comments: 32 ",
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "summary": " Article URL:  https://github.com/wojfil/iskierka  \n Comments URL:  https://news.ycombinator.com/item?id=50981562  \n Points: 9 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782391+00:00"
+    "researched_at": "2026-12-20T21:40:10.175529+00:00"
   },
   {
-    "title": "Google confirms sign-in requirement for extensive search results",
-    "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-    "summary": " Article URL:  https://www.androidauthority.com/google-search-account-comment-3747661/  \n Comments URL:  https://news.ycombinator.com/item?id=50975289  \n Points: 35 \n # Comments: 6 ",
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "summary": " Article URL:  https://paul.koeck.dev/writeups/gemini-chat-titles  \n Comments URL:  https://news.ycombinator.com/item?id=50980867  \n Points: 81 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782370+00:00"
+    "researched_at": "2026-12-20T21:40:10.175533+00:00"
   },
   {
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "summary": " Article URL:  https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg  \n Comments URL:  https://news.ycombinator.com/item?id=50975635  \n Points: 57 \n # Comments: 23 ",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "summary": " - Use lists instead of long paragraphs. - One prediction per list item.\nHistorical: 2026:  https://news.ycombinator.com/item?id=46297348  2025:  https://news.ycombinator.com/item?id=42490343  2024:  https://news.ycombinator.com/item?id=38777115  2023:  https://news.ycombinator.com/item?id=34125628  2022:  https://news.ycombinator.com/item?id=29746236  2021:  https://news.ycombinator.com/item?id=25594068  2020:  https://news.ycombinator.com/item?id=21802596  2019:  https://news.ycombinator.com/item?id=18753859  2018:  https://news.ycombinator.com/item?id=16007988  2017: none? 2016:  https://news.ycombinator.com/item?id=10809767  2015:  https://news.ycombinator.com/item?id=8822723  2014:  https://news.ycombinator.com/item?id=6994370  2013: none? 2012:  https://news.ycombinator.com/item?id=3395201  2011:  https://news.ycombinator.com/item?id=1970023  2010:  https://news.ycombinator.com/item?id=1025681  \n \n Comments URL:  https://news.ycombinator.com/item?id=50977627  \n Points: 227 \n # Co",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782361+00:00"
+    "researched_at": "2026-12-20T21:40:10.175555+00:00"
   },
   {
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "summary": " Article URL:  https://www.daniellitt.com/research-preview/  \n Comments URL:  https://news.ycombinator.com/item?id=50972693  \n Points: 332 \n # Comments: 58 ",
+    "title": "An Unneccessary Number of Alphas",
+    "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+    "summary": " Article URL:  https://thejpster.org.uk/blog/blog-2026-12-16/  \n Comments URL:  https://news.ycombinator.com/item?id=50981693  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782393+00:00"
+    "researched_at": "2026-12-20T21:40:10.175519+00:00"
   },
   {
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "summary": " Article URL:  https://compute.cheap/models/deepseek-v4-1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=50972876  \n Points: 455 \n # Comments: 209 ",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "summary": " Article URL:  https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug  \n Comments URL:  https://news.ycombinator.com/item?id=50979750  \n Points: 92 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782389+00:00"
-  },
-  {
-    "title": "AMD's Venice SoC: Navigating the Data Canals",
-    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "summary": " Article URL:  https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data  \n Comments URL:  https://news.ycombinator.com/item?id=50973175  \n Points: 74 \n # Comments: 20 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T12:26:49.782383+00:00"
+    "researched_at": "2026-12-20T21:40:10.175539+00:00"
   }
 ]
