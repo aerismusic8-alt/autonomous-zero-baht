@@ -1,98 +1,96 @@
 [
   {
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "summary": "  https://github.com/openai/math/tree/82134501e62799757b9ca899...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50972208  \n Points: 147 \n # Comments: 125 ",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "summary": " Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment:  https://canvasbrowser.io  Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessari",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T05:09:53.658261+00:00"
+    "researched_at": "2026-12-20T12:26:49.782375+00:00"
   },
   {
-    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-    "summary": " Article URL:  https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/  \n Comments URL:  https://news.ycombinator.com/item?id=50969998  \n Points: 59 \n # Comments: 23 ",
+    "title": "Can Archives Remain Open in the Age of AI?",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "summary": " Article URL:  https://publicseminar.org/2026/12/archives-in-the-age-of-ai/  \n Comments URL:  https://news.ycombinator.com/item?id=50974465  \n Points: 12 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T05:09:53.658274+00:00"
+    "researched_at": "2026-12-20T12:26:49.782378+00:00"
   },
   {
-    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "summary": " Article URL:  https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html  \n Comments URL:  https://news.ycombinator.com/item?id=50969462  \n Points: 85 \n # Comments: 7 ",
+    "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+    "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "summary": " Article URL:  https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388  \n Comments URL:  https://news.ycombinator.com/item?id=50975457  \n Points: 30 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-20T05:09:53.658279+00:00"
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-20T12:26:49.782367+00:00"
+  },
+  {
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "summary": " Article URL:  https://colinhacks.com/essays/typescript-content-mappers  \n Comments URL:  https://news.ycombinator.com/item?id=50974454  \n Points: 227 \n # Comments: 57 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-20T12:26:49.782380+00:00"
   },
   {
     "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
     "url": "https://github.com/gianklug/esp-dect",
-    "summary": " Article URL:  https://github.com/gianklug/esp-dect  \n Comments URL:  https://news.ycombinator.com/item?id=50972864  \n Points: 19 \n # Comments: 1 ",
+    "summary": " Article URL:  https://github.com/gianklug/esp-dect  \n Comments URL:  https://news.ycombinator.com/item?id=50972864  \n Points: 110 \n # Comments: 32 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658255+00:00"
+    "researched_at": "2026-12-20T12:26:49.782391+00:00"
   },
   {
-    "title": "SSHush – a policy-aware SSH agent",
-    "url": "https://sshu.sh/",
-    "summary": " Article URL:  https://sshu.sh/  \n Comments URL:  https://news.ycombinator.com/item?id=50970919  \n Points: 45 \n # Comments: 13 ",
+    "title": "Google confirms sign-in requirement for extensive search results",
+    "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "summary": " Article URL:  https://www.androidauthority.com/google-search-account-comment-3747661/  \n Comments URL:  https://news.ycombinator.com/item?id=50975289  \n Points: 35 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658271+00:00"
+    "researched_at": "2026-12-20T12:26:49.782370+00:00"
   },
   {
-    "title": "Finding a zero-day RCE in Zoom's custom video codec",
-    "url": "https://mrbruh.com/zoom/#exploitation",
-    "summary": " Article URL:  https://mrbruh.com/zoom/#exploitation  \n Comments URL:  https://news.ycombinator.com/item?id=50971585  \n Points: 29 \n # Comments: 3 ",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "summary": " Article URL:  https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg  \n Comments URL:  https://news.ycombinator.com/item?id=50975635  \n Points: 57 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658264+00:00"
-  },
-  {
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "summary": " Article URL:  https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html  \n Comments URL:  https://news.ycombinator.com/item?id=50971112  \n Points: 577 \n # Comments: 274 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658267+00:00"
+    "researched_at": "2026-12-20T12:26:49.782361+00:00"
   },
   {
     "title": "Claudnt: A chatbot that refuses every request",
     "url": "https://www.daniellitt.com/research-preview/",
-    "summary": " Article URL:  https://www.daniellitt.com/research-preview/  \n Comments URL:  https://news.ycombinator.com/item?id=50972693  \n Points: 180 \n # Comments: 33 ",
+    "summary": " Article URL:  https://www.daniellitt.com/research-preview/  \n Comments URL:  https://news.ycombinator.com/item?id=50972693  \n Points: 332 \n # Comments: 58 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658258+00:00"
+    "researched_at": "2026-12-20T12:26:49.782393+00:00"
   },
   {
     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
     "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "summary": " Article URL:  https://compute.cheap/models/deepseek-v4-1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=50972876  \n Points: 101 \n # Comments: 39 ",
+    "summary": " Article URL:  https://compute.cheap/models/deepseek-v4-1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=50972876  \n Points: 455 \n # Comments: 209 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658251+00:00"
+    "researched_at": "2026-12-20T12:26:49.782389+00:00"
   },
   {
     "title": "AMD's Venice SoC: Navigating the Data Canals",
     "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "summary": " Article URL:  https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data  \n Comments URL:  https://news.ycombinator.com/item?id=50973175  \n Points: 17 \n # Comments: 0 ",
+    "summary": " Article URL:  https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data  \n Comments URL:  https://news.ycombinator.com/item?id=50973175  \n Points: 74 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T05:09:53.658239+00:00"
+    "researched_at": "2026-12-20T12:26:49.782383+00:00"
   }
 ]
