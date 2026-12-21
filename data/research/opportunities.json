@@ -1,98 +1,102 @@
 [
   {
-    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-    "summary": " Article URL:  https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50977830  \n Points: 72 \n # Comments: 36 ",
+    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "url": "https://news.ycombinator.com/item?id=50983558",
+    "summary": " Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a4",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T21:40:10.175550+00:00"
+    "researched_at": "2026-12-21T05:47:05.699207+00:00"
   },
   {
-    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-    "summary": " Article URL:  https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html  \n Comments URL:  https://news.ycombinator.com/item?id=50978800  \n Points: 143 \n # Comments: 54 ",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "summary": " Article URL:  https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/  \n Comments URL:  https://news.ycombinator.com/item?id=50984133  \n Points: 128 \n # Comments: 72 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T21:40:10.175547+00:00"
+    "researched_at": "2026-12-21T05:47:05.699196+00:00"
   },
   {
-    "title": "3FS: High Performance Distributed Filesystem",
-    "url": "https://github.com/deepseek-ai/3fs",
-    "summary": " Article URL:  https://github.com/deepseek-ai/3fs  \n Comments URL:  https://news.ycombinator.com/item?id=50979897  \n Points: 187 \n # Comments: 42 ",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "summary": " Article URL:  https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned  \n Comments URL:  https://news.ycombinator.com/item?id=50984235  \n Points: 146 \n # Comments: 68 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T21:40:10.175536+00:00"
+    "researched_at": "2026-12-21T05:47:05.699194+00:00"
   },
   {
-    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-    "url": "https://luxir.org/",
-    "summary": " Article URL:  https://luxir.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50979538  \n Points: 64 \n # Comments: 10 ",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "summary": " Article URL:  https://danclark.org/blog/anthropic-verified-ai-guardrails  \n Comments URL:  https://news.ycombinator.com/item?id=50983657  \n Points: 403 \n # Comments: 127 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-21T05:47:05.699203+00:00"
+  },
+  {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "summary": " Article URL:  https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html  \n Comments URL:  https://news.ycombinator.com/item?id=50984048  \n Points: 296 \n # Comments: 58 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-21T05:47:05.699198+00:00"
+  },
+  {
+    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "summary": " Article URL:  https://words.filippo.io/yubikey-agent-pqc/  \n Comments URL:  https://news.ycombinator.com/item?id=50984249  \n Points: 12 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175541+00:00"
+    "researched_at": "2026-12-21T05:47:05.699192+00:00"
   },
   {
-    "title": "Lode Runner 2099 (now with online vs/coop play)",
-    "url": "https://loderunner2099.techpique.com",
-    "summary": " Article URL:  https://loderunner2099.techpique.com  \n Comments URL:  https://news.ycombinator.com/item?id=50979374  \n Points: 38 \n # Comments: 12 ",
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "summary": " Article URL:  https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661  \n Comments URL:  https://news.ycombinator.com/item?id=50984976  \n Points: 54 \n # Comments: 41 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175544+00:00"
+    "researched_at": "2026-12-21T05:47:05.699181+00:00"
   },
   {
-    "title": "Iskierka – programming language for synthetic data generation",
-    "url": "https://github.com/wojfil/iskierka",
-    "summary": " Article URL:  https://github.com/wojfil/iskierka  \n Comments URL:  https://news.ycombinator.com/item?id=50981562  \n Points: 9 \n # Comments: 0 ",
+    "title": "MIT IAP 2027",
+    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "summary": " Article URL:  https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/  \n Comments URL:  https://news.ycombinator.com/item?id=50984568  \n Points: 21 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175529+00:00"
+    "researched_at": "2026-12-21T05:47:05.699189+00:00"
   },
   {
-    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "summary": " Article URL:  https://paul.koeck.dev/writeups/gemini-chat-titles  \n Comments URL:  https://news.ycombinator.com/item?id=50980867  \n Points: 81 \n # Comments: 20 ",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "summary": " Article URL:  https://twitter.com/hanoverr56/status/2134663585133412667  \n Comments URL:  https://news.ycombinator.com/item?id=50983734  \n Points: 371 \n # Comments: 181 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175533+00:00"
+    "researched_at": "2026-12-21T05:47:05.699201+00:00"
   },
   {
-    "title": "Ask HN: What are your predictions for 2027?",
-    "url": "https://news.ycombinator.com/item?id=50977627",
-    "summary": " - Use lists instead of long paragraphs. - One prediction per list item.\nHistorical: 2026:  https://news.ycombinator.com/item?id=46297348  2025:  https://news.ycombinator.com/item?id=42490343  2024:  https://news.ycombinator.com/item?id=38777115  2023:  https://news.ycombinator.com/item?id=34125628  2022:  https://news.ycombinator.com/item?id=29746236  2021:  https://news.ycombinator.com/item?id=25594068  2020:  https://news.ycombinator.com/item?id=21802596  2019:  https://news.ycombinator.com/item?id=18753859  2018:  https://news.ycombinator.com/item?id=16007988  2017: none? 2016:  https://news.ycombinator.com/item?id=10809767  2015:  https://news.ycombinator.com/item?id=8822723  2014:  https://news.ycombinator.com/item?id=6994370  2013: none? 2012:  https://news.ycombinator.com/item?id=3395201  2011:  https://news.ycombinator.com/item?id=1970023  2010:  https://news.ycombinator.com/item?id=1025681  \n \n Comments URL:  https://news.ycombinator.com/item?id=50977627  \n Points: 227 \n # Co",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "summary": " Article URL:  https://twitter.com/macintogdev/status/2134722652149358923  \n Comments URL:  https://news.ycombinator.com/item?id=50984921  \n Points: 138 \n # Comments: 49 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175555+00:00"
-  },
-  {
-    "title": "An Unneccessary Number of Alphas",
-    "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-    "summary": " Article URL:  https://thejpster.org.uk/blog/blog-2026-12-16/  \n Comments URL:  https://news.ycombinator.com/item?id=50981693  \n Points: 3 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175519+00:00"
-  },
-  {
-    "title": "A 17 year old macOS bug",
-    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-    "summary": " Article URL:  https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug  \n Comments URL:  https://news.ycombinator.com/item?id=50979750  \n Points: 92 \n # Comments: 12 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T21:40:10.175539+00:00"
+    "researched_at": "2026-12-21T05:47:05.699186+00:00"
   }
 ]
