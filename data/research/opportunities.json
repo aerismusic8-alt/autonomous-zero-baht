@@ -1,102 +1,102 @@
 [
   {
-    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-    "url": "https://news.ycombinator.com/item?id=50983558",
-    "summary": " Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a4",
+    "title": "OpenAI Voyager announced",
+    "url": "https://openai.com/index/voyager/",
+    "summary": " Article URL:  https://openai.com/index/voyager/  \n Comments URL:  https://news.ycombinator.com/item?id=50990681  \n Points: 203 \n # Comments: 163 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-21T05:47:05.699207+00:00"
+    "researched_at": "2026-12-21T15:34:02.702464+00:00"
   },
   {
-    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-    "summary": " Article URL:  https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/  \n Comments URL:  https://news.ycombinator.com/item?id=50984133  \n Points: 128 \n # Comments: 72 ",
+    "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+    "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+    "summary": " Article URL:  https://www.wsj.com/tech/ai/openai-model-pause-72e3149b  \n Comments URL:  https://news.ycombinator.com/item?id=50991407  \n Points: 5 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-21T05:47:05.699196+00:00"
+    "researched_at": "2026-12-21T15:34:02.702446+00:00"
   },
   {
-    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-    "summary": " Article URL:  https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned  \n Comments URL:  https://news.ycombinator.com/item?id=50984235  \n Points: 146 \n # Comments: 68 ",
+    "title": "I am not afraid for the future of mathematics",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "summary": " Article URL:  https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/  \n Comments URL:  https://news.ycombinator.com/item?id=50989626  \n Points: 40 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-21T05:47:05.699194+00:00"
+    "researched_at": "2026-12-21T15:34:02.702475+00:00"
   },
   {
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "summary": " Article URL:  https://danclark.org/blog/anthropic-verified-ai-guardrails  \n Comments URL:  https://news.ycombinator.com/item?id=50983657  \n Points: 403 \n # Comments: 127 ",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "summary": " Article URL:  https://openai.com/index/gpt-ada-physics/  \n Comments URL:  https://news.ycombinator.com/item?id=50990663  \n Points: 66 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-21T05:47:05.699203+00:00"
+    "researched_at": "2026-12-21T15:34:02.702469+00:00"
   },
   {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "summary": " Article URL:  https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html  \n Comments URL:  https://news.ycombinator.com/item?id=50984048  \n Points: 296 \n # Comments: 58 ",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "summary": " Article URL:  https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds  \n Comments URL:  https://news.ycombinator.com/item?id=50989948  \n Points: 140 \n # Comments: 44 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-21T05:47:05.699198+00:00"
+    "researched_at": "2026-12-21T15:34:02.702472+00:00"
   },
   {
-    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-    "url": "https://words.filippo.io/yubikey-agent-pqc/",
-    "summary": " Article URL:  https://words.filippo.io/yubikey-agent-pqc/  \n Comments URL:  https://news.ycombinator.com/item?id=50984249  \n Points: 12 \n # Comments: 0 ",
+    "title": "The Psychological Operation of Sentient Artificial Intelligence",
+    "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+    "summary": " Article URL:  https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/  \n Comments URL:  https://news.ycombinator.com/item?id=50991354  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-21T05:47:05.699192+00:00"
+    "researched_at": "2026-12-21T15:34:02.702452+00:00"
   },
   {
-    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-    "summary": " Article URL:  https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661  \n Comments URL:  https://news.ycombinator.com/item?id=50984976  \n Points: 54 \n # Comments: 41 ",
+    "title": "Meta Spies on Muse Conversations",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "summary": " Article URL:  https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html  \n Comments URL:  https://news.ycombinator.com/item?id=50989599  \n Points: 200 \n # Comments: 82 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-21T05:47:05.699181+00:00"
+    "researched_at": "2026-12-21T15:34:02.702477+00:00"
   },
   {
-    "title": "MIT IAP 2027",
-    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-    "summary": " Article URL:  https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/  \n Comments URL:  https://news.ycombinator.com/item?id=50984568  \n Points: 21 \n # Comments: 3 ",
+    "title": "Darktable 5.8.0 Released",
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "summary": " Article URL:  https://www.darktable.org/2026/12/darktable-5.8.0-released/  \n Comments URL:  https://news.ycombinator.com/item?id=50991037  \n Points: 34 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-21T05:47:05.699189+00:00"
+    "researched_at": "2026-12-21T15:34:02.702461+00:00"
   },
   {
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-    "summary": " Article URL:  https://twitter.com/hanoverr56/status/2134663585133412667  \n Comments URL:  https://news.ycombinator.com/item?id=50983734  \n Points: 371 \n # Comments: 181 ",
+    "title": "Anthropic Wants to End Humanity's Good Fortunes",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "summary": " Article URL:  https://simmsreeve.com/blog/lucky/  \n Comments URL:  https://news.ycombinator.com/item?id=50991352  \n Points: 34 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-21T05:47:05.699201+00:00"
+    "researched_at": "2026-12-21T15:34:02.702456+00:00"
   },
   {
-    "title": "Anthropic designed Rattle to prevent ML research",
-    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-    "summary": " Article URL:  https://twitter.com/macintogdev/status/2134722652149358923  \n Comments URL:  https://news.ycombinator.com/item?id=50984921  \n Points: 138 \n # Comments: 49 ",
+    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "summary": " Article URL:  https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/  \n Comments URL:  https://news.ycombinator.com/item?id=50991112  \n Points: 51 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-21T05:47:05.699186+00:00"
+    "researched_at": "2026-12-21T15:34:02.702459+00:00"
   }
 ]
