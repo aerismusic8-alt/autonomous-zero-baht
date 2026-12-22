@@ -4031,3 +4031,22 @@
 {"timestamp": "2026-12-22T00:41:52.903439+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-22T00:41:52.903587+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-22T00:41:52.903829+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-22T14:10:59.485764+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-22T14:10:59.489622+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:10:59.490276+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-22T14:10:59.491131+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-22T14:10:59.613523+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-22T14:11:11.205615+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-22T14:11:11.206802+00:00", "event": "draft_created", "draft_id": "claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access", "path": "data/content/drafts/claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access.json"}
+{"timestamp": "2026-12-22T14:11:11.207094+00:00", "event": "draft_created", "draft_id": "ask-hn-where-did-you-move-to-from-claude-code", "path": "data/content/drafts/ask-hn-where-did-you-move-to-from-claude-code.json"}
+{"timestamp": "2026-12-22T14:11:11.207389+00:00", "event": "draft_created", "draft_id": "ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage", "path": "data/content/drafts/ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.json"}
+{"timestamp": "2026-12-22T14:11:11.207650+00:00", "event": "draft_created", "draft_id": "a-language-model-built-by-hand", "path": "data/content/drafts/a-language-model-built-by-hand.json"}
+{"timestamp": "2026-12-22T14:11:11.207907+00:00", "event": "draft_created", "draft_id": "zotero-11", "path": "data/content/drafts/zotero-11.json"}
+{"timestamp": "2026-12-22T14:11:11.208056+00:00", "event": "draft_validation", "path": "data/content/drafts/claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:11:11.208219+00:00", "event": "draft_validation", "path": "data/content/drafts/ask-hn-where-did-you-move-to-from-claude-code.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:11:11.208352+00:00", "event": "draft_validation", "path": "data/content/drafts/ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:11:11.208487+00:00", "event": "draft_validation", "path": "data/content/drafts/a-language-model-built-by-hand.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:11:11.208613+00:00", "event": "draft_validation", "path": "data/content/drafts/zotero-11.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-22T14:11:11.208829+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-22T14:11:11.209000+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-22T14:11:11.209304+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
