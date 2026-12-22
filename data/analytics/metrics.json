@@ -1,6 +1,6 @@
 [
   {
-    "content_id": "claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access",
+    "content_id": "openrouter-introduces-verified-zdr",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -8,10 +8,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-22T14:11:11.209097+00:00"
+    "recorded_at": "2026-12-22T23:12:09.762867+00:00"
   },
   {
-    "content_id": "ask-hn-where-did-you-move-to-from-claude-code",
+    "content_id": "mistral-launching-new-max-tier-1-8k-in-vibe-usage",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -19,10 +19,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-22T14:11:11.209126+00:00"
+    "recorded_at": "2026-12-22T23:12:09.762871+00:00"
   },
   {
-    "content_id": "ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage",
+    "content_id": "making-ai-represent-knowledge-more-accurately-using-less-space",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -30,10 +30,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-22T14:11:11.209129+00:00"
+    "recorded_at": "2026-12-22T23:12:09.762873+00:00"
   },
   {
-    "content_id": "a-language-model-built-by-hand",
+    "content_id": "an-update-on-openai-s-approach-to-safety-cases",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -41,10 +41,10 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-22T14:11:11.209131+00:00"
+    "recorded_at": "2026-12-22T23:12:09.762874+00:00"
   },
   {
-    "content_id": "zotero-11",
+    "content_id": "ai-is-worse-for-the-climate-than-previously-known",
     "impressions": null,
     "clicks": null,
     "conversions": null,
@@ -52,6 +52,6 @@
     "currency": null,
     "verified": false,
     "source": null,
-    "recorded_at": "2026-12-22T14:11:11.209133+00:00"
+    "recorded_at": "2026-12-22T23:12:09.762875+00:00"
   }
 ]

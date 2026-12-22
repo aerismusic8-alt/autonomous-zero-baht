@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access.json",
+    "path": "data/content/drafts/openrouter-introduces-verified-zdr.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/ask-hn-where-did-you-move-to-from-claude-code.json",
+    "path": "data/content/drafts/mistral-launching-new-max-tier-1-8k-in-vibe-usage.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.json",
+    "path": "data/content/drafts/making-ai-represent-knowledge-more-accurately-using-less-space.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/a-language-model-built-by-hand.json",
+    "path": "data/content/drafts/an-update-on-openai-s-approach-to-safety-cases.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/zotero-11.json",
+    "path": "data/content/drafts/ai-is-worse-for-the-climate-than-previously-known.json",
     "passed": true,
     "errors": []
   }

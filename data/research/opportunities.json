@@ -1,100 +1,102 @@
 [
   {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "summary": " Article URL:  https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27  \n Comments URL:  https://news.ycombinator.com/item?id=51002442  \n Points: 1065 \n # Comments: 282 ",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "summary": " Article URL:  https://openrouter.ai/blog/announcements/verified-zdr/  \n Comments URL:  https://news.ycombinator.com/item?id=51012951  \n Points: 239 \n # Comments: 81 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T14:11:11.205824+00:00"
+    "researched_at": "2026-12-22T23:12:09.760486+00:00"
   },
   {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "summary": " For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! \n \n Comments URL:  https://news.ycombinator.com/item?id=51002896  \n Points: 677 \n # Comments: 307 ",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "summary": " Article URL:  https://mistral.ai/pricing/  \n Comments URL:  https://news.ycombinator.com/item?id=51014479  \n Points: 11 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T14:11:11.205820+00:00"
+    "researched_at": "2026-12-22T23:12:09.760464+00:00"
   },
   {
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "url": "https://news.ycombinator.com/item?id=51004044",
-    "summary": " Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. \n \n Comments URL:  https://news.ycombinator.com/item?id=51004044  \n Points: 677 \n # Comments: 295 ",
+    "title": "Making AI represent knowledge more accurately using less space",
+    "url": "https://arxiv.org/abs/2612.32595",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.32595  \n Comments URL:  https://news.ycombinator.com/item?id=51013783  \n Points: 34 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T14:11:11.205803+00:00"
+    "researched_at": "2026-12-22T23:12:09.760473+00:00"
   },
   {
-    "title": "A Language Model Built by Hand",
-    "url": "https://www.vals.ai/research/hand-built-language-model",
-    "summary": " Article URL:  https://www.vals.ai/research/hand-built-language-model  \n Comments URL:  https://news.ycombinator.com/item?id=51005287  \n Points: 36 \n # Comments: 8 ",
+    "title": "An update on OpenAI's approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "summary": " Article URL:  https://openai.com/index/openai-safety-cases-update/  \n Comments URL:  https://news.ycombinator.com/item?id=51015090  \n Points: 8 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T14:11:11.205787+00:00"
+    "researched_at": "2026-12-22T23:12:09.760458+00:00"
   },
   {
-    "title": "Zotero 11",
-    "url": "https://www.zotero.org/blog/zotero-11/",
-    "summary": " Article URL:  https://www.zotero.org/blog/zotero-11/  \n Comments URL:  https://news.ycombinator.com/item?id=51002970  \n Points: 76 \n # Comments: 7 ",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "summary": " Article URL:  https://skepticalscience.com/ai-worse-for-climate.html  \n Comments URL:  https://news.ycombinator.com/item?id=51013474  \n Points: 165 \n # Comments: 82 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-22T23:12:09.760478+00:00"
+  },
+  {
+    "title": "Post-Millennium Problems",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+    "summary": " Article URL:  https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/  \n Comments URL:  https://news.ycombinator.com/item?id=51014113  \n Points: 19 \n # Comments: 8 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205813+00:00"
+    "researched_at": "2026-12-22T23:12:09.760467+00:00"
   },
   {
-    "title": "Linux on Apple Silicon M1-M6",
-    "url": "https://aurorasilicon.org/",
-    "summary": " Article URL:  https://aurorasilicon.org/  \n Comments URL:  https://news.ycombinator.com/item?id=51006486  \n Points: 25 \n # Comments: 14 ",
+    "title": "My challenge to everyone making TLA+ model checkers",
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "summary": " Article URL:  https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/  \n Comments URL:  https://news.ycombinator.com/item?id=51012902  \n Points: 55 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205779+00:00"
+    "researched_at": "2026-12-22T23:12:09.760489+00:00"
   },
   {
-    "title": "I'm canceling my Anthropic Max subscription",
-    "url": "https://news.ycombinator.com/item?id=51002983",
-    "summary": " In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. \n \n Comments URL:  https://news.ycombinator.com/item?id=51002983  \n Points: 751 \n # Comments: 187 ",
+    "title": "BookedOS: Community Driven Android E-Ink Experience",
+    "url": "https://bookedos.dev/",
+    "summary": " Article URL:  https://bookedos.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51013634  \n Points: 31 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205810+00:00"
+    "researched_at": "2026-12-22T23:12:09.760475+00:00"
   },
   {
-    "title": "Bosch launches official heat pump APIs for local and remote access",
-    "url": "https://developer.bosch-homecomfortgroup.com/",
-    "summary": " Article URL:  https://developer.bosch-homecomfortgroup.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51005157  \n Points: 115 \n # Comments: 55 ",
+    "title": "Blood – Programming Language",
+    "url": "https://github.com/anomalyco/blood",
+    "summary": " Article URL:  https://github.com/anomalyco/blood  \n Comments URL:  https://news.ycombinator.com/item?id=51013015  \n Points: 215 \n # Comments: 95 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205791+00:00"
+    "researched_at": "2026-12-22T23:12:09.760484+00:00"
   },
   {
-    "title": "Astra Refuses to Write Code",
-    "url": "https://news.ycombinator.com/item?id=51004152",
-    "summary": " This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today. \n \n Comments URL:  https://news.ycombinator.com/item?id=51004152  \n Points: 132 \n # Comments: 58 ",
+    "title": "BOOX Picco",
+    "url": "https://shop.boox.com/products/picco",
+    "summary": " Article URL:  https://shop.boox.com/products/picco  \n Comments URL:  https://news.ycombinator.com/item?id=51014069  \n Points: 18 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205799+00:00"
-  },
-  {
-    "title": "A Little Gift: Inboxctl",
-    "url": "https://xlii.space/eng/little-gift-inboxctl/",
-    "summary": " Article URL:  https://xlii.space/eng/little-gift-inboxctl/  \n Comments URL:  https://news.ycombinator.com/item?id=51004507  \n Points: 46 \n # Comments: 21 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-22T14:11:11.205795+00:00"
+    "researched_at": "2026-12-22T23:12:09.760470+00:00"
   }
 ]
