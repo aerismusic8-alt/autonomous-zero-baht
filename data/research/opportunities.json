@@ -1,102 +1,98 @@
 [
   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "summary": " Article URL:  https://openrouter.ai/blog/announcements/verified-zdr/  \n Comments URL:  https://news.ycombinator.com/item?id=51012951  \n Points: 239 \n # Comments: 81 ",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "summary": " Article URL:  https://plicara.ai/essays/bitter-lesson-still-upon-us/  \n Comments URL:  https://news.ycombinator.com/item?id=51017768  \n Points: 49 \n # Comments: 18 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T23:12:09.760486+00:00"
+    "researched_at": "2026-12-23T06:07:40.786751+00:00"
   },
   {
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "url": "https://mistral.ai/pricing/",
-    "summary": " Article URL:  https://mistral.ai/pricing/  \n Comments URL:  https://news.ycombinator.com/item?id=51014479  \n Points: 11 \n # Comments: 0 ",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "summary": " On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.  https://web.archive.org/web/20261208220914/https://www.cloud...  By December 15 (the next archive.org snapshot), that sentence had been removed.  https://web.archive.org/web/20261215162727/https://www.cloud...  Does anyone know what LLMs they're now training on customers' data? \n \n Comments URL:  https://news.ycombinator.com/item?id=51016411  \n Points: 330 \n # Comments: 31 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T23:12:09.760464+00:00"
+    "researched_at": "2026-12-23T06:07:40.786765+00:00"
   },
   {
-    "title": "Making AI represent knowledge more accurately using less space",
-    "url": "https://arxiv.org/abs/2612.32595",
-    "summary": " Article URL:  https://arxiv.org/abs/2612.32595  \n Comments URL:  https://news.ycombinator.com/item?id=51013783  \n Points: 34 \n # Comments: 2 ",
+    "title": "Can decoding dog DNA explain how genes influence personality?",
+    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+    "summary": " Article URL:  https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality  \n Comments URL:  https://news.ycombinator.com/item?id=51018215  \n Points: 18 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T23:12:09.760473+00:00"
+    "researched_at": "2026-12-23T06:07:40.786748+00:00"
   },
   {
-    "title": "An update on OpenAI's approach to safety cases",
-    "url": "https://openai.com/index/openai-safety-cases-update/",
-    "summary": " Article URL:  https://openai.com/index/openai-safety-cases-update/  \n Comments URL:  https://news.ycombinator.com/item?id=51015090  \n Points: 8 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-22T23:12:09.760458+00:00"
-  },
-  {
-    "title": "AI is worse for the climate than previously known",
-    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-    "summary": " Article URL:  https://skepticalscience.com/ai-worse-for-climate.html  \n Comments URL:  https://news.ycombinator.com/item?id=51013474  \n Points: 165 \n # Comments: 82 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-22T23:12:09.760478+00:00"
-  },
-  {
-    "title": "Post-Millennium Problems",
-    "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-    "summary": " Article URL:  https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/  \n Comments URL:  https://news.ycombinator.com/item?id=51014113  \n Points: 19 \n # Comments: 8 ",
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+    "summary": " Article URL:  https://sites.stat.columbia.edu/gelman/research/published/bell.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51016262  \n Points: 55 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T23:12:09.760467+00:00"
+    "researched_at": "2026-12-23T06:07:40.786768+00:00"
   },
   {
-    "title": "My challenge to everyone making TLA+ model checkers",
-    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-    "summary": " Article URL:  https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/  \n Comments URL:  https://news.ycombinator.com/item?id=51012902  \n Points: 55 \n # Comments: 5 ",
+    "title": "WLBR is born: help us fund GIMP",
+    "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+    "summary": " Article URL:  https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/  \n Comments URL:  https://news.ycombinator.com/item?id=51018319  \n Points: 49 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T23:12:09.760489+00:00"
+    "researched_at": "2026-12-23T06:07:40.786742+00:00"
   },
   {
-    "title": "BookedOS: Community Driven Android E-Ink Experience",
-    "url": "https://bookedos.dev/",
-    "summary": " Article URL:  https://bookedos.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51013634  \n Points: 31 \n # Comments: 6 ",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "summary": " Article URL:  https://github.com/utmapp/UTM/releases/tag/v5.0.8  \n Comments URL:  https://news.ycombinator.com/item?id=51018472  \n Points: 35 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T23:12:09.760475+00:00"
+    "researched_at": "2026-12-23T06:07:40.786738+00:00"
   },
   {
-    "title": "Blood – Programming Language",
-    "url": "https://github.com/anomalyco/blood",
-    "summary": " Article URL:  https://github.com/anomalyco/blood  \n Comments URL:  https://news.ycombinator.com/item?id=51013015  \n Points: 215 \n # Comments: 95 ",
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "summary": " Article URL:  https://github.com/xyproto/tinyhat  \n Comments URL:  https://news.ycombinator.com/item?id=51016887  \n Points: 56 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T23:12:09.760484+00:00"
+    "researched_at": "2026-12-23T06:07:40.786761+00:00"
   },
   {
-    "title": "BOOX Picco",
-    "url": "https://shop.boox.com/products/picco",
-    "summary": " Article URL:  https://shop.boox.com/products/picco  \n Comments URL:  https://news.ycombinator.com/item?id=51014069  \n Points: 18 \n # Comments: 17 ",
+    "title": "The Aurora Beta is here",
+    "url": "https://aurorasilicon.org/blog/aurora-beta/",
+    "summary": " Article URL:  https://aurorasilicon.org/blog/aurora-beta/  \n Comments URL:  https://news.ycombinator.com/item?id=51018318  \n Points: 8 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T23:12:09.760470+00:00"
+    "researched_at": "2026-12-23T06:07:40.786745+00:00"
+  },
+  {
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "summary": " Article URL:  https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/  \n Comments URL:  https://news.ycombinator.com/item?id=51018481  \n Points: 21 \n # Comments: 4 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-23T06:07:40.786732+00:00"
+  },
+  {
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "summary": " Article URL:  https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html  \n Comments URL:  https://news.ycombinator.com/item?id=51017091  \n Points: 446 \n # Comments: 117 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-23T06:07:40.786754+00:00"
   }
 ]
