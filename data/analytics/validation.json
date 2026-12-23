@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/we-found-two-security-vulnerabilities-in-pewdiepie-s-odysseus-ai-workspace.json",
+    "path": "data/content/drafts/ironies-of-automation-pdf.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/show-hn-cubicles.json",
+    "path": "data/content/drafts/perplexity-for-engineering.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/ask-hn-will-ai-safety-and-guardrails-ultimately-lead-us-to-a-dystopia.json",
+    "path": "data/content/drafts/firecracker-vs-gvisor-for-ai-agent-sandboxes.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/undocumented-hacker-news-features.json",
+    "path": "data/content/drafts/anthropic-s-shadow-company-of-ai-agents.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/the-uk-web-archive-continuing-our-work-behind-the-scenes.json",
+    "path": "data/content/drafts/reverse-engineering-a-tiny-1980s-chip-that-plays-christmas-tunes-2021.json",
     "passed": true,
     "errors": []
   }
