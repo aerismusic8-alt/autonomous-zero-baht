@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/the-bitter-lesson-is-still-upon-us.json",
+    "path": "data/content/drafts/we-found-two-security-vulnerabilities-in-pewdiepie-s-odysseus-ai-workspace.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/cloudflare-s-responsible-ai-page-stops-saying-they-don-t-train-llms-on-your-data.json",
+    "path": "data/content/drafts/show-hn-cubicles.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/can-decoding-dog-dna-explain-how-genes-influence-personality.json",
+    "path": "data/content/drafts/ask-hn-will-ai-safety-and-guardrails-ultimately-lead-us-to-a-dystopia.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/what-made-bell-labs-special-2012-pdf.json",
+    "path": "data/content/drafts/undocumented-hacker-news-features.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/wlbr-is-born-help-us-fund-gimp.json",
+    "path": "data/content/drafts/the-uk-web-archive-continuing-our-work-behind-the-scenes.json",
     "passed": true,
     "errors": []
   }
