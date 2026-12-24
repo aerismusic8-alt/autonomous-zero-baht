@@ -1,102 +1,100 @@
 [
   {
-    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-    "url": "https://news.ycombinator.com/item?id=51031812",
-    "summary": " Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away. \n \n Comments URL:  https://news.ycombinator.com/item?id=51031812  \n Points: 93 \n # Comments: 32 ",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "summary": " Article URL:  https://www.reddit.com/r/codex/s/Tgrc4tzo4a  \n Comments URL:  https://news.ycombinator.com/item?id=51036911  \n Points: 46 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-24T06:14:06.843896+00:00"
+    "researched_at": "2026-12-24T14:03:04.637626+00:00"
   },
   {
-    "title": "OpenAI just banned Codex from composing music through code",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "summary": " Article URL:  https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/  \n Comments URL:  https://news.ycombinator.com/item?id=51033607  \n Points: 19 \n # Comments: 5 ",
+    "title": "Meta Glasses Banned in the Netherlands",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "summary": " Article URL:  https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602  \n Comments URL:  https://news.ycombinator.com/item?id=51036267  \n Points: 287 \n # Comments: 48 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-24T06:14:06.843884+00:00"
+    "researched_at": "2026-12-24T14:03:04.637629+00:00"
   },
   {
-    "title": "Ono-Sendai Model 7",
-    "url": "https://runbeyondreality.com/",
-    "summary": " Article URL:  https://runbeyondreality.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51030392  \n Points: 51 \n # Comments: 23 ",
+    "title": "Loyal Puli 1.5",
+    "url": "https://loyal.ai/puli1.5",
+    "summary": " Article URL:  https://loyal.ai/puli1.5  \n Comments URL:  https://news.ycombinator.com/item?id=51037432  \n Points: 8 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-24T06:14:06.843911+00:00"
+    "researched_at": "2026-12-24T14:03:04.637611+00:00"
   },
   {
-    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "url": "https://devin.ai/blog/neon-vs-opus",
-    "summary": " Article URL:  https://devin.ai/blog/neon-vs-opus  \n Comments URL:  https://news.ycombinator.com/item?id=51030851  \n Points: 222 \n # Comments: 76 ",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "summary": " Article URL:  https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda  \n Comments URL:  https://news.ycombinator.com/item?id=51036170  \n Points: 328 \n # Comments: 203 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-24T06:14:06.843903+00:00"
+    "researched_at": "2026-12-24T14:03:04.637636+00:00"
   },
   {
-    "title": "A sonnet for another machine",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-    "summary": " Article URL:  https://openai.com/index/surprising-agent-behavior-in-eim1/  \n Comments URL:  https://news.ycombinator.com/item?id=51032133  \n Points: 286 \n # Comments: 286 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-24T06:14:06.843890+00:00"
-  },
-  {
-    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-    "url": "https://nissestyrelsen.dk/en/index.html",
-    "summary": " Article URL:  https://nissestyrelsen.dk/en/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=51031398  \n Points: 20 \n # Comments: 6 ",
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "summary": " Article URL:  https://mackgrenfell.com/berlin-wall  \n Comments URL:  https://news.ycombinator.com/item?id=51035998  \n Points: 74 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-24T06:14:06.843898+00:00"
+    "researched_at": "2026-12-24T14:03:04.637646+00:00"
   },
   {
-    "title": "The Tragedy of WebRTC",
-    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-    "summary": " Article URL:  https://pion.ly/blog/the-tragedy-of-webrtc/  \n Comments URL:  https://news.ycombinator.com/item?id=51029680  \n Points: 96 \n # Comments: 37 ",
+    "title": "Show HN: BUSE – Block Devices in Userspace",
+    "url": "https://github.com/guilt/buse",
+    "summary": " Article URL:  https://github.com/guilt/buse  \n Comments URL:  https://news.ycombinator.com/item?id=51037202  \n Points: 4 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-24T06:14:06.843913+00:00"
+    "researched_at": "2026-12-24T14:03:04.637622+00:00"
   },
   {
-    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-    "summary": " Article URL:  https://micjm.com/blog/opus-5.6-most-condescending/  \n Comments URL:  https://news.ycombinator.com/item?id=51030873  \n Points: 358 \n # Comments: 196 ",
+    "title": "Sale of Meta glasses banned in the Netherlands",
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+    "summary": " Article URL:  https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden  \n Comments URL:  https://news.ycombinator.com/item?id=51036136  \n Points: 62 \n # Comments: 8 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-24T06:14:06.843901+00:00"
+    "researched_at": "2026-12-24T14:03:04.637640+00:00"
   },
   {
-    "title": "I Stand with ASML",
-    "url": "https://lithowar.com/stand-with-asml/",
-    "summary": " Article URL:  https://lithowar.com/stand-with-asml/  \n Comments URL:  https://news.ycombinator.com/item?id=51030446  \n Points: 173 \n # Comments: 136 ",
+    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "summary": " Article URL:  https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/  \n Comments URL:  https://news.ycombinator.com/item?id=51035653  \n Points: 79 \n # Comments: 38 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-24T06:14:06.843908+00:00"
+    "researched_at": "2026-12-24T14:03:04.637649+00:00"
   },
   {
-    "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-    "summary": " Article URL:  https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/  \n Comments URL:  https://news.ycombinator.com/item?id=51030561  \n Points: 27 \n # Comments: 1 ",
+    "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "summary": " Article URL:  https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct  \n Comments URL:  https://news.ycombinator.com/item?id=51036197  \n Points: 479 \n # Comments: 203 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-24T06:14:06.843906+00:00"
+    "researched_at": "2026-12-24T14:03:04.637633+00:00"
+  },
+  {
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "summary": " Article URL:  https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/  \n Comments URL:  https://news.ycombinator.com/item?id=51036098  \n Points: 179 \n # Comments: 80 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-24T14:03:04.637643+00:00"
   }
 ]
