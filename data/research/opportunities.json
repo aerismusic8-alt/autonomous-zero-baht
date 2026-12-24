@@ -1,101 +1,102 @@
 [
   {
-    "title": "Ironies of Automation [pdf]",
-    "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-    "summary": " Article URL:  https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51029408  \n Points: 14 \n # Comments: 1 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 2,
-    "matched_keywords": [
-      "automation",
-      "ai"
-    ],
-    "researched_at": "2026-12-23T23:03:26.709464+00:00"
-  },
-  {
-    "title": "Perplexity for Engineering",
-    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-    "summary": " Article URL:  https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering  \n Comments URL:  https://news.ycombinator.com/item?id=51028620  \n Points: 26 \n # Comments: 9 ",
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "summary": " Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away. \n \n Comments URL:  https://news.ycombinator.com/item?id=51031812  \n Points: 93 \n # Comments: 32 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T23:03:26.709501+00:00"
+    "researched_at": "2026-12-24T06:14:06.843896+00:00"
   },
   {
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "summary": " Article URL:  https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes  \n Comments URL:  https://news.ycombinator.com/item?id=51028083  \n Points: 81 \n # Comments: 44 ",
+    "title": "OpenAI just banned Codex from composing music through code",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "summary": " Article URL:  https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/  \n Comments URL:  https://news.ycombinator.com/item?id=51033607  \n Points: 19 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T23:03:26.709510+00:00"
+    "researched_at": "2026-12-24T06:14:06.843884+00:00"
   },
   {
-    "title": "Anthropic's \"shadow company\" of AI agents",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "summary": " Article URL:  https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/  \n Comments URL:  https://news.ycombinator.com/item?id=51028795  \n Points: 65 \n # Comments: 34 ",
+    "title": "Ono-Sendai Model 7",
+    "url": "https://runbeyondreality.com/",
+    "summary": " Article URL:  https://runbeyondreality.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51030392  \n Points: 51 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T23:03:26.709484+00:00"
+    "researched_at": "2026-12-24T06:14:06.843911+00:00"
   },
   {
-    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-    "summary": " Article URL:  http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html  \n Comments URL:  https://news.ycombinator.com/item?id=51028154  \n Points: 99 \n # Comments: 22 ",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "summary": " Article URL:  https://devin.ai/blog/neon-vs-opus  \n Comments URL:  https://news.ycombinator.com/item?id=51030851  \n Points: 222 \n # Comments: 76 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-24T06:14:06.843903+00:00"
+  },
+  {
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "summary": " Article URL:  https://openai.com/index/surprising-agent-behavior-in-eim1/  \n Comments URL:  https://news.ycombinator.com/item?id=51032133  \n Points: 286 \n # Comments: 286 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-24T06:14:06.843890+00:00"
+  },
+  {
+    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "url": "https://nissestyrelsen.dk/en/index.html",
+    "summary": " Article URL:  https://nissestyrelsen.dk/en/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=51031398  \n Points: 20 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709506+00:00"
+    "researched_at": "2026-12-24T06:14:06.843898+00:00"
   },
   {
-    "title": "Paged Out Issue #10 [pdf]",
-    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-    "summary": " Article URL:  https://pagedout.institute/download/PagedOut_010.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51028780  \n Points: 76 \n # Comments: 7 ",
+    "title": "The Tragedy of WebRTC",
+    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+    "summary": " Article URL:  https://pion.ly/blog/the-tragedy-of-webrtc/  \n Comments URL:  https://news.ycombinator.com/item?id=51029680  \n Points: 96 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709488+00:00"
+    "researched_at": "2026-12-24T06:14:06.843913+00:00"
   },
   {
-    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-    "url": "https://hexagonmath.org/2612.06298v1",
-    "summary": " Article URL:  https://hexagonmath.org/2612.06298v1  \n Comments URL:  https://news.ycombinator.com/item?id=51028661  \n Points: 34 \n # Comments: 5 ",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "summary": " Article URL:  https://micjm.com/blog/opus-5.6-most-condescending/  \n Comments URL:  https://news.ycombinator.com/item?id=51030873  \n Points: 358 \n # Comments: 196 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709497+00:00"
+    "researched_at": "2026-12-24T06:14:06.843901+00:00"
   },
   {
-    "title": "Exercise does not cause Atrial Fibrillation in men",
-    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-    "summary": " Article URL:  https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/  \n Comments URL:  https://news.ycombinator.com/item?id=51028871  \n Points: 33 \n # Comments: 16 ",
+    "title": "I Stand with ASML",
+    "url": "https://lithowar.com/stand-with-asml/",
+    "summary": " Article URL:  https://lithowar.com/stand-with-asml/  \n Comments URL:  https://news.ycombinator.com/item?id=51030446  \n Points: 173 \n # Comments: 136 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709480+00:00"
+    "researched_at": "2026-12-24T06:14:06.843908+00:00"
   },
   {
-    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-    "summary": " Article URL:  https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e  \n Comments URL:  https://news.ycombinator.com/item?id=51029028  \n Points: 24 \n # Comments: 6 ",
+    "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+    "summary": " Article URL:  https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/  \n Comments URL:  https://news.ycombinator.com/item?id=51030561  \n Points: 27 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709475+00:00"
-  },
-  {
-    "title": "Ask HN: Books where one page holds what took you years to learn?",
-    "url": "https://news.ycombinator.com/item?id=51028704",
-    "summary": " I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. \n \n Comments URL:  https://news.ycombinator.com/item?id=51028704  \n Points: 86 \n # Comments: 79 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-23T23:03:26.709493+00:00"
+    "researched_at": "2026-12-24T06:14:06.843906+00:00"
   }
 ]

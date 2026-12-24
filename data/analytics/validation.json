@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/ironies-of-automation-pdf.json",
+    "path": "data/content/drafts/warn-hn-vultr-server-down-for-3-days-support-unreachable.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/perplexity-for-engineering.json",
+    "path": "data/content/drafts/openai-just-banned-codex-from-composing-music-through-code.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/firecracker-vs-gvisor-for-ai-agent-sandboxes.json",
+    "path": "data/content/drafts/ono-sendai-model-7.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/anthropic-s-shadow-company-of-ai-agents.json",
+    "path": "data/content/drafts/neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/reverse-engineering-a-tiny-1980s-chip-that-plays-christmas-tunes-2021.json",
+    "path": "data/content/drafts/a-sonnet-for-another-machine.json",
     "passed": true,
     "errors": []
   }

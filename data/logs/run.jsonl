@@ -4126,3 +4126,22 @@
 {"timestamp": "2026-12-23T23:03:26.713002+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-23T23:03:26.713218+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-23T23:03:26.713535+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-24T06:14:05.077852+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-24T06:14:05.087096+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:05.087566+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-24T06:14:05.088116+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-24T06:14:05.336632+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-24T06:14:06.843706+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-24T06:14:06.851553+00:00", "event": "draft_created", "draft_id": "warn-hn-vultr-server-down-for-3-days-support-unreachable", "path": "data/content/drafts/warn-hn-vultr-server-down-for-3-days-support-unreachable.json"}
+{"timestamp": "2026-12-24T06:14:06.851808+00:00", "event": "draft_created", "draft_id": "openai-just-banned-codex-from-composing-music-through-code", "path": "data/content/drafts/openai-just-banned-codex-from-composing-music-through-code.json"}
+{"timestamp": "2026-12-24T06:14:06.852015+00:00", "event": "draft_created", "draft_id": "ono-sendai-model-7", "path": "data/content/drafts/ono-sendai-model-7.json"}
+{"timestamp": "2026-12-24T06:14:06.852230+00:00", "event": "draft_created", "draft_id": "neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you", "path": "data/content/drafts/neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.json"}
+{"timestamp": "2026-12-24T06:14:06.852412+00:00", "event": "draft_created", "draft_id": "a-sonnet-for-another-machine", "path": "data/content/drafts/a-sonnet-for-another-machine.json"}
+{"timestamp": "2026-12-24T06:14:06.852525+00:00", "event": "draft_validation", "path": "data/content/drafts/warn-hn-vultr-server-down-for-3-days-support-unreachable.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:06.852620+00:00", "event": "draft_validation", "path": "data/content/drafts/openai-just-banned-codex-from-composing-music-through-code.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:06.852770+00:00", "event": "draft_validation", "path": "data/content/drafts/ono-sendai-model-7.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:06.852885+00:00", "event": "draft_validation", "path": "data/content/drafts/neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:06.852969+00:00", "event": "draft_validation", "path": "data/content/drafts/a-sonnet-for-another-machine.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-24T06:14:06.858704+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-24T06:14:06.858934+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-24T06:14:06.859209+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
