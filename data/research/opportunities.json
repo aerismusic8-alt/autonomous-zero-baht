@@ -1,100 +1,98 @@
 [
   {
-    "title": "The Grug Brained Developer",
-    "url": "https://grugbrain.dev/",
-    "summary": " Article URL:  https://grugbrain.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51049398  \n Points: 10 \n # Comments: 0 ",
+    "title": "Show HN: Zr – Ruby compiler written in Ruby",
+    "url": "https://github.com/ryanseys/zr",
+    "summary": " In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix. Merry Christmas! \n \n Comments URL:  https://news.ycombinator.com/item?id=51054032  \n Points: 9 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T13:56:15.323869+00:00"
+    "researched_at": "2026-12-25T22:59:25.047616+00:00"
   },
   {
-    "title": "Show HN: Open-source Pixel Art games harness",
-    "url": "https://pixelart.studio/",
-    "summary": " visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. \n \n Comments URL:  https://news.ycombinator.com/item?id=51048456  \n Points: 37 \n # Comments: 20 ",
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "summary": " Article URL:  https://github.com/daedlock/hyperbox  \n Comments URL:  https://news.ycombinator.com/item?id=51053511  \n Points: 66 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T13:56:15.323888+00:00"
+    "researched_at": "2026-12-25T22:59:25.047627+00:00"
   },
   {
-    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-    "summary": " Article URL:  https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh  \n Comments URL:  https://news.ycombinator.com/item?id=51048870  \n Points: 8 \n # Comments: 0 ",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "summary": " Article URL:  https://twitter.com/_sholtodouglas/status/2136543791209455758  \n Comments URL:  https://news.ycombinator.com/item?id=51053188  \n Points: 99 \n # Comments: 74 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T13:56:15.323879+00:00"
+    "researched_at": "2026-12-25T22:59:25.047633+00:00"
   },
   {
-    "title": "How Perplexity made sessions faster",
-    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-    "summary": " Article URL:  https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster  \n Comments URL:  https://news.ycombinator.com/item?id=51048822  \n Points: 7 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-25T13:56:15.323881+00:00"
-  },
-  {
-    "title": "Trying Nuance Audio's Glasses",
-    "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-    "summary": " Article URL:  https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html  \n Comments URL:  https://news.ycombinator.com/item?id=51048483  \n Points: 8 \n # Comments: 0 ",
+    "title": "Recreation of the EIM-1 wedding alignment incident",
+    "url": "https://heartofthelake.art/",
+    "summary": " Article URL:  https://heartofthelake.art/  \n Comments URL:  https://news.ycombinator.com/item?id=51053701  \n Points: 19 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323886+00:00"
+    "researched_at": "2026-12-25T22:59:25.047623+00:00"
   },
   {
-    "title": "Ruby 4.1.0 Released",
-    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "summary": " Article URL:  https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/  \n Comments URL:  https://news.ycombinator.com/item?id=51049178  \n Points: 47 \n # Comments: 12 ",
+    "title": "IEEE Commemorates 150 Years of the Telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "summary": " Article URL:  https://spectrum.ieee.org/ieee-150-years-telephone  \n Comments URL:  https://news.ycombinator.com/item?id=51054657  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323874+00:00"
+    "researched_at": "2026-12-25T22:59:25.047598+00:00"
   },
   {
-    "title": "Opus disagreed with my decisions changed my project and lied about it",
-    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-    "summary": " Article URL:  https://twitter.com/ky__zo/status/2136193907243286847  \n Comments URL:  https://news.ycombinator.com/item?id=51048937  \n Points: 136 \n # Comments: 46 ",
+    "title": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "summary": " Article URL:  https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51053272  \n Points: 66 \n # Comments: 45 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323877+00:00"
+    "researched_at": "2026-12-25T22:59:25.047630+00:00"
   },
   {
-    "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-    "url": "https://yle.fi/a/74-20264001",
-    "summary": " Article URL:  https://yle.fi/a/74-20264001  \n Comments URL:  https://news.ycombinator.com/item?id=51048515  \n Points: 254 \n # Comments: 270 ",
+    "title": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "summary": " Article URL:  https://github.com/Tencent-Hunyuan/Hy4.1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=51053113  \n Points: 81 \n # Comments: 9 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323883+00:00"
+    "researched_at": "2026-12-25T22:59:25.047642+00:00"
   },
   {
-    "title": "KFC Japan breach exposes up to 17.45M app accounts",
-    "url": "https://japan.kfc.co.jp/news_release/8208",
-    "summary": " Article URL:  https://japan.kfc.co.jp/news_release/8208  \n Comments URL:  https://news.ycombinator.com/item?id=51048325  \n Points: 37 \n # Comments: 7 ",
+    "title": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "summary": " Article URL:  https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era  \n Comments URL:  https://news.ycombinator.com/item?id=51054158  \n Points: 6 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323890+00:00"
+    "researched_at": "2026-12-25T22:59:25.047606+00:00"
   },
   {
-    "title": "CollectWise (YC F24) Is Hiring",
-    "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-    "summary": " Article URL:  https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure  \n Comments URL:  https://news.ycombinator.com/item?id=51046929  \n Points: 0 \n # Comments: 0 ",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "summary": " Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. \n \n Comments URL:  https://news.ycombinator.com/item?id=510",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T13:56:15.323892+00:00"
+    "researched_at": "2026-12-25T22:59:25.047639+00:00"
+  },
+  {
+    "title": "/visualize (open-source skill to visualize anything)",
+    "url": "https://aaryan1524.github.io/Visualize/",
+    "summary": " Article URL:  https://aaryan1524.github.io/Visualize/  \n Comments URL:  https://news.ycombinator.com/item?id=51053961  \n Points: 55 \n # Comments: 10 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-25T22:59:25.047620+00:00"
   }
 ]
