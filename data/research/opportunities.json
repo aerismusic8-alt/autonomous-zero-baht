@@ -1,98 +1,100 @@
 [
   {
-    "title": "Zerotier Data Security Incident",
-    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-    "summary": " Article URL:  https://status.zerotier.com/posts/details/PEAUZTB  \n Comments URL:  https://news.ycombinator.com/item?id=51045551  \n Points: 64 \n # Comments: 34 ",
+    "title": "The Grug Brained Developer",
+    "url": "https://grugbrain.dev/",
+    "summary": " Article URL:  https://grugbrain.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51049398  \n Points: 10 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T06:12:22.512484+00:00"
+    "researched_at": "2026-12-25T13:56:15.323869+00:00"
   },
   {
-    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-    "summary": " Article URL:  https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/  \n Comments URL:  https://news.ycombinator.com/item?id=51043296  \n Points: 270 \n # Comments: 72 ",
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "url": "https://pixelart.studio/",
+    "summary": " visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. \n \n Comments URL:  https://news.ycombinator.com/item?id=51048456  \n Points: 37 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T06:12:22.512491+00:00"
+    "researched_at": "2026-12-25T13:56:15.323888+00:00"
   },
   {
-    "title": "A full 0-click AirDrop chain from a TLS bug",
-    "url": "https://calif.io/research/airdrop",
-    "summary": " Article URL:  https://calif.io/research/airdrop  \n Comments URL:  https://news.ycombinator.com/item?id=51043148  \n Points: 234 \n # Comments: 69 ",
+    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+    "summary": " Article URL:  https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh  \n Comments URL:  https://news.ycombinator.com/item?id=51048870  \n Points: 8 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T06:12:22.512494+00:00"
+    "researched_at": "2026-12-25T13:56:15.323879+00:00"
   },
   {
-    "title": "What's New in Ruby 4.1",
-    "url": "https://nithinbekal.com/posts/ruby-4-1/",
-    "summary": " Article URL:  https://nithinbekal.com/posts/ruby-4-1/  \n Comments URL:  https://news.ycombinator.com/item?id=51045612  \n Points: 84 \n # Comments: 16 ",
+    "title": "How Perplexity made sessions faster",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "summary": " Article URL:  https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster  \n Comments URL:  https://news.ycombinator.com/item?id=51048822  \n Points: 7 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-25T13:56:15.323881+00:00"
+  },
+  {
+    "title": "Trying Nuance Audio's Glasses",
+    "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+    "summary": " Article URL:  https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html  \n Comments URL:  https://news.ycombinator.com/item?id=51048483  \n Points: 8 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512481+00:00"
+    "researched_at": "2026-12-25T13:56:15.323886+00:00"
   },
   {
-    "title": "Roc is sans-io",
-    "url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "summary": " Article URL:  https://arjunbajaj.com/roc-is-sans-io/  \n Comments URL:  https://news.ycombinator.com/item?id=51042528  \n Points: 119 \n # Comments: 20 ",
+    "title": "Ruby 4.1.0 Released",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "summary": " Article URL:  https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/  \n Comments URL:  https://news.ycombinator.com/item?id=51049178  \n Points: 47 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512497+00:00"
+    "researched_at": "2026-12-25T13:56:15.323874+00:00"
   },
   {
-    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "summary": " Article URL:  https://twitter.com/wufang40615703/status/2136311263143874671  \n Comments URL:  https://news.ycombinator.com/item?id=51046440  \n Points: 55 \n # Comments: 8 ",
+    "title": "Opus disagreed with my decisions changed my project and lied about it",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "summary": " Article URL:  https://twitter.com/ky__zo/status/2136193907243286847  \n Comments URL:  https://news.ycombinator.com/item?id=51048937  \n Points: 136 \n # Comments: 46 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512463+00:00"
+    "researched_at": "2026-12-25T13:56:15.323877+00:00"
   },
   {
-    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-    "summary": " Article URL:  https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm  \n Comments URL:  https://news.ycombinator.com/item?id=51044928  \n Points: 46 \n # Comments: 7 ",
+    "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+    "url": "https://yle.fi/a/74-20264001",
+    "summary": " Article URL:  https://yle.fi/a/74-20264001  \n Comments URL:  https://news.ycombinator.com/item?id=51048515  \n Points: 254 \n # Comments: 270 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512488+00:00"
+    "researched_at": "2026-12-25T13:56:15.323883+00:00"
   },
   {
-    "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-    "url": "https://github.com/Ionavel/WPSplinter-askey",
-    "summary": " Article URL:  https://github.com/Ionavel/WPSplinter-askey  \n Comments URL:  https://news.ycombinator.com/item?id=51045685  \n Points: 13 \n # Comments: 0 ",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "summary": " Article URL:  https://japan.kfc.co.jp/news_release/8208  \n Comments URL:  https://news.ycombinator.com/item?id=51048325  \n Points: 37 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512475+00:00"
+    "researched_at": "2026-12-25T13:56:15.323890+00:00"
   },
   {
-    "title": "Backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/24/12  \n Comments URL:  https://news.ycombinator.com/item?id=51041924  \n Points: 449 \n # Comments: 121 ",
+    "title": "CollectWise (YC F24) Is Hiring",
+    "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "summary": " Article URL:  https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure  \n Comments URL:  https://news.ycombinator.com/item?id=51046929  \n Points: 0 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512499+00:00"
-  },
-  {
-    "title": "An Ode to Header Files (2025)",
-    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "summary": " Article URL:  https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html  \n Comments URL:  https://news.ycombinator.com/item?id=51041097  \n Points: 119 \n # Comments: 90 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-25T06:12:22.512502+00:00"
+    "researched_at": "2026-12-25T13:56:15.323892+00:00"
   }
 ]

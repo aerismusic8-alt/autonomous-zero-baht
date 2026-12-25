@@ -4202,3 +4202,22 @@
 {"timestamp": "2026-12-25T06:12:22.514576+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-25T06:12:22.514668+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-25T06:12:22.514830+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-25T13:56:13.958713+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-25T13:56:13.961359+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:13.961755+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-25T13:56:13.962226+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-25T13:56:14.040090+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-25T13:56:15.323731+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-25T13:56:15.324550+00:00", "event": "draft_created", "draft_id": "the-grug-brained-developer", "path": "data/content/drafts/the-grug-brained-developer.json"}
+{"timestamp": "2026-12-25T13:56:15.324739+00:00", "event": "draft_created", "draft_id": "show-hn-open-source-pixel-art-games-harness", "path": "data/content/drafts/show-hn-open-source-pixel-art-games-harness.json"}
+{"timestamp": "2026-12-25T13:56:15.324870+00:00", "event": "draft_created", "draft_id": "series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh", "path": "data/content/drafts/series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh.json"}
+{"timestamp": "2026-12-25T13:56:15.324986+00:00", "event": "draft_created", "draft_id": "how-perplexity-made-sessions-faster", "path": "data/content/drafts/how-perplexity-made-sessions-faster.json"}
+{"timestamp": "2026-12-25T13:56:15.325133+00:00", "event": "draft_created", "draft_id": "trying-nuance-audio-s-glasses", "path": "data/content/drafts/trying-nuance-audio-s-glasses.json"}
+{"timestamp": "2026-12-25T13:56:15.325219+00:00", "event": "draft_validation", "path": "data/content/drafts/the-grug-brained-developer.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:15.325286+00:00", "event": "draft_validation", "path": "data/content/drafts/show-hn-open-source-pixel-art-games-harness.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:15.325343+00:00", "event": "draft_validation", "path": "data/content/drafts/series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:15.325398+00:00", "event": "draft_validation", "path": "data/content/drafts/how-perplexity-made-sessions-faster.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:15.325448+00:00", "event": "draft_validation", "path": "data/content/drafts/trying-nuance-audio-s-glasses.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-25T13:56:15.325562+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-25T13:56:15.325635+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-25T13:56:15.325772+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
