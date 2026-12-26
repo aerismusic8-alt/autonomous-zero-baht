@@ -1,92 +1,98 @@
 [
   {
-    "title": "Thin NbP wires outperform copper in computer chips",
-    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-    "summary": " Article URL:  https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/  \n Comments URL:  https://news.ycombinator.com/item?id=51055742  \n Points: 102 \n # Comments: 63 ",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "summary": " Article URL:  https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root  \n Comments URL:  https://news.ycombinator.com/item?id=51063954  \n Points: 102 \n # Comments: 30 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186877+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-26T21:56:02.521409+00:00"
   },
   {
-    "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-    "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-    "summary": " Article URL:  https://hardenedvault.com/articles/sonicboom-v0-2-0  \n Comments URL:  https://news.ycombinator.com/item?id=51058253  \n Points: 35 \n # Comments: 0 ",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "summary": " Article URL:  https://epoch.ai/data-insights/laptop-open-models-eci-gap  \n Comments URL:  https://news.ycombinator.com/item?id=51062875  \n Points: 575 \n # Comments: 238 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186857+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-26T21:56:02.521430+00:00"
   },
   {
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "summary": " Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful! Would anyone recommend another solution? \n \n Comments URL:  https://news.ycombinator.com/item?id=51059526  \n Points: 79 \n # Comments: 14 ",
+    "title": "Ask HN: How are you hoping to build a business in the AI era?",
+    "url": "https://news.ycombinator.com/item?id=51063812",
+    "summary": " Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? \n \n Comments URL:  https://news.ycombinator.com/item?id=51063812  \n Points: 129 \n # Comments: 149 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186849+00:00"
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-26T21:56:02.521412+00:00"
   },
   {
-    "title": "London's facial recognition cameras blur the lines between security and privacy",
-    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "summary": " Article URL:  https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr  \n Comments URL:  https://news.ycombinator.com/item?id=51059804  \n Points: 60 \n # Comments: 37 ",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "summary": " Article URL:  https://ukpirateradio.co.uk/  \n Comments URL:  https://news.ycombinator.com/item?id=51066416  \n Points: 46 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186839+00:00"
+    "researched_at": "2026-12-26T21:56:02.521402+00:00"
   },
   {
-    "title": "In-browser STM32 bare metal Arduino-like IDE",
-    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-    "summary": " Article URL:  https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/  \n Comments URL:  https://news.ycombinator.com/item?id=51056331  \n Points: 57 \n # Comments: 8 ",
+    "title": "My blog does not have DNSSEC any more",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "summary": " Article URL:  https://www.ralfj.de/blog/2026/12/22/dnssec.html  \n Comments URL:  https://news.ycombinator.com/item?id=51063338  \n Points: 52 \n # Comments: 21 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186873+00:00"
+    "researched_at": "2026-12-26T21:56:02.521415+00:00"
   },
   {
-    "title": "Happy Eyeballs v3 in Firefox",
-    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-    "summary": " Article URL:  https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00  \n Comments URL:  https://news.ycombinator.com/item?id=51058181  \n Points: 95 \n # Comments: 48 ",
+    "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "summary": " Article URL:  https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b  \n Comments URL:  https://news.ycombinator.com/item?id=51066798  \n Points: 5 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186861+00:00"
+    "researched_at": "2026-12-26T21:56:02.521391+00:00"
   },
   {
-    "title": "Glibc cbrt is not monotonic",
-    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-    "summary": " Article URL:  https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic  \n Comments URL:  https://news.ycombinator.com/item?id=51058956  \n Points: 15 \n # Comments: 1 ",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "summary": " Article URL:  https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/  \n Comments URL:  https://news.ycombinator.com/item?id=51062162  \n Points: 430 \n # Comments: 202 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186853+00:00"
+    "researched_at": "2026-12-26T21:56:02.521436+00:00"
   },
   {
-    "title": "Bookworm is a 3D PDF reader",
-    "url": "https://github.com/resarytrew/bookworm",
-    "summary": " Article URL:  https://github.com/resarytrew/bookworm  \n Comments URL:  https://news.ycombinator.com/item?id=51058093  \n Points: 45 \n # Comments: 10 ",
+    "title": "Global Blackboard service outage due to security incident",
+    "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "summary": " Article URL:  https://status.blackboard.com/incidents/c35ypdd8l8zq  \n Comments URL:  https://news.ycombinator.com/item?id=51062716  \n Points: 103 \n # Comments: 40 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186865+00:00"
+    "researched_at": "2026-12-26T21:56:02.521433+00:00"
   },
   {
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "summary": " Article URL:  https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F  \n Comments URL:  https://news.ycombinator.com/item?id=51058031  \n Points: 98 \n # Comments: 107 ",
+    "title": "C/C++: Faster Than Light Compiler",
+    "url": "https://rysana.com/ftlc",
+    "summary": " Article URL:  https://rysana.com/ftlc  \n Comments URL:  https://news.ycombinator.com/item?id=51066178  \n Points: 27 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186869+00:00"
+    "researched_at": "2026-12-26T21:56:02.521406+00:00"
   },
   {
-    "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-    "url": "https://9mothers.com/careers",
-    "summary": " Article URL:  https://9mothers.com/careers  \n Comments URL:  https://news.ycombinator.com/item?id=51060154  \n Points: 0 \n # Comments: 0 ",
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "summary": " TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-26T13:15:01.186829+00:00"
+    "researched_at": "2026-12-26T21:56:02.521427+00:00"
   }
 ]
