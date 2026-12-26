@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "path": "data/content/drafts/thin-nbp-wires-outperform-copper-in-computer-chips.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/sonicboom-v0-2-0-vulkan-and-compacted-sbom.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/show-hn-touch-screens-for-home-assistant-esphome-lvgl.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/london-s-facial-recognition-cameras-blur-the-lines-between-security-and-privacy.json",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "path": "data/content/drafts/in-browser-stm32-bare-metal-arduino-like-ide.json",
+    "passed": true,
+    "errors": []
+  }
+]

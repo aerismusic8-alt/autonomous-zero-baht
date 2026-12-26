@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "content_id": "thin-nbp-wires-outperform-copper-in-computer-chips",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-26T13:15:01.190868+00:00"
+  },
+  {
+    "content_id": "sonicboom-v0-2-0-vulkan-and-compacted-sbom",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-26T13:15:01.190874+00:00"
+  },
+  {
+    "content_id": "show-hn-touch-screens-for-home-assistant-esphome-lvgl",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-26T13:15:01.190878+00:00"
+  },
+  {
+    "content_id": "london-s-facial-recognition-cameras-blur-the-lines-between-security-and-privacy",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-26T13:15:01.190880+00:00"
+  },
+  {
+    "content_id": "in-browser-stm32-bare-metal-arduino-like-ide",
+    "impressions": null,
+    "clicks": null,
+    "conversions": null,
+    "revenue": null,
+    "currency": null,
+    "verified": false,
+    "source": null,
+    "recorded_at": "2026-12-26T13:15:01.190883+00:00"
+  }
+]

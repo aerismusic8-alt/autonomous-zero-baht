@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "summary": " Article URL:  https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/  \n Comments URL:  https://news.ycombinator.com/item?id=51055742  \n Points: 102 \n # Comments: 63 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186877+00:00"
+  },
+  {
+    "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+    "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "summary": " Article URL:  https://hardenedvault.com/articles/sonicboom-v0-2-0  \n Comments URL:  https://news.ycombinator.com/item?id=51058253  \n Points: 35 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186857+00:00"
+  },
+  {
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "summary": " Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful! Would anyone recommend another solution? \n \n Comments URL:  https://news.ycombinator.com/item?id=51059526  \n Points: 79 \n # Comments: 14 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186849+00:00"
+  },
+  {
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "summary": " Article URL:  https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr  \n Comments URL:  https://news.ycombinator.com/item?id=51059804  \n Points: 60 \n # Comments: 37 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186839+00:00"
+  },
+  {
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "summary": " Article URL:  https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/  \n Comments URL:  https://news.ycombinator.com/item?id=51056331  \n Points: 57 \n # Comments: 8 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186873+00:00"
+  },
+  {
+    "title": "Happy Eyeballs v3 in Firefox",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "summary": " Article URL:  https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00  \n Comments URL:  https://news.ycombinator.com/item?id=51058181  \n Points: 95 \n # Comments: 48 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186861+00:00"
+  },
+  {
+    "title": "Glibc cbrt is not monotonic",
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "summary": " Article URL:  https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic  \n Comments URL:  https://news.ycombinator.com/item?id=51058956  \n Points: 15 \n # Comments: 1 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186853+00:00"
+  },
+  {
+    "title": "Bookworm is a 3D PDF reader",
+    "url": "https://github.com/resarytrew/bookworm",
+    "summary": " Article URL:  https://github.com/resarytrew/bookworm  \n Comments URL:  https://news.ycombinator.com/item?id=51058093  \n Points: 45 \n # Comments: 10 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186865+00:00"
+  },
+  {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "summary": " Article URL:  https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F  \n Comments URL:  https://news.ycombinator.com/item?id=51058031  \n Points: 98 \n # Comments: 107 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186869+00:00"
+  },
+  {
+    "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+    "url": "https://9mothers.com/careers",
+    "summary": " Article URL:  https://9mothers.com/careers  \n Comments URL:  https://news.ycombinator.com/item?id=51060154  \n Points: 0 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T13:15:01.186829+00:00"
+  }
+]
