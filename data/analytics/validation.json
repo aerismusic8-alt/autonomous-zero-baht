@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host.json",
+    "path": "data/content/drafts/parrot-find-tests-that-pass-without-testing-anything.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later.json",
+    "path": "data/content/drafts/osai-defense-ai-you-control-not-ai-that-controls-you.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era.json",
+    "path": "data/content/drafts/new-model-decay.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/uk-pirate-radio-archive-of-british-pirate-radio-stations.json",
+    "path": "data/content/drafts/ask-hn-how-would-ai-smell.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/my-blog-does-not-have-dnssec-any-more.json",
+    "path": "data/content/drafts/worldflow-large-scale-text-to-video-generation-in-representation-space.json",
     "passed": true,
     "errors": []
   }
