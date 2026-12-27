@@ -4325,3 +4325,22 @@
 {"timestamp": "2026-12-27T13:27:10.048445+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-27T13:27:10.048539+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-27T13:27:10.048733+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-27T22:21:28.506561+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-27T22:21:28.510446+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:28.511090+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-27T22:21:28.511850+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-27T22:21:28.669243+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-27T22:21:30.878117+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-27T22:21:30.879697+00:00", "event": "draft_created", "draft_id": "new-stool-test-detects-90-of-colorectal-cancer-cases", "path": "data/content/drafts/new-stool-test-detects-90-of-colorectal-cancer-cases.json"}
+{"timestamp": "2026-12-27T22:21:30.880012+00:00", "event": "draft_created", "draft_id": "ai-debt-insurance-cost-surges-to-record-level", "path": "data/content/drafts/ai-debt-insurance-cost-surges-to-record-level.json"}
+{"timestamp": "2026-12-27T22:21:30.880291+00:00", "event": "draft_created", "draft_id": "windows-3-1-source-code-leaked", "path": "data/content/drafts/windows-3-1-source-code-leaked.json"}
+{"timestamp": "2026-12-27T22:21:30.880733+00:00", "event": "draft_created", "draft_id": "the-anime-girl-blocking-bots-from-websites", "path": "data/content/drafts/the-anime-girl-blocking-bots-from-websites.json"}
+{"timestamp": "2026-12-27T22:21:30.881154+00:00", "event": "draft_created", "draft_id": "pulling-up-the-ladder-locking-down-the-future", "path": "data/content/drafts/pulling-up-the-ladder-locking-down-the-future.json"}
+{"timestamp": "2026-12-27T22:21:30.881385+00:00", "event": "draft_validation", "path": "data/content/drafts/new-stool-test-detects-90-of-colorectal-cancer-cases.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:30.881624+00:00", "event": "draft_validation", "path": "data/content/drafts/ai-debt-insurance-cost-surges-to-record-level.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:30.881827+00:00", "event": "draft_validation", "path": "data/content/drafts/windows-3-1-source-code-leaked.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:30.881998+00:00", "event": "draft_validation", "path": "data/content/drafts/the-anime-girl-blocking-bots-from-websites.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:30.882133+00:00", "event": "draft_validation", "path": "data/content/drafts/pulling-up-the-ladder-locking-down-the-future.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-27T22:21:30.882646+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-27T22:21:30.882917+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-27T22:21:30.883863+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
