@@ -4382,3 +4382,22 @@
 {"timestamp": "2026-12-28T22:33:46.451441+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-28T22:33:46.451583+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-28T22:33:46.452059+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-29T07:15:35.124339+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-29T07:15:35.128630+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:35.129007+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-29T07:15:35.129355+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-29T07:15:35.626426+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-29T07:15:36.754531+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-29T07:15:36.755437+00:00", "event": "draft_created", "draft_id": "every-rogue-ai-incident-was-prompted-to-go-rogue", "path": "data/content/drafts/every-rogue-ai-incident-was-prompted-to-go-rogue.json"}
+{"timestamp": "2026-12-29T07:15:36.755586+00:00", "event": "draft_created", "draft_id": "ai-is-making-everything-sound-the-same", "path": "data/content/drafts/ai-is-making-everything-sound-the-same.json"}
+{"timestamp": "2026-12-29T07:15:36.755722+00:00", "event": "draft_created", "draft_id": "rm-rf-usr-2011", "path": "data/content/drafts/rm-rf-usr-2011.json"}
+{"timestamp": "2026-12-29T07:15:36.755938+00:00", "event": "draft_created", "draft_id": "springer-nature-websites-offline-for-days-after-cyberattack", "path": "data/content/drafts/springer-nature-websites-offline-for-days-after-cyberattack.json"}
+{"timestamp": "2026-12-29T07:15:36.756086+00:00", "event": "draft_created", "draft_id": "removing-a-fraud-prevention-test-from-claude", "path": "data/content/drafts/removing-a-fraud-prevention-test-from-claude.json"}
+{"timestamp": "2026-12-29T07:15:36.756171+00:00", "event": "draft_validation", "path": "data/content/drafts/every-rogue-ai-incident-was-prompted-to-go-rogue.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:36.756231+00:00", "event": "draft_validation", "path": "data/content/drafts/ai-is-making-everything-sound-the-same.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:36.756281+00:00", "event": "draft_validation", "path": "data/content/drafts/rm-rf-usr-2011.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:36.756329+00:00", "event": "draft_validation", "path": "data/content/drafts/springer-nature-websites-offline-for-days-after-cyberattack.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:36.756376+00:00", "event": "draft_validation", "path": "data/content/drafts/removing-a-fraud-prevention-test-from-claude.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-29T07:15:36.756499+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-29T07:15:36.756594+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-29T07:15:36.756722+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}

@@ -1,100 +1,96 @@
 [
   {
-    "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-    "url": "https://yacht-simulator.up.railway.app",
-    "summary": " Article URL:  https://yacht-simulator.up.railway.app  \n Comments URL:  https://news.ycombinator.com/item?id=51093827  \n Points: 27 \n # Comments: 5 ",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "summary": " Article URL:  https://emeraldbook.org/news/dec-2526-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51098769  \n Points: 240 \n # Comments: 127 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-28T22:33:46.435776+00:00"
+    "researched_at": "2026-12-29T07:15:36.754700+00:00"
   },
   {
-    "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-    "url": "https://news.ycombinator.com/item?id=51095001",
-    "summary": " I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using the network. GitHub:  https://github.com/domegle/domegle  You don't need to register or log in to use Domegle. Domegle features 1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle. 2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server. 3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication. 4. Cross-platf",
+    "title": "AI Is Making Everything Sound the Same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "summary": " Article URL:  https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/  \n Comments URL:  https://news.ycombinator.com/item?id=51099528  \n Points: 42 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-28T22:33:46.435751+00:00"
+    "researched_at": "2026-12-29T07:15:36.754692+00:00"
   },
   {
-    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-    "summary": " Article URL:  https://lamaterial.com/p/x2-six-flags-investigation  \n Comments URL:  https://news.ycombinator.com/item?id=51093891  \n Points: 59 \n # Comments: 8 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-28T22:33:46.435767+00:00"
-  },
-  {
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "summary": " Article URL:  https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/  \n Comments URL:  https://news.ycombinator.com/item?id=51093501  \n Points: 364 \n # Comments: 164 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-28T22:33:46.435778+00:00"
-  },
-  {
-    "title": "Time to DeClaude",
-    "url": "https://de-claude.net/",
-    "summary": " Article URL:  https://de-claude.net/  \n Comments URL:  https://news.ycombinator.com/item?id=51093837  \n Points: 559 \n # Comments: 102 ",
+    "title": "rm -rf /usr (2011)",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "summary": " Article URL:  https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123  \n Comments URL:  https://news.ycombinator.com/item?id=51099356  \n Points: 46 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435774+00:00"
+    "researched_at": "2026-12-29T07:15:36.754697+00:00"
   },
   {
-    "title": "Hollywood Might Be Doomed",
-    "url": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
-    "summary": " Article URL:  https://moritz.so/thoughts/hollywood-might-be-doomed/  \n Comments URL:  https://news.ycombinator.com/item?id=51094853  \n Points: 7 \n # Comments: 6 ",
+    "title": "Springer Nature websites offline for days after cyberattack",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "summary": " Article URL:  https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack  \n Comments URL:  https://news.ycombinator.com/item?id=51097345  \n Points: 78 \n # Comments: 42 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435758+00:00"
+    "researched_at": "2026-12-29T07:15:36.754713+00:00"
   },
   {
-    "title": "Fraude – Anthropic Wall of Shame",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "summary": " Article URL:  https://edison-land.github.io/fraude/?lang=en  \n Comments URL:  https://news.ycombinator.com/item?id=51093899  \n Points: 36 \n # Comments: 0 ",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "summary": " Article URL:  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude  \n Comments URL:  https://news.ycombinator.com/item?id=51097445  \n Points: 394 \n # Comments: 268 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435765+00:00"
+    "researched_at": "2026-12-29T07:15:36.754709+00:00"
   },
   {
-    "title": "Check if Claude's trojan ran on your device",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "summary": " Article URL:  https://github.com/LayoutXML/Umber-Finch-check  \n Comments URL:  https://news.ycombinator.com/item?id=51093851  \n Points: 313 \n # Comments: 102 ",
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "summary": " Article URL:  https://openuncensored.com  \n Comments URL:  https://news.ycombinator.com/item?id=51097527  \n Points: 138 \n # Comments: 65 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435770+00:00"
+    "researched_at": "2026-12-29T07:15:36.754707+00:00"
   },
   {
-    "title": "Caldera – Abstract Strategy Game",
-    "url": "https://github.com/TheImmortalPython/caldera-game",
-    "summary": " Article URL:  https://github.com/TheImmortalPython/caldera-game  \n Comments URL:  https://news.ycombinator.com/item?id=51094404  \n Points: 9 \n # Comments: 1 ",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "summary": " Article URL:  https://inference.coop/  \n Comments URL:  https://news.ycombinator.com/item?id=51096845  \n Points: 69 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435762+00:00"
+    "researched_at": "2026-12-29T07:15:36.754715+00:00"
   },
   {
-    "title": "Beyond the Git bottleneck: scaling Git on any server",
-    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-    "summary": " Article URL:  https://www.source.dev/journal/beyond-the-git-bottleneck  \n Comments URL:  https://news.ycombinator.com/item?id=51093845  \n Points: 28 \n # Comments: 6 ",
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane",
+    "summary": " Article URL:  https://www.yanirnulman.com/humane  \n Comments URL:  https://news.ycombinator.com/item?id=51097400  \n Points: 158 \n # Comments: 67 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-28T22:33:46.435772+00:00"
+    "researched_at": "2026-12-29T07:15:36.754711+00:00"
+  },
+  {
+    "title": "Gratitude in the Time of Private Equity",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "summary": " Article URL:  https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/  \n Comments URL:  https://news.ycombinator.com/item?id=51098599  \n Points: 39 \n # Comments: 6 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-29T07:15:36.754703+00:00"
+  },
+  {
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "summary": " Article URL:  https://facebookresearch.github.io/DeFormer/  \n Comments URL:  https://news.ycombinator.com/item?id=51098063  \n Points: 28 \n # Comments: 5 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-29T07:15:36.754705+00:00"
   }
 ]
