@@ -1,96 +1,98 @@
 [
   {
-    "title": "Every \"rogue AI\" incident was prompted to go rogue",
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
-    "summary": " Article URL:  https://emeraldbook.org/news/dec-2526-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51098769  \n Points: 240 \n # Comments: 127 ",
+    "title": "TSMC is looking to raise prices by 5% to 10% next year",
+    "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+    "summary": " Article URL:  https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/  \n Comments URL:  https://news.ycombinator.com/item?id=51106320  \n Points: 66 \n # Comments: 16 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T07:15:36.754700+00:00"
+    "researched_at": "2026-12-29T20:01:34.180353+00:00"
   },
   {
-    "title": "AI Is Making Everything Sound the Same",
-    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-    "summary": " Article URL:  https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/  \n Comments URL:  https://news.ycombinator.com/item?id=51099528  \n Points: 42 \n # Comments: 19 ",
+    "title": "Cybersecurity's Holiday from Hell",
+    "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+    "summary": " Article URL:  https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout  \n Comments URL:  https://news.ycombinator.com/item?id=51107919  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T07:15:36.754692+00:00"
+    "researched_at": "2026-12-29T20:01:34.180341+00:00"
   },
   {
-    "title": "rm -rf /usr (2011)",
-    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-    "summary": " Article URL:  https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123  \n Comments URL:  https://news.ycombinator.com/item?id=51099356  \n Points: 46 \n # Comments: 6 ",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "summary": " Article URL:  https://osano.ai/words/anthropic-is-evil  \n Comments URL:  https://news.ycombinator.com/item?id=51107845  \n Points: 192 \n # Comments: 87 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-29T20:01:34.180346+00:00"
+  },
+  {
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "summary": " Article URL:  https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal  \n Comments URL:  https://news.ycombinator.com/item?id=51108394  \n Points: 6 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754697+00:00"
+    "researched_at": "2026-12-29T20:01:34.180332+00:00"
   },
   {
-    "title": "Springer Nature websites offline for days after cyberattack",
-    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-    "summary": " Article URL:  https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack  \n Comments URL:  https://news.ycombinator.com/item?id=51097345  \n Points: 78 \n # Comments: 42 ",
+    "title": "The great de-skilling of tech workers",
+    "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+    "summary": " Article URL:  https://johncodes.com/archive/2026/12-29-im-angry/  \n Comments URL:  https://news.ycombinator.com/item?id=51107861  \n Points: 60 \n # Comments: 47 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754713+00:00"
+    "researched_at": "2026-12-29T20:01:34.180344+00:00"
   },
   {
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "summary": " Article URL:  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude  \n Comments URL:  https://news.ycombinator.com/item?id=51097445  \n Points: 394 \n # Comments: 268 ",
+    "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "url": "https://github.com/kpdyer/dualcoll",
+    "summary": " Article URL:  https://github.com/kpdyer/dualcoll  \n Comments URL:  https://news.ycombinator.com/item?id=51107070  \n Points: 61 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754709+00:00"
+    "researched_at": "2026-12-29T20:01:34.180347+00:00"
   },
   {
-    "title": "OpenRouter for Uncensored Models",
-    "url": "https://openuncensored.com",
-    "summary": " Article URL:  https://openuncensored.com  \n Comments URL:  https://news.ycombinator.com/item?id=51097527  \n Points: 138 \n # Comments: 65 ",
+    "title": "SBCL 2.7.0 Released",
+    "url": "https://sbcl.org/news.html#2.7.0",
+    "summary": " Article URL:  https://sbcl.org/news.html#2.7.0  \n Comments URL:  https://news.ycombinator.com/item?id=51108402  \n Points: 33 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754707+00:00"
+    "researched_at": "2026-12-29T20:01:34.180327+00:00"
   },
   {
-    "title": "Inference Cooperative",
-    "url": "https://inference.coop/",
-    "summary": " Article URL:  https://inference.coop/  \n Comments URL:  https://news.ycombinator.com/item?id=51096845  \n Points: 69 \n # Comments: 11 ",
+    "title": "Niri window manager v26.12 released",
+    "url": "https://github.com/niri-wm/niri/releases/tag/v26.12",
+    "summary": " Article URL:  https://github.com/niri-wm/niri/releases/tag/v26.12  \n Comments URL:  https://news.ycombinator.com/item?id=51106490  \n Points: 13 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754715+00:00"
+    "researched_at": "2026-12-29T20:01:34.180349+00:00"
   },
   {
-    "title": "Humane",
-    "url": "https://www.yanirnulman.com/humane",
-    "summary": " Article URL:  https://www.yanirnulman.com/humane  \n Comments URL:  https://news.ycombinator.com/item?id=51097400  \n Points: 158 \n # Comments: 67 ",
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "summary": " Article URL:  https://380kv.eu/  \n Comments URL:  https://news.ycombinator.com/item?id=51106419  \n Points: 297 \n # Comments: 100 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754711+00:00"
+    "researched_at": "2026-12-29T20:01:34.180351+00:00"
   },
   {
-    "title": "Gratitude in the Time of Private Equity",
-    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-    "summary": " Article URL:  https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/  \n Comments URL:  https://news.ycombinator.com/item?id=51098599  \n Points: 39 \n # Comments: 6 ",
+    "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+    "url": "https://arxiv.org/abs/2609.16720",
+    "summary": " Article URL:  https://arxiv.org/abs/2609.16720  \n Comments URL:  https://news.ycombinator.com/item?id=51108037  \n Points: 19 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754703+00:00"
-  },
-  {
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "url": "https://facebookresearch.github.io/DeFormer/",
-    "summary": " Article URL:  https://facebookresearch.github.io/DeFormer/  \n Comments URL:  https://news.ycombinator.com/item?id=51098063  \n Points: 28 \n # Comments: 5 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-29T07:15:36.754705+00:00"
+    "researched_at": "2026-12-29T20:01:34.180339+00:00"
   }
 ]
