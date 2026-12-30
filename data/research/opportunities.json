@@ -1,98 +1,94 @@
 [
   {
-    "title": "TSMC is looking to raise prices by 5% to 10% next year",
-    "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-    "summary": " Article URL:  https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/  \n Comments URL:  https://news.ycombinator.com/item?id=51106320  \n Points: 66 \n # Comments: 16 ",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "summary": " For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” \n \n Comments URL:  https://news.ycombinator.com/item?id=51109767  \n Points: 466 \n # Comments: 338 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T20:01:34.180353+00:00"
+    "researched_at": "2026-12-30T06:38:24.796227+00:00"
   },
   {
-    "title": "Cybersecurity's Holiday from Hell",
-    "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-    "summary": " Article URL:  https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout  \n Comments URL:  https://news.ycombinator.com/item?id=51107919  \n Points: 3 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-29T20:01:34.180341+00:00"
-  },
-  {
-    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "summary": " Article URL:  https://osano.ai/words/anthropic-is-evil  \n Comments URL:  https://news.ycombinator.com/item?id=51107845  \n Points: 192 \n # Comments: 87 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-29T20:01:34.180346+00:00"
-  },
-  {
-    "title": "We have forgotten that privacy is a means, not a goal [video]",
-    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-    "summary": " Article URL:  https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal  \n Comments URL:  https://news.ycombinator.com/item?id=51108394  \n Points: 6 \n # Comments: 0 ",
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "summary": " Article URL:  https://hkattelu.com/blog/why-is-everyone-making-the-same-game/  \n Comments URL:  https://news.ycombinator.com/item?id=51110905  \n Points: 457 \n # Comments: 324 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180332+00:00"
+    "researched_at": "2026-12-30T06:38:24.796215+00:00"
   },
   {
-    "title": "The great de-skilling of tech workers",
-    "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
-    "summary": " Article URL:  https://johncodes.com/archive/2026/12-29-im-angry/  \n Comments URL:  https://news.ycombinator.com/item?id=51107861  \n Points: 60 \n # Comments: 47 ",
+    "title": "String operations are evil",
+    "url": "https://boppreh.com/strings",
+    "summary": " Article URL:  https://boppreh.com/strings  \n Comments URL:  https://news.ycombinator.com/item?id=51110347  \n Points: 139 \n # Comments: 65 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180344+00:00"
+    "researched_at": "2026-12-30T06:38:24.796218+00:00"
   },
   {
-    "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-    "url": "https://github.com/kpdyer/dualcoll",
-    "summary": " Article URL:  https://github.com/kpdyer/dualcoll  \n Comments URL:  https://news.ycombinator.com/item?id=51107070  \n Points: 61 \n # Comments: 10 ",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/  \n Comments URL:  https://news.ycombinator.com/item?id=51111927  \n Points: 226 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180347+00:00"
+    "researched_at": "2026-12-30T06:38:24.796211+00:00"
   },
   {
-    "title": "SBCL 2.7.0 Released",
-    "url": "https://sbcl.org/news.html#2.7.0",
-    "summary": " Article URL:  https://sbcl.org/news.html#2.7.0  \n Comments URL:  https://news.ycombinator.com/item?id=51108402  \n Points: 33 \n # Comments: 5 ",
+    "title": "France's National Assembly website defaced",
+    "url": "https://www.assemblee-nationale.fr/",
+    "summary": " Article URL:  https://www.assemblee-nationale.fr/  \n Comments URL:  https://news.ycombinator.com/item?id=51114179  \n Points: 79 \n # Comments: 15 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180327+00:00"
+    "researched_at": "2026-12-30T06:38:24.796204+00:00"
   },
   {
-    "title": "Niri window manager v26.12 released",
-    "url": "https://github.com/niri-wm/niri/releases/tag/v26.12",
-    "summary": " Article URL:  https://github.com/niri-wm/niri/releases/tag/v26.12  \n Comments URL:  https://news.ycombinator.com/item?id=51106490  \n Points: 13 \n # Comments: 2 ",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/29/9  \n Comments URL:  https://news.ycombinator.com/item?id=51109304  \n Points: 209 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180349+00:00"
+    "researched_at": "2026-12-30T06:38:24.796230+00:00"
   },
   {
-    "title": "Europe's Electricity, Live",
-    "url": "https://380kv.eu/",
-    "summary": " Article URL:  https://380kv.eu/  \n Comments URL:  https://news.ycombinator.com/item?id=51106419  \n Points: 297 \n # Comments: 100 ",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "summary": " Article URL:  https://twitter.com/GeorgeLubaretsi/status/2138044288638337072  \n Comments URL:  https://news.ycombinator.com/item?id=51114459  \n Points: 95 \n # Comments: 40 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180351+00:00"
+    "researched_at": "2026-12-30T06:38:24.796195+00:00"
   },
   {
-    "title": "Discovery of radio emission from the exoplanet β Pictoris b",
-    "url": "https://arxiv.org/abs/2609.16720",
-    "summary": " Article URL:  https://arxiv.org/abs/2609.16720  \n Comments URL:  https://news.ycombinator.com/item?id=51108037  \n Points: 19 \n # Comments: 4 ",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "summary": " Article URL:  http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html  \n Comments URL:  https://news.ycombinator.com/item?id=51112813  \n Points: 163 \n # Comments: 176 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T20:01:34.180339+00:00"
+    "researched_at": "2026-12-30T06:38:24.796208+00:00"
+  },
+  {
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "summary": " Article URL:  https://wakefield.co/research/glibc-local-privilege-escalation  \n Comments URL:  https://news.ycombinator.com/item?id=51109070  \n Points: 964 \n # Comments: 394 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-30T06:38:24.796236+00:00"
+  },
+  {
+    "title": "5.4M Solar Panels",
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "summary": " Article URL:  https://tech.marksblogg.com/american-solar-farms-v3.html  \n Comments URL:  https://news.ycombinator.com/item?id=51109261  \n Points: 102 \n # Comments: 47 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-30T06:38:24.796233+00:00"
   }
 ]

@@ -4420,3 +4420,22 @@
 {"timestamp": "2026-12-29T20:01:34.181935+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-29T20:01:34.182072+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-29T20:01:34.182216+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-30T06:38:21.074376+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-30T06:38:21.078452+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:21.079055+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-30T06:38:21.079959+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-30T06:38:21.209521+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-30T06:38:24.796006+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-30T06:38:24.797220+00:00", "event": "draft_created", "draft_id": "ask-hn-best-short-but-information-dense-books", "path": "data/content/drafts/ask-hn-best-short-but-information-dense-books.json"}
+{"timestamp": "2026-12-30T06:38:24.797517+00:00", "event": "draft_created", "draft_id": "why-is-everyone-making-the-same-game", "path": "data/content/drafts/why-is-everyone-making-the-same-game.json"}
+{"timestamp": "2026-12-30T06:38:24.797784+00:00", "event": "draft_created", "draft_id": "string-operations-are-evil", "path": "data/content/drafts/string-operations-are-evil.json"}
+{"timestamp": "2026-12-30T06:38:24.798043+00:00", "event": "draft_created", "draft_id": "happy-17th-birthday-to-krebsonsecurity-com", "path": "data/content/drafts/happy-17th-birthday-to-krebsonsecurity-com.json"}
+{"timestamp": "2026-12-30T06:38:24.798332+00:00", "event": "draft_created", "draft_id": "france-s-national-assembly-website-defaced", "path": "data/content/drafts/france-s-national-assembly-website-defaced.json"}
+{"timestamp": "2026-12-30T06:38:24.798480+00:00", "event": "draft_validation", "path": "data/content/drafts/ask-hn-best-short-but-information-dense-books.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:24.798618+00:00", "event": "draft_validation", "path": "data/content/drafts/why-is-everyone-making-the-same-game.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:24.798755+00:00", "event": "draft_validation", "path": "data/content/drafts/string-operations-are-evil.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:24.798883+00:00", "event": "draft_validation", "path": "data/content/drafts/happy-17th-birthday-to-krebsonsecurity-com.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:24.799008+00:00", "event": "draft_validation", "path": "data/content/drafts/france-s-national-assembly-website-defaced.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T06:38:24.799254+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-30T06:38:24.799429+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-30T06:38:24.799725+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
