@@ -1,94 +1,100 @@
 [
   {
-    "title": "Ask HN: Best short but information dense books?",
-    "url": "https://news.ycombinator.com/item?id=51109767",
-    "summary": " For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” \n \n Comments URL:  https://news.ycombinator.com/item?id=51109767  \n Points: 466 \n # Comments: 338 ",
+    "title": "SpaceX covertly used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "summary": "  https://archive.ph/G6gAj ,  https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...   https://www.reuters.com/business/media-telecom/spacex-covert...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51121955  \n Points: 113 \n # Comments: 51 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-30T06:38:24.796227+00:00"
+    "researched_at": "2026-12-30T19:37:42.200387+00:00"
   },
   {
-    "title": "Why is everyone making the same game?",
-    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-    "summary": " Article URL:  https://hkattelu.com/blog/why-is-everyone-making-the-same-game/  \n Comments URL:  https://news.ycombinator.com/item?id=51110905  \n Points: 457 \n # Comments: 324 ",
+    "title": "Ooops they did it again [video]",
+    "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+    "summary": " Article URL:  https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again  \n Comments URL:  https://news.ycombinator.com/item?id=51122164  \n Points: 5 \n # Comments: 1 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-30T19:37:42.200384+00:00"
+  },
+  {
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "summary": " Article URL:  https://ladybird.org/posts/windows-alpha/  \n Comments URL:  https://news.ycombinator.com/item?id=51120999  \n Points: 496 \n # Comments: 208 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-30T19:37:42.200403+00:00"
+  },
+  {
+    "title": "Claude 5.6 now bans genealogical research",
+    "url": "https://imgur.com/a/3YQon9a",
+    "summary": " One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I've been playing around with these to investigate my ancestors and learn more about my heritage. To no one's surprise, the new \"safeguards\" have blocked this behavior too. Goodbye Claude. \n \n Comments URL:  https://news.ycombinator.com/item?id=51122825  \n Points: 38 \n # Comments: 11 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-30T19:37:42.200380+00:00"
+  },
+  {
+    "title": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "summary": " Article URL:  https://support.withings.com/hc/en-us/community/posts/54581480694033  \n Comments URL:  https://news.ycombinator.com/item?id=51121469  \n Points: 87 \n # Comments: 24 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796215+00:00"
+    "researched_at": "2026-12-30T19:37:42.200397+00:00"
   },
   {
-    "title": "String operations are evil",
-    "url": "https://boppreh.com/strings",
-    "summary": " Article URL:  https://boppreh.com/strings  \n Comments URL:  https://news.ycombinator.com/item?id=51110347  \n Points: 139 \n # Comments: 65 ",
+    "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+    "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+    "summary": " Article URL:  https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/  \n Comments URL:  https://news.ycombinator.com/item?id=51121682  \n Points: 65 \n # Comments: 50 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796218+00:00"
+    "researched_at": "2026-12-30T19:37:42.200395+00:00"
   },
   {
-    "title": "Happy 17th Birthday to Krebsonsecurity.com",
-    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/  \n Comments URL:  https://news.ycombinator.com/item?id=51111927  \n Points: 226 \n # Comments: 20 ",
+    "title": "Show HN: Much Faster Rust Compiles",
+    "url": "https://github.com/eisbaw/rustc-brr",
+    "summary": " Article URL:  https://github.com/eisbaw/rustc-brr  \n Comments URL:  https://news.ycombinator.com/item?id=51121230  \n Points: 13 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796211+00:00"
+    "researched_at": "2026-12-30T19:37:42.200401+00:00"
   },
   {
-    "title": "France's National Assembly website defaced",
-    "url": "https://www.assemblee-nationale.fr/",
-    "summary": " Article URL:  https://www.assemblee-nationale.fr/  \n Comments URL:  https://news.ycombinator.com/item?id=51114179  \n Points: 79 \n # Comments: 15 ",
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "summary": " Article URL:  https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline  \n Comments URL:  https://news.ycombinator.com/item?id=51121758  \n Points: 165 \n # Comments: 92 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796204+00:00"
+    "researched_at": "2026-12-30T19:37:42.200392+00:00"
   },
   {
-    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/29/9  \n Comments URL:  https://news.ycombinator.com/item?id=51109304  \n Points: 209 \n # Comments: 33 ",
+    "title": "Embracing USB-C",
+    "url": "https://chuck.is/usb-c/",
+    "summary": " Article URL:  https://chuck.is/usb-c/  \n Comments URL:  https://news.ycombinator.com/item?id=51121362  \n Points: 153 \n # Comments: 73 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796230+00:00"
+    "researched_at": "2026-12-30T19:37:42.200399+00:00"
   },
   {
-    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-    "summary": " Article URL:  https://twitter.com/GeorgeLubaretsi/status/2138044288638337072  \n Comments URL:  https://news.ycombinator.com/item?id=51114459  \n Points: 95 \n # Comments: 40 ",
+    "title": "All Oru woodburning stove monitors recalled",
+    "url": "https://www.getoru.com/recall#refund",
+    "summary": " Article URL:  https://www.getoru.com/recall#refund  \n Comments URL:  https://news.ycombinator.com/item?id=51121923  \n Points: 14 \n # Comments: 9 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796195+00:00"
-  },
-  {
-    "title": "ChatGPT is not your friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-    "summary": " Article URL:  http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html  \n Comments URL:  https://news.ycombinator.com/item?id=51112813  \n Points: 163 \n # Comments: 176 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796208+00:00"
-  },
-  {
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "summary": " Article URL:  https://wakefield.co/research/glibc-local-privilege-escalation  \n Comments URL:  https://news.ycombinator.com/item?id=51109070  \n Points: 964 \n # Comments: 394 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796236+00:00"
-  },
-  {
-    "title": "5.4M Solar Panels",
-    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-    "summary": " Article URL:  https://tech.marksblogg.com/american-solar-farms-v3.html  \n Comments URL:  https://news.ycombinator.com/item?id=51109261  \n Points: 102 \n # Comments: 47 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-30T06:38:24.796233+00:00"
+    "researched_at": "2026-12-30T19:37:42.200390+00:00"
   }
 ]

@@ -4439,3 +4439,22 @@
 {"timestamp": "2026-12-30T06:38:24.799254+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-30T06:38:24.799429+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-30T06:38:24.799725+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-30T19:37:38.696542+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-30T19:37:38.719896+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:38.720394+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-30T19:37:38.720862+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-30T19:37:38.805585+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-30T19:37:42.200208+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-30T19:37:42.201067+00:00", "event": "draft_created", "draft_id": "spacex-covertly-used-anthropic-ai-to-train-grok", "path": "data/content/drafts/spacex-covertly-used-anthropic-ai-to-train-grok.json"}
+{"timestamp": "2026-12-30T19:37:42.201235+00:00", "event": "draft_created", "draft_id": "ooops-they-did-it-again-video", "path": "data/content/drafts/ooops-they-did-it-again-video.json"}
+{"timestamp": "2026-12-30T19:37:42.201364+00:00", "event": "draft_created", "draft_id": "ladybird-is-now-available-for-windows", "path": "data/content/drafts/ladybird-is-now-available-for-windows.json"}
+{"timestamp": "2026-12-30T19:37:42.201484+00:00", "event": "draft_created", "draft_id": "claude-5-6-now-bans-genealogical-research", "path": "data/content/drafts/claude-5-6-now-bans-genealogical-research.json"}
+{"timestamp": "2026-12-30T19:37:42.201600+00:00", "event": "draft_created", "draft_id": "withings-reverses-banning-grapheneos-after-pressure", "path": "data/content/drafts/withings-reverses-banning-grapheneos-after-pressure.json"}
+{"timestamp": "2026-12-30T19:37:42.201685+00:00", "event": "draft_validation", "path": "data/content/drafts/spacex-covertly-used-anthropic-ai-to-train-grok.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:42.201747+00:00", "event": "draft_validation", "path": "data/content/drafts/ooops-they-did-it-again-video.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:42.201802+00:00", "event": "draft_validation", "path": "data/content/drafts/ladybird-is-now-available-for-windows.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:42.201853+00:00", "event": "draft_validation", "path": "data/content/drafts/claude-5-6-now-bans-genealogical-research.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:42.201907+00:00", "event": "draft_validation", "path": "data/content/drafts/withings-reverses-banning-grapheneos-after-pressure.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-30T19:37:42.202021+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-30T19:37:42.202096+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-30T19:37:42.202252+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
