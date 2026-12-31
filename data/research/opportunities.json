@@ -1,94 +1,104 @@
 [
   {
-    "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-    "url": "https://www.hallattorneys.com/dockets/anthropic",
-    "summary": " Article URL:  https://www.hallattorneys.com/dockets/anthropic  \n Comments URL:  https://news.ycombinator.com/item?id=51129158  \n Points: 71 \n # Comments: 6 ",
+    "title": "River-1-Base (2.66T-parameter open-weight model)",
+    "url": "https://river.ai/river-1-base",
+    "summary": " Article URL:  https://river.ai/river-1-base  \n Comments URL:  https://news.ycombinator.com/item?id=51136885  \n Points: 47 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-31T06:33:35.288853+00:00"
+    "researched_at": "2026-12-31T19:54:56.996874+00:00"
   },
   {
-    "title": "We live in a poorly written sci-fi movie",
-    "url": "https://galshaya.com/sci-fi",
-    "summary": " Article URL:  https://galshaya.com/sci-fi  \n Comments URL:  https://news.ycombinator.com/item?id=51128534  \n Points: 80 \n # Comments: 27 ",
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "summary": " Article URL:  https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/  \n Comments URL:  https://news.ycombinator.com/item?id=51133791  \n Points: 205 \n # Comments: 201 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-31T19:54:56.996892+00:00"
+  },
+  {
+    "title": "Most frontier labs are tracking you, and you cannot stop them",
+    "url": "https://awfulaitools.com/blog",
+    "summary": " Article URL:  https://awfulaitools.com/blog  \n Comments URL:  https://news.ycombinator.com/item?id=51135759  \n Points: 338 \n # Comments: 145 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-31T19:54:56.996880+00:00"
+  },
+  {
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "summary": " Article URL:  https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic  \n Comments URL:  https://news.ycombinator.com/item?id=51137223  \n Points: 192 \n # Comments: 104 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-31T19:54:56.996869+00:00"
+  },
+  {
+    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "summary": " Article URL:  https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers  \n Comments URL:  https://news.ycombinator.com/item?id=51134890  \n Points: 190 \n # Comments: 452 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-31T19:54:56.996889+00:00"
+  },
+  {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "summary": "  https://github.com/openai/codex/issues/71902   https://x.com/thsottiaux/status/2138705110570336332  \n \n Comments URL:  https://news.ycombinator.com/item?id=51133672  \n Points: 1034 \n # Comments: 373 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-31T19:54:56.996895+00:00"
+  },
+  {
+    "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "url": "https://packages.ubuntu.com/",
+    "summary": " Article URL:  https://packages.ubuntu.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51136376  \n Points: 64 \n # Comments: 24 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288860+00:00"
+    "researched_at": "2026-12-31T19:54:56.996878+00:00"
   },
   {
-    "title": "Running Windows NT on a PlayStation 2",
-    "url": "https://rgsilva.com/blog/ps2-nt/",
-    "summary": " Article URL:  https://rgsilva.com/blog/ps2-nt/  \n Comments URL:  https://news.ycombinator.com/item?id=51125610  \n Points: 72 \n # Comments: 50 ",
+    "title": "Niri 26.12 Released",
+    "url": "https://lwn.net/Articles/1117144/",
+    "summary": " Article URL:  https://lwn.net/Articles/1117144/  \n Comments URL:  https://news.ycombinator.com/item?id=51133629  \n Points: 126 \n # Comments: 67 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288874+00:00"
+    "researched_at": "2026-12-31T19:54:56.996897+00:00"
   },
   {
-    "title": "Request Your Claude Data",
-    "url": "https://declauding.org/",
-    "summary": " Article URL:  https://declauding.org/  \n Comments URL:  https://news.ycombinator.com/item?id=51128612  \n Points: 179 \n # Comments: 21 ",
+    "title": "Nimony 6.0.0 – The final evolution of Nim",
+    "url": "https://nimony.org/version_6_0_0.html",
+    "summary": " Article URL:  https://nimony.org/version_6_0_0.html  \n Comments URL:  https://news.ycombinator.com/item?id=51135159  \n Points: 88 \n # Comments: 22 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288858+00:00"
+    "researched_at": "2026-12-31T19:54:56.996886+00:00"
   },
   {
-    "title": "RSS is the modern web at a more sensible pace",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "summary": " Article URL:  https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html  \n Comments URL:  https://news.ycombinator.com/item?id=51123718  \n Points: 375 \n # Comments: 149 ",
+    "title": "Home Assistant, beyond the light switch",
+    "url": "https://dr-knz.net/ha/",
+    "summary": " Article URL:  https://dr-knz.net/ha/  \n Comments URL:  https://news.ycombinator.com/item?id=51133521  \n Points: 101 \n # Comments: 57 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288879+00:00"
-  },
-  {
-    "title": "NIST – Cryptographic Algorithm Transitions",
-    "url": "https://csrc.nist.gov/projects/crypto-transitions",
-    "summary": " Article URL:  https://csrc.nist.gov/projects/crypto-transitions  \n Comments URL:  https://news.ycombinator.com/item?id=51125724  \n Points: 476 \n # Comments: 315 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288872+00:00"
-  },
-  {
-    "title": "How to install Anubis on SteamOS",
-    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-    "summary": " Article URL:  https://xeiaso.net/blog/2026/anubis-steam-deck/  \n Comments URL:  https://news.ycombinator.com/item?id=51125868  \n Points: 79 \n # Comments: 35 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288867+00:00"
-  },
-  {
-    "title": "Computer, Please",
-    "url": "https://computerplease.dev/",
-    "summary": " Article URL:  https://computerplease.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51127216  \n Points: 127 \n # Comments: 42 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288863+00:00"
-  },
-  {
-    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-    "summary": " Article URL:  https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html  \n Comments URL:  https://news.ycombinator.com/item?id=51125212  \n Points: 147 \n # Comments: 44 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288877+00:00"
-  },
-  {
-    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-    "summary": " Article URL:  https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/  \n Comments URL:  https://news.ycombinator.com/item?id=51127182  \n Points: 386 \n # Comments: 97 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T06:33:35.288865+00:00"
+    "researched_at": "2026-12-31T19:54:56.996899+00:00"
   }
 ]
