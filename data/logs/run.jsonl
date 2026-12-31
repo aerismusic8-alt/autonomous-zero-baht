@@ -4458,3 +4458,22 @@
 {"timestamp": "2026-12-30T19:37:42.202021+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-30T19:37:42.202096+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-30T19:37:42.202252+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-31T06:33:34.731785+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-31T06:33:34.743593+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:34.744016+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2026-12-31T06:33:34.744545+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2026-12-31T06:33:35.042192+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2026-12-31T06:33:35.288694+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2026-12-31T06:33:35.289517+00:00", "event": "draft_created", "draft_id": "anthropic-claude-desktop-privacy-class-action-complaint", "path": "data/content/drafts/anthropic-claude-desktop-privacy-class-action-complaint.json"}
+{"timestamp": "2026-12-31T06:33:35.289662+00:00", "event": "draft_created", "draft_id": "we-live-in-a-poorly-written-sci-fi-movie", "path": "data/content/drafts/we-live-in-a-poorly-written-sci-fi-movie.json"}
+{"timestamp": "2026-12-31T06:33:35.289781+00:00", "event": "draft_created", "draft_id": "running-windows-nt-on-a-playstation-2", "path": "data/content/drafts/running-windows-nt-on-a-playstation-2.json"}
+{"timestamp": "2026-12-31T06:33:35.289890+00:00", "event": "draft_created", "draft_id": "request-your-claude-data", "path": "data/content/drafts/request-your-claude-data.json"}
+{"timestamp": "2026-12-31T06:33:35.290020+00:00", "event": "draft_created", "draft_id": "rss-is-the-modern-web-at-a-more-sensible-pace", "path": "data/content/drafts/rss-is-the-modern-web-at-a-more-sensible-pace.json"}
+{"timestamp": "2026-12-31T06:33:35.290104+00:00", "event": "draft_validation", "path": "data/content/drafts/anthropic-claude-desktop-privacy-class-action-complaint.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:35.290165+00:00", "event": "draft_validation", "path": "data/content/drafts/we-live-in-a-poorly-written-sci-fi-movie.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:35.290217+00:00", "event": "draft_validation", "path": "data/content/drafts/running-windows-nt-on-a-playstation-2.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:35.290264+00:00", "event": "draft_validation", "path": "data/content/drafts/request-your-claude-data.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:35.290313+00:00", "event": "draft_validation", "path": "data/content/drafts/rss-is-the-modern-web-at-a-more-sensible-pace.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T06:33:35.290423+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-31T06:33:35.290496+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2026-12-31T06:33:35.290620+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
