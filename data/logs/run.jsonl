@@ -4496,3 +4496,22 @@
 {"timestamp": "2026-12-31T19:54:56.999122+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-31T19:54:56.999235+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
 {"timestamp": "2026-12-31T19:54:56.999473+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2027-01-01T07:02:43.426965+00:00", "event": "decision_recorded", "research_items": 1, "drafts_created": 1, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2027-01-01T07:02:43.558804+00:00", "event": "draft_validation", "path": "draft.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:43.559204+00:00", "event": "publisher_skipped", "reason": "human_review_required", "draft_count": 1}
+{"timestamp": "2027-01-01T07:02:43.559570+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 1}
+{"timestamp": "2027-01-01T07:02:44.061782+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "AUTONOMOUS-FIRST", "budget_thb": 0}
+{"timestamp": "2027-01-01T07:02:44.576538+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 10}
+{"timestamp": "2027-01-01T07:02:44.577522+00:00", "event": "draft_created", "draft_id": "show-hn-photobomb3d-print-any-image-and-fold-it-into-a-3d-cube", "path": "data/content/drafts/show-hn-photobomb3d-print-any-image-and-fold-it-into-a-3d-cube.json"}
+{"timestamp": "2027-01-01T07:02:44.577678+00:00", "event": "draft_created", "draft_id": "honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions", "path": "data/content/drafts/honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions.json"}
+{"timestamp": "2027-01-01T07:02:44.577802+00:00", "event": "draft_created", "draft_id": "the-rest-is-noise", "path": "data/content/drafts/the-rest-is-noise.json"}
+{"timestamp": "2027-01-01T07:02:44.577921+00:00", "event": "draft_created", "draft_id": "the-joy-of-kintsugi", "path": "data/content/drafts/the-joy-of-kintsugi.json"}
+{"timestamp": "2027-01-01T07:02:44.578039+00:00", "event": "draft_created", "draft_id": "the-25b-eigenvector-2006-pdf", "path": "data/content/drafts/the-25b-eigenvector-2006-pdf.json"}
+{"timestamp": "2027-01-01T07:02:44.578143+00:00", "event": "draft_validation", "path": "data/content/drafts/show-hn-photobomb3d-print-any-image-and-fold-it-into-a-3d-cube.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:44.578208+00:00", "event": "draft_validation", "path": "data/content/drafts/honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:44.578263+00:00", "event": "draft_validation", "path": "data/content/drafts/the-rest-is-noise.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:44.578310+00:00", "event": "draft_validation", "path": "data/content/drafts/the-joy-of-kintsugi.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:44.578355+00:00", "event": "draft_validation", "path": "data/content/drafts/the-25b-eigenvector-2006-pdf.json", "passed": true, "errors": []}
+{"timestamp": "2027-01-01T07:02:44.578464+00:00", "event": "decision_recorded", "research_items": 10, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2027-01-01T07:02:44.578575+00:00", "event": "publisher_skipped", "reason": "publishing_disabled", "draft_count": 5}
+{"timestamp": "2027-01-01T07:02:44.578700+00:00", "event": "run_completed", "research_count": 10, "draft_count": 5, "published": 0, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}

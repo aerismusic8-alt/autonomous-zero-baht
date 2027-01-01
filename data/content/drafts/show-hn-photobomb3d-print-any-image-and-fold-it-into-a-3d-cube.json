@@ -1,0 +1,27 @@
+{
+  "id": "show-hn-photobomb3d-print-any-image-and-fold-it-into-a-3d-cube",
+  "created_at": "2027-01-01T07:02:44.577334+00:00",
+  "source_title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+  "source_url": "https://henrygetz.github.io/PhotoBomb3D/",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here:  https://henrygetz.github.io/PhotoBomb3D/  I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added M",
+      "source_url": "https://henrygetz.github.io/PhotoBomb3D/"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://henrygetz.github.io/PhotoBomb3D/",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://henrygetz.github.io/PhotoBomb3D/",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}

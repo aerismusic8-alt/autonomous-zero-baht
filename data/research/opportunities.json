@@ -1,104 +1,96 @@
 [
   {
-    "title": "River-1-Base (2.66T-parameter open-weight model)",
-    "url": "https://river.ai/river-1-base",
-    "summary": " Article URL:  https://river.ai/river-1-base  \n Comments URL:  https://news.ycombinator.com/item?id=51136885  \n Points: 47 \n # Comments: 5 ",
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "url": "https://henrygetz.github.io/PhotoBomb3D/",
+    "summary": " Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here:  https://henrygetz.github.io/PhotoBomb3D/  I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added M",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-31T19:54:56.996874+00:00"
+    "researched_at": "2027-01-01T07:02:44.576707+00:00"
   },
   {
-    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-    "summary": " Article URL:  https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/  \n Comments URL:  https://news.ycombinator.com/item?id=51133791  \n Points: 205 \n # Comments: 201 ",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "summary": " Article URL:  https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions  \n Comments URL:  https://news.ycombinator.com/item?id=51139415  \n Points: 177 \n # Comments: 126 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-31T19:54:56.996892+00:00"
+    "researched_at": "2027-01-01T07:02:44.576728+00:00"
   },
   {
-    "title": "Most frontier labs are tracking you, and you cannot stop them",
-    "url": "https://awfulaitools.com/blog",
-    "summary": " Article URL:  https://awfulaitools.com/blog  \n Comments URL:  https://news.ycombinator.com/item?id=51135759  \n Points: 338 \n # Comments: 145 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-31T19:54:56.996880+00:00"
-  },
-  {
-    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-    "summary": " Article URL:  https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic  \n Comments URL:  https://news.ycombinator.com/item?id=51137223  \n Points: 192 \n # Comments: 104 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-31T19:54:56.996869+00:00"
-  },
-  {
-    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-    "summary": " Article URL:  https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers  \n Comments URL:  https://news.ycombinator.com/item?id=51134890  \n Points: 190 \n # Comments: 452 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-31T19:54:56.996889+00:00"
-  },
-  {
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "summary": "  https://github.com/openai/codex/issues/71902   https://x.com/thsottiaux/status/2138705110570336332  \n \n Comments URL:  https://news.ycombinator.com/item?id=51133672  \n Points: 1034 \n # Comments: 373 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-31T19:54:56.996895+00:00"
-  },
-  {
-    "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-    "url": "https://packages.ubuntu.com/",
-    "summary": " Article URL:  https://packages.ubuntu.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51136376  \n Points: 64 \n # Comments: 24 ",
+    "title": "The Rest Is Noise",
+    "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+    "summary": " Article URL:  https://blog.coredump.cx/p/the-rest-is-noise  \n Comments URL:  https://news.ycombinator.com/item?id=51141353  \n Points: 21 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T19:54:56.996878+00:00"
+    "researched_at": "2027-01-01T07:02:44.576715+00:00"
   },
   {
-    "title": "Niri 26.12 Released",
-    "url": "https://lwn.net/Articles/1117144/",
-    "summary": " Article URL:  https://lwn.net/Articles/1117144/  \n Comments URL:  https://news.ycombinator.com/item?id=51133629  \n Points: 126 \n # Comments: 67 ",
+    "title": "The Joy of Kintsugi",
+    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "summary": " Article URL:  https://www.autodidacts.io/the-joy-of-kintsugi/  \n Comments URL:  https://news.ycombinator.com/item?id=51142878  \n Points: 36 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T19:54:56.996897+00:00"
+    "researched_at": "2027-01-01T07:02:44.576712+00:00"
   },
   {
-    "title": "Nimony 6.0.0 – The final evolution of Nim",
-    "url": "https://nimony.org/version_6_0_0.html",
-    "summary": " Article URL:  https://nimony.org/version_6_0_0.html  \n Comments URL:  https://news.ycombinator.com/item?id=51135159  \n Points: 88 \n # Comments: 22 ",
+    "title": "The $25B Eigenvector (2006) [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "summary": " Article URL:  https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51140829  \n Points: 85 \n # Comments: 31 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T19:54:56.996886+00:00"
+    "researched_at": "2027-01-01T07:02:44.576719+00:00"
   },
   {
-    "title": "Home Assistant, beyond the light switch",
-    "url": "https://dr-knz.net/ha/",
-    "summary": " Article URL:  https://dr-knz.net/ha/  \n Comments URL:  https://news.ycombinator.com/item?id=51133521  \n Points: 101 \n # Comments: 57 ",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "summary": " Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. \n \n Comments URL:  https://news.ycombinator.com/item?id=51139671  \n Points: 466 \n # Comments: 344 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T19:54:56.996899+00:00"
+    "researched_at": "2027-01-01T07:02:44.576723+00:00"
+  },
+  {
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "summary": " The list is at  https://historyproblems.com/  \n \n Comments URL:  https://news.ycombinator.com/item?id=51139625  \n Points: 147 \n # Comments: 44 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2027-01-01T07:02:44.576726+00:00"
+  },
+  {
+    "title": "Keeping SSH keys off my laptop",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "summary": " Article URL:  https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/  \n Comments URL:  https://news.ycombinator.com/item?id=51141224  \n Points: 62 \n # Comments: 16 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2027-01-01T07:02:44.576717+00:00"
+  },
+  {
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "summary": " Article URL:  https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51139410  \n Points: 46 \n # Comments: 11 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2027-01-01T07:02:44.576730+00:00"
+  },
+  {
+    "title": "Ask HN: Good alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "summary": " OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I  really  liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ...  OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? \n \n Comments URL:  https://news.ycombinator.com/item?id=51139409  \n Points: 274 \n # Comments: 167 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2027-01-01T07:02:44.576734+00:00"
   }
 ]
