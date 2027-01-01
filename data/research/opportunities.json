@@ -1,96 +1,100 @@
 [
   {
-    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-    "url": "https://henrygetz.github.io/PhotoBomb3D/",
-    "summary": " Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here:  https://henrygetz.github.io/PhotoBomb3D/  I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added M",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "summary": " I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. \n \n Comments URL:  https://news.ycombinator.com/item?id=51150413  \n Points: 91 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2027-01-01T07:02:44.576707+00:00"
+    "researched_at": "2027-01-01T19:55:46.348344+00:00"
   },
   {
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "summary": " Article URL:  https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions  \n Comments URL:  https://news.ycombinator.com/item?id=51139415  \n Points: 177 \n # Comments: 126 ",
+    "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+    "url": "https://news.ycombinator.com/item?id=51150910",
+    "summary": " I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline. Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page. Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since. Once I found the reports on January 1 17:25 UTC, we disabled the account immediately. However I can't find a way to reach anyone who can lift the hold: - Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help\n- I've emailed the abuse team and have no reply yet.\n- I can't transfer the domain away, because",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2027-01-01T07:02:44.576728+00:00"
+    "researched_at": "2027-01-01T19:55:46.348333+00:00"
   },
   {
-    "title": "The Rest Is Noise",
-    "url": "https://blog.coredump.cx/p/the-rest-is-noise",
-    "summary": " Article URL:  https://blog.coredump.cx/p/the-rest-is-noise  \n Comments URL:  https://news.ycombinator.com/item?id=51141353  \n Points: 21 \n # Comments: 3 ",
+    "title": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "summary": " Article URL:  https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/  \n Comments URL:  https://news.ycombinator.com/item?id=51148392  \n Points: 68 \n # Comments: 77 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T19:55:46.348372+00:00"
+  },
+  {
+    "title": "A list of disposable email domains",
+    "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+    "summary": " Article URL:  https://github.com/disposable-email-domains/disposable-email-domains  \n Comments URL:  https://news.ycombinator.com/item?id=51148908  \n Points: 42 \n # Comments: 23 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T19:55:46.348359+00:00"
+  },
+  {
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "summary": " Article URL:  https://microsoft.github.io/TRELLIS.3/  \n Comments URL:  https://news.ycombinator.com/item?id=51148915  \n Points: 310 \n # Comments: 108 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576715+00:00"
+    "researched_at": "2027-01-01T19:55:46.348356+00:00"
   },
   {
-    "title": "The Joy of Kintsugi",
-    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-    "summary": " Article URL:  https://www.autodidacts.io/the-joy-of-kintsugi/  \n Comments URL:  https://news.ycombinator.com/item?id=51142878  \n Points: 36 \n # Comments: 5 ",
+    "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+    "url": "https://www.workatastartup.com/jobs/130666",
+    "summary": " Article URL:  https://www.workatastartup.com/jobs/130666  \n Comments URL:  https://news.ycombinator.com/item?id=51148842  \n Points: 0 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576712+00:00"
+    "researched_at": "2027-01-01T19:55:46.348363+00:00"
   },
   {
-    "title": "The $25B Eigenvector (2006) [pdf]",
-    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-    "summary": " Article URL:  https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51140829  \n Points: 85 \n # Comments: 31 ",
+    "title": "SpaceX takes ownership of all inputs to Grok",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "summary": " Article URL:  https://twitter.com/Senerman/status/2138786177440219534  \n Comments URL:  https://news.ycombinator.com/item?id=51149357  \n Points: 103 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576719+00:00"
+    "researched_at": "2027-01-01T19:55:46.348353+00:00"
   },
   {
-    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-    "url": "https://news.ycombinator.com/item?id=51139671",
-    "summary": " Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. \n \n Comments URL:  https://news.ycombinator.com/item?id=51139671  \n Points: 466 \n # Comments: 344 ",
+    "title": "OoOpsie: A new project from Matt Godbolt",
+    "url": "https://ooopsie.dev/#program=sum-array",
+    "summary": " Article URL:  https://ooopsie.dev/#program=sum-array  \n Comments URL:  https://news.ycombinator.com/item?id=51150192  \n Points: 140 \n # Comments: 26 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576723+00:00"
+    "researched_at": "2027-01-01T19:55:46.348349+00:00"
   },
   {
-    "title": "Open Problems in History",
-    "url": "https://historyproblems.com/about",
-    "summary": " The list is at  https://historyproblems.com/  \n \n Comments URL:  https://news.ycombinator.com/item?id=51139625  \n Points: 147 \n # Comments: 44 ",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "summary": " Article URL:  https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking  \n Comments URL:  https://news.ycombinator.com/item?id=51148557  \n Points: 138 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576726+00:00"
+    "researched_at": "2027-01-01T19:55:46.348366+00:00"
   },
   {
-    "title": "Keeping SSH keys off my laptop",
-    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-    "summary": " Article URL:  https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/  \n Comments URL:  https://news.ycombinator.com/item?id=51141224  \n Points: 62 \n # Comments: 16 ",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "summary": " Article URL:  https://shellzine.net/chongqing-on-cyberpunk-35mm/  \n Comments URL:  https://news.ycombinator.com/item?id=51148479  \n Points: 132 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576717+00:00"
-  },
-  {
-    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "summary": " Article URL:  https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51139410  \n Points: 46 \n # Comments: 11 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576730+00:00"
-  },
-  {
-    "title": "Ask HN: Good alternatives to Claude?",
-    "url": "https://news.ycombinator.com/item?id=51139409",
-    "summary": " OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I  really  liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ...  OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? \n \n Comments URL:  https://news.ycombinator.com/item?id=51139409  \n Points: 274 \n # Comments: 167 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2027-01-01T07:02:44.576734+00:00"
+    "researched_at": "2027-01-01T19:55:46.348369+00:00"
   }
 ]

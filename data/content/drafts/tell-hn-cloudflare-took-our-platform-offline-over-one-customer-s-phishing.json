@@ -1,0 +1,27 @@
+{
+  "id": "tell-hn-cloudflare-took-our-platform-offline-over-one-customer-s-phishing",
+  "created_at": "2027-01-01T19:55:46.349532+00:00",
+  "source_title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+  "source_url": "https://news.ycombinator.com/item?id=51150910",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline. Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page. Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since. Once I found the reports on January 1 17:25 UTC, we disabled the account immediately. However I can't find a way to reach anyone who can lift the hold: - Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help\n- I've emailed the abuse team and have no reply yet.\n- I can't transfer the domain away, because",
+      "source_url": "https://news.ycombinator.com/item?id=51150910"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Tell HN: Cloudflare took our platform offline over one customer's phishing\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://news.ycombinator.com/item?id=51150910",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Tell HN: Cloudflare took our platform offline over one customer's phishing อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://news.ycombinator.com/item?id=51150910",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
